@@ -45,6 +45,10 @@ describe('date public API', () => {
     expect(parseIso8601Duration(value)).toBeNull();
   });
 
+  it('rejects a duration with an empty time designator', () => {
+    expect(parseIso8601Duration('P1DT')).toBeNull();
+  });
+
   it('converts only durations whose length does not depend on a reference date', () => {
     const duration = parseIso8601Duration('P1W2DT1H30M0.5S');
     expect(duration === null ? null : toIso8601DurationMilliseconds(duration)).toBe(783_000_500);
