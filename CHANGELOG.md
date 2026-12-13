@@ -1,5 +1,11 @@
 # @ankhorage/utility
 
+## 1.12.0
+
+### Minor Changes
+
+- 585d3a8: Add canonical local and timezone calendar-date formatting plus ISO-8601 duration parsing utilities.
+
 ## 1.11.0
 
 ### Minor Changes

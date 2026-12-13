@@ -18,7 +18,7 @@
     {
       "id": "npm",
       "label": "npm",
-      "value": "v1.11.0",
+      "value": "v1.12.0",
       "color": "cb3837"
     },
     {
@@ -481,6 +481,22 @@
       ]
     },
     {
+      "path": "src/date/date.test.ts",
+      "isEntrypoint": false,
+      "dependencies": [
+        "src/date/index.ts"
+      ],
+      "exports": []
+    },
+    {
+      "path": "src/date/formatDateInTimeZone.ts",
+      "isEntrypoint": false,
+      "dependencies": [],
+      "exports": [
+        "formatDateInTimeZone"
+      ]
+    },
+    {
       "path": "src/date/formatDateTime.ts",
       "isEntrypoint": false,
       "dependencies": [
@@ -491,12 +507,45 @@
       ]
     },
     {
+      "path": "src/date/formatLocalDate.ts",
+      "isEntrypoint": false,
+      "dependencies": [],
+      "exports": [
+        "formatLocalDate"
+      ]
+    },
+    {
       "path": "src/date/index.ts",
       "isEntrypoint": false,
       "dependencies": [],
       "exports": [
+        "formatDateInTimeZone",
         "formatDateTime",
-        "FormatDateTimeOptions"
+        "FormatDateTimeOptions",
+        "formatLocalDate",
+        "Iso8601Duration",
+        "parseIso8601Duration",
+        "toIso8601DurationMilliseconds"
+      ]
+    },
+    {
+      "path": "src/date/parseIso8601Duration.ts",
+      "isEntrypoint": false,
+      "dependencies": [
+        "src/date/types.ts"
+      ],
+      "exports": [
+        "parseIso8601Duration"
+      ]
+    },
+    {
+      "path": "src/date/toIso8601DurationMilliseconds.ts",
+      "isEntrypoint": false,
+      "dependencies": [
+        "src/date/types.ts"
+      ],
+      "exports": [
+        "toIso8601DurationMilliseconds"
       ]
     },
     {
@@ -504,7 +553,8 @@
       "isEntrypoint": false,
       "dependencies": [],
       "exports": [
-        "FormatDateTimeOptions"
+        "FormatDateTimeOptions",
+        "Iso8601Duration"
       ]
     },
     {
@@ -4490,6 +4540,28 @@
       }
     },
     {
+      "name": "formatDateInTimeZone",
+      "description": "Format an instant's calendar date in an IANA timezone as a zero-padded `YYYY-MM-DD` identifier.",
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/date/formatDateInTimeZone.ts",
+        "line": 2,
+        "column": 1
+      }
+    },
+    {
+      "name": "readDatePart",
+      "description": "Read a required date-field value from Intl formatting parts.",
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/date/formatDateInTimeZone.ts",
+        "line": 13,
+        "column": 1
+      }
+    },
+    {
       "name": "formatDateTime",
       "description": "Format an optional date input for human display with configurable missing and invalid-value behavior.",
       "see": [],
@@ -4497,6 +4569,50 @@
       "sourceLocation": {
         "filePath": "src/date/formatDateTime.ts",
         "line": 4,
+        "column": 1
+      }
+    },
+    {
+      "name": "formatLocalDate",
+      "description": "Format a Date's local calendar fields as a zero-padded `YYYY-MM-DD` identifier.",
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/date/formatLocalDate.ts",
+        "line": 2,
+        "column": 1
+      }
+    },
+    {
+      "name": "parseIso8601Duration",
+      "description": "Parse a positive ISO-8601 duration while preserving its separate calendar and clock units.",
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/date/parseIso8601Duration.ts",
+        "line": 7,
+        "column": 1
+      }
+    },
+    {
+      "name": "parseDurationPart",
+      "description": "Read one optional duration component, accepting ISO-8601's decimal comma notation.",
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/date/parseIso8601Duration.ts",
+        "line": 22,
+        "column": 1
+      }
+    },
+    {
+      "name": "toIso8601DurationMilliseconds",
+      "description": "Convert a duration without calendar years or months to milliseconds, or return null when conversion needs a reference date.",
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/date/toIso8601DurationMilliseconds.ts",
+        "line": 10,
         "column": 1
       }
     },
@@ -7922,9 +8038,19 @@
         "sourcePath": "src/concurrency/index.ts"
       },
       {
+        "fromPath": "src/date/date.test.ts",
+        "toPath": "src/date/index.ts",
+        "sourcePath": "src/date/date.test.ts"
+      },
+      {
         "fromPath": "src/date/formatDateTime.ts",
         "toPath": "src/date/types.ts",
         "sourcePath": "src/date/formatDateTime.ts"
+      },
+      {
+        "fromPath": "src/date/index.ts",
+        "toPath": "src/date/formatDateInTimeZone.ts",
+        "sourcePath": "src/date/index.ts"
       },
       {
         "fromPath": "src/date/index.ts",
@@ -7933,8 +8059,33 @@
       },
       {
         "fromPath": "src/date/index.ts",
+        "toPath": "src/date/formatLocalDate.ts",
+        "sourcePath": "src/date/index.ts"
+      },
+      {
+        "fromPath": "src/date/index.ts",
+        "toPath": "src/date/parseIso8601Duration.ts",
+        "sourcePath": "src/date/index.ts"
+      },
+      {
+        "fromPath": "src/date/index.ts",
+        "toPath": "src/date/toIso8601DurationMilliseconds.ts",
+        "sourcePath": "src/date/index.ts"
+      },
+      {
+        "fromPath": "src/date/index.ts",
         "toPath": "src/date/types.ts",
         "sourcePath": "src/date/index.ts"
+      },
+      {
+        "fromPath": "src/date/parseIso8601Duration.ts",
+        "toPath": "src/date/types.ts",
+        "sourcePath": "src/date/parseIso8601Duration.ts"
+      },
+      {
+        "fromPath": "src/date/toIso8601DurationMilliseconds.ts",
+        "toPath": "src/date/types.ts",
+        "sourcePath": "src/date/toIso8601DurationMilliseconds.ts"
       },
       {
         "fromPath": "src/diagnostics/createDiagnostic.ts",
@@ -10356,6 +10507,60 @@
         "toSymbol": "operation",
         "callExpression": "operation",
         "sourcePath": "src/concurrency/createKeyedAsyncMutex.ts"
+      },
+      {
+        "fromSymbol": "src/date/date.test.ts",
+        "toSymbol": "describe",
+        "callExpression": "describe",
+        "sourcePath": "src/date/date.test.ts"
+      },
+      {
+        "fromSymbol": "src/date/date.test.ts",
+        "toSymbol": "it",
+        "callExpression": "it",
+        "sourcePath": "src/date/date.test.ts"
+      },
+      {
+        "fromSymbol": "src/date/date.test.ts",
+        "toSymbol": "expect",
+        "callExpression": "expect",
+        "sourcePath": "src/date/date.test.ts"
+      },
+      {
+        "fromSymbol": "src/date/date.test.ts",
+        "toSymbol": "formatLocalDate",
+        "callExpression": "formatLocalDate",
+        "sourcePath": "src/date/date.test.ts"
+      },
+      {
+        "fromSymbol": "src/date/date.test.ts",
+        "toSymbol": "formatDateInTimeZone",
+        "callExpression": "formatDateInTimeZone",
+        "sourcePath": "src/date/date.test.ts"
+      },
+      {
+        "fromSymbol": "src/date/date.test.ts",
+        "toSymbol": "parseIso8601Duration",
+        "callExpression": "parseIso8601Duration",
+        "sourcePath": "src/date/date.test.ts"
+      },
+      {
+        "fromSymbol": "src/date/date.test.ts",
+        "toSymbol": "toIso8601DurationMilliseconds",
+        "callExpression": "toIso8601DurationMilliseconds",
+        "sourcePath": "src/date/date.test.ts"
+      },
+      {
+        "fromSymbol": "formatDateInTimeZone",
+        "toSymbol": "readDatePart",
+        "callExpression": "readDatePart",
+        "sourcePath": "src/date/formatDateInTimeZone.ts"
+      },
+      {
+        "fromSymbol": "parseIso8601Duration",
+        "toSymbol": "parseDurationPart",
+        "callExpression": "parseDurationPart",
+        "sourcePath": "src/date/parseIso8601Duration.ts"
       },
       {
         "fromSymbol": "src/diagnostics/highestSeverity.ts",

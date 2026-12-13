@@ -263,8 +263,28 @@
       <small>2 functions</small>
     </button>
   </li><li>
+    <button class="nav-button" type="button" data-target="src/date/formatDateInTimeZone.ts">
+      src/date/formatDateInTimeZone.ts
+      <small>2 functions</small>
+    </button>
+  </li><li>
     <button class="nav-button" type="button" data-target="src/date/formatDateTime.ts">
       src/date/formatDateTime.ts
+      <small>1 function</small>
+    </button>
+  </li><li>
+    <button class="nav-button" type="button" data-target="src/date/formatLocalDate.ts">
+      src/date/formatLocalDate.ts
+      <small>1 function</small>
+    </button>
+  </li><li>
+    <button class="nav-button" type="button" data-target="src/date/parseIso8601Duration.ts">
+      src/date/parseIso8601Duration.ts
+      <small>2 functions</small>
+    </button>
+  </li><li>
+    <button class="nav-button" type="button" data-target="src/date/toIso8601DurationMilliseconds.ts">
+      src/date/toIso8601DurationMilliseconds.ts
       <small>1 function</small>
     </button>
   </li><li>
@@ -1399,7 +1419,7 @@
       <div class="summary">
         <div><strong>5</strong><span class="muted">public exports</span></div>
         <div><strong>0</strong><span class="muted">components</span></div>
-        <div><strong>396</strong><span class="muted">modules</span></div>
+        <div><strong>401</strong><span class="muted">modules</span></div>
         <div><strong>1</strong><span class="muted">entrypoints</span></div>
       </div>
       <h3>Entrypoints</h3>
@@ -1637,21 +1657,46 @@
     <p class="muted">Referenced module</p>
     <p><strong>Dependencies:</strong> <span class="empty">None</span></p>
     <p><strong>Exports:</strong> <code>ExclusiveKeyedAsyncCoordinator</code>, <code>ExclusiveKeyedAsyncFailureReason</code>, <code>ExclusiveKeyedAsyncResult</code>, <code>KeyedAsyncMutex</code>, <code>KeyedAsyncMutexOptions</code></p>
+  </article><article class="item" data-search="src/date/date.test.ts src/date/index.ts">
+    <h3>src/date/date.test.ts</h3>
+    <p class="muted">Referenced module</p>
+    <p><strong>Dependencies:</strong> <code>src/date/index.ts</code></p>
+    <p><strong>Exports:</strong> <span class="empty">None</span></p>
+  </article><article class="item" data-search="src/date/formatDateInTimeZone.ts formatDateInTimeZone">
+    <h3>src/date/formatDateInTimeZone.ts</h3>
+    <p class="muted">Referenced module</p>
+    <p><strong>Dependencies:</strong> <span class="empty">None</span></p>
+    <p><strong>Exports:</strong> <code>formatDateInTimeZone</code></p>
   </article><article class="item" data-search="src/date/formatDateTime.ts src/date/types.ts formatDateTime">
     <h3>src/date/formatDateTime.ts</h3>
     <p class="muted">Referenced module</p>
     <p><strong>Dependencies:</strong> <code>src/date/types.ts</code></p>
     <p><strong>Exports:</strong> <code>formatDateTime</code></p>
-  </article><article class="item" data-search="src/date/index.ts formatDateTime FormatDateTimeOptions">
+  </article><article class="item" data-search="src/date/formatLocalDate.ts formatLocalDate">
+    <h3>src/date/formatLocalDate.ts</h3>
+    <p class="muted">Referenced module</p>
+    <p><strong>Dependencies:</strong> <span class="empty">None</span></p>
+    <p><strong>Exports:</strong> <code>formatLocalDate</code></p>
+  </article><article class="item" data-search="src/date/index.ts formatDateInTimeZone formatDateTime FormatDateTimeOptions formatLocalDate Iso8601Duration parseIso8601Duration toIso8601DurationMilliseconds">
     <h3>src/date/index.ts</h3>
     <p class="muted">Referenced module</p>
     <p><strong>Dependencies:</strong> <span class="empty">None</span></p>
-    <p><strong>Exports:</strong> <code>formatDateTime</code>, <code>FormatDateTimeOptions</code></p>
-  </article><article class="item" data-search="src/date/types.ts FormatDateTimeOptions">
+    <p><strong>Exports:</strong> <code>formatDateInTimeZone</code>, <code>formatDateTime</code>, <code>FormatDateTimeOptions</code>, <code>formatLocalDate</code>, <code>Iso8601Duration</code>, <code>parseIso8601Duration</code>, <code>toIso8601DurationMilliseconds</code></p>
+  </article><article class="item" data-search="src/date/parseIso8601Duration.ts src/date/types.ts parseIso8601Duration">
+    <h3>src/date/parseIso8601Duration.ts</h3>
+    <p class="muted">Referenced module</p>
+    <p><strong>Dependencies:</strong> <code>src/date/types.ts</code></p>
+    <p><strong>Exports:</strong> <code>parseIso8601Duration</code></p>
+  </article><article class="item" data-search="src/date/toIso8601DurationMilliseconds.ts src/date/types.ts toIso8601DurationMilliseconds">
+    <h3>src/date/toIso8601DurationMilliseconds.ts</h3>
+    <p class="muted">Referenced module</p>
+    <p><strong>Dependencies:</strong> <code>src/date/types.ts</code></p>
+    <p><strong>Exports:</strong> <code>toIso8601DurationMilliseconds</code></p>
+  </article><article class="item" data-search="src/date/types.ts FormatDateTimeOptions Iso8601Duration">
     <h3>src/date/types.ts</h3>
     <p class="muted">Referenced module</p>
     <p><strong>Dependencies:</strong> <span class="empty">None</span></p>
-    <p><strong>Exports:</strong> <code>FormatDateTimeOptions</code></p>
+    <p><strong>Exports:</strong> <code>FormatDateTimeOptions</code>, <code>Iso8601Duration</code></p>
   </article><article class="item" data-search="src/diagnostics/createDiagnostic.ts src/diagnostics/types.ts createDiagnostic">
     <h3>src/diagnostics/createDiagnostic.ts</h3>
     <p class="muted">Referenced module</p>
@@ -3658,11 +3703,24 @@
   package__ankhorage_utility -.-&gt; module_src_concurrency_index_ts
   module_src_concurrency_types_ts[&quot;src/concurrency/types.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_concurrency_types_ts
+  module_src_date_date_test_ts[&quot;src/date/date.test.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_date_date_test_ts
+  module_src_date_date_test_ts --&gt; module_src_date_index_ts
+  module_src_date_formatDateInTimeZone_ts[&quot;src/date/formatDateInTimeZone.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_date_formatDateInTimeZone_ts
   module_src_date_formatDateTime_ts[&quot;src/date/formatDateTime.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_date_formatDateTime_ts
   module_src_date_formatDateTime_ts --&gt; module_src_date_types_ts
+  module_src_date_formatLocalDate_ts[&quot;src/date/formatLocalDate.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_date_formatLocalDate_ts
   module_src_date_index_ts[&quot;src/date/index.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_date_index_ts
+  module_src_date_parseIso8601Duration_ts[&quot;src/date/parseIso8601Duration.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_date_parseIso8601Duration_ts
+  module_src_date_parseIso8601Duration_ts --&gt; module_src_date_types_ts
+  module_src_date_toIso8601DurationMilliseconds_ts[&quot;src/date/toIso8601DurationMilliseconds.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_date_toIso8601DurationMilliseconds_ts
+  module_src_date_toIso8601DurationMilliseconds_ts --&gt; module_src_date_types_ts
   module_src_date_types_ts[&quot;src/date/types.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_date_types_ts
   module_src_diagnostics_createDiagnostic_ts[&quot;src/diagnostics/createDiagnostic.ts&quot;]
@@ -4644,11 +4702,24 @@
   package__ankhorage_utility -.-&gt; module_src_concurrency_index_ts
   module_src_concurrency_types_ts[&quot;src/concurrency/types.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_concurrency_types_ts
+  module_src_date_date_test_ts[&quot;src/date/date.test.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_date_date_test_ts
+  module_src_date_date_test_ts --&gt; module_src_date_index_ts
+  module_src_date_formatDateInTimeZone_ts[&quot;src/date/formatDateInTimeZone.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_date_formatDateInTimeZone_ts
   module_src_date_formatDateTime_ts[&quot;src/date/formatDateTime.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_date_formatDateTime_ts
   module_src_date_formatDateTime_ts --&gt; module_src_date_types_ts
+  module_src_date_formatLocalDate_ts[&quot;src/date/formatLocalDate.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_date_formatLocalDate_ts
   module_src_date_index_ts[&quot;src/date/index.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_date_index_ts
+  module_src_date_parseIso8601Duration_ts[&quot;src/date/parseIso8601Duration.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_date_parseIso8601Duration_ts
+  module_src_date_parseIso8601Duration_ts --&gt; module_src_date_types_ts
+  module_src_date_toIso8601DurationMilliseconds_ts[&quot;src/date/toIso8601DurationMilliseconds.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_date_toIso8601DurationMilliseconds_ts
+  module_src_date_toIso8601DurationMilliseconds_ts --&gt; module_src_date_types_ts
   module_src_date_types_ts[&quot;src/date/types.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_date_types_ts
   module_src_diagnostics_createDiagnostic_ts[&quot;src/diagnostics/createDiagnostic.ts&quot;]
@@ -5572,8 +5643,13 @@
   module_src_concurrency_createKeyedAsyncMutex_ts[&quot;src/concurrency/createKeyedAsyncMutex.ts&quot;]
   module_src_concurrency_index_ts[&quot;src/concurrency/index.ts&quot;]
   module_src_concurrency_types_ts[&quot;src/concurrency/types.ts&quot;]
+  module_src_date_date_test_ts[&quot;src/date/date.test.ts&quot;]
+  module_src_date_formatDateInTimeZone_ts[&quot;src/date/formatDateInTimeZone.ts&quot;]
   module_src_date_formatDateTime_ts[&quot;src/date/formatDateTime.ts&quot;]
+  module_src_date_formatLocalDate_ts[&quot;src/date/formatLocalDate.ts&quot;]
   module_src_date_index_ts[&quot;src/date/index.ts&quot;]
+  module_src_date_parseIso8601Duration_ts[&quot;src/date/parseIso8601Duration.ts&quot;]
+  module_src_date_toIso8601DurationMilliseconds_ts[&quot;src/date/toIso8601DurationMilliseconds.ts&quot;]
   module_src_date_types_ts[&quot;src/date/types.ts&quot;]
   module_src_diagnostics_createDiagnostic_ts[&quot;src/diagnostics/createDiagnostic.ts&quot;]
   module_src_diagnostics_formatDiagnostic_ts[&quot;src/diagnostics/formatDiagnostic.ts&quot;]
@@ -5935,7 +6011,10 @@
   module_src_concurrency_createExclusiveKeyedAsyncCoordinator_ts --&gt; module_src_concurrency_types_ts
   module_src_concurrency_createKeyedAsyncMutex_test_ts --&gt; module_src_concurrency_createKeyedAsyncMutex_ts
   module_src_concurrency_createKeyedAsyncMutex_ts --&gt; module_src_concurrency_types_ts
+  module_src_date_date_test_ts --&gt; module_src_date_index_ts
   module_src_date_formatDateTime_ts --&gt; module_src_date_types_ts
+  module_src_date_parseIso8601Duration_ts --&gt; module_src_date_types_ts
+  module_src_date_toIso8601DurationMilliseconds_ts --&gt; module_src_date_types_ts
   module_src_diagnostics_createDiagnostic_ts --&gt; module_src_diagnostics_types_ts
   module_src_diagnostics_formatDiagnostic_ts --&gt; module_src_diagnostics_types_ts
   module_src_diagnostics_formatDiagnostics_ts --&gt; module_src_diagnostics_formatDiagnostic_ts
@@ -6160,8 +6239,13 @@
   module_src_concurrency_createKeyedAsyncMutex_ts[&quot;src/concurrency/createKeyedAsyncMutex.ts&quot;]
   module_src_concurrency_index_ts[&quot;src/concurrency/index.ts&quot;]
   module_src_concurrency_types_ts[&quot;src/concurrency/types.ts&quot;]
+  module_src_date_date_test_ts[&quot;src/date/date.test.ts&quot;]
+  module_src_date_formatDateInTimeZone_ts[&quot;src/date/formatDateInTimeZone.ts&quot;]
   module_src_date_formatDateTime_ts[&quot;src/date/formatDateTime.ts&quot;]
+  module_src_date_formatLocalDate_ts[&quot;src/date/formatLocalDate.ts&quot;]
   module_src_date_index_ts[&quot;src/date/index.ts&quot;]
+  module_src_date_parseIso8601Duration_ts[&quot;src/date/parseIso8601Duration.ts&quot;]
+  module_src_date_toIso8601DurationMilliseconds_ts[&quot;src/date/toIso8601DurationMilliseconds.ts&quot;]
   module_src_date_types_ts[&quot;src/date/types.ts&quot;]
   module_src_diagnostics_createDiagnostic_ts[&quot;src/diagnostics/createDiagnostic.ts&quot;]
   module_src_diagnostics_formatDiagnostic_ts[&quot;src/diagnostics/formatDiagnostic.ts&quot;]
@@ -6523,7 +6607,10 @@
   module_src_concurrency_createExclusiveKeyedAsyncCoordinator_ts --&gt; module_src_concurrency_types_ts
   module_src_concurrency_createKeyedAsyncMutex_test_ts --&gt; module_src_concurrency_createKeyedAsyncMutex_ts
   module_src_concurrency_createKeyedAsyncMutex_ts --&gt; module_src_concurrency_types_ts
+  module_src_date_date_test_ts --&gt; module_src_date_index_ts
   module_src_date_formatDateTime_ts --&gt; module_src_date_types_ts
+  module_src_date_parseIso8601Duration_ts --&gt; module_src_date_types_ts
+  module_src_date_toIso8601DurationMilliseconds_ts --&gt; module_src_date_types_ts
   module_src_diagnostics_createDiagnostic_ts --&gt; module_src_diagnostics_types_ts
   module_src_diagnostics_formatDiagnostic_ts --&gt; module_src_diagnostics_types_ts
   module_src_diagnostics_formatDiagnostics_ts --&gt; module_src_diagnostics_formatDiagnostic_ts
@@ -6750,8 +6837,13 @@
   module_src_concurrency_createKeyedAsyncMutex_ts[&quot;src/concurrency/createKeyedAsyncMutex.ts&quot;]
   module_src_concurrency_index_ts[&quot;src/concurrency/index.ts&quot;]
   module_src_concurrency_types_ts[&quot;src/concurrency/types.ts&quot;]
+  module_src_date_date_test_ts[&quot;src/date/date.test.ts&quot;]
+  module_src_date_formatDateInTimeZone_ts[&quot;src/date/formatDateInTimeZone.ts&quot;]
   module_src_date_formatDateTime_ts[&quot;src/date/formatDateTime.ts&quot;]
+  module_src_date_formatLocalDate_ts[&quot;src/date/formatLocalDate.ts&quot;]
   module_src_date_index_ts[&quot;src/date/index.ts&quot;]
+  module_src_date_parseIso8601Duration_ts[&quot;src/date/parseIso8601Duration.ts&quot;]
+  module_src_date_toIso8601DurationMilliseconds_ts[&quot;src/date/toIso8601DurationMilliseconds.ts&quot;]
   module_src_date_types_ts[&quot;src/date/types.ts&quot;]
   module_src_diagnostics_createDiagnostic_ts[&quot;src/diagnostics/createDiagnostic.ts&quot;]
   module_src_diagnostics_formatDiagnostic_ts[&quot;src/diagnostics/formatDiagnostic.ts&quot;]
@@ -7160,8 +7252,13 @@
   module_src_concurrency_createKeyedAsyncMutex_ts[&quot;src/concurrency/createKeyedAsyncMutex.ts&quot;]
   module_src_concurrency_index_ts[&quot;src/concurrency/index.ts&quot;]
   module_src_concurrency_types_ts[&quot;src/concurrency/types.ts&quot;]
+  module_src_date_date_test_ts[&quot;src/date/date.test.ts&quot;]
+  module_src_date_formatDateInTimeZone_ts[&quot;src/date/formatDateInTimeZone.ts&quot;]
   module_src_date_formatDateTime_ts[&quot;src/date/formatDateTime.ts&quot;]
+  module_src_date_formatLocalDate_ts[&quot;src/date/formatLocalDate.ts&quot;]
   module_src_date_index_ts[&quot;src/date/index.ts&quot;]
+  module_src_date_parseIso8601Duration_ts[&quot;src/date/parseIso8601Duration.ts&quot;]
+  module_src_date_toIso8601DurationMilliseconds_ts[&quot;src/date/toIso8601DurationMilliseconds.ts&quot;]
   module_src_date_types_ts[&quot;src/date/types.ts&quot;]
   module_src_diagnostics_createDiagnostic_ts[&quot;src/diagnostics/createDiagnostic.ts&quot;]
   module_src_diagnostics_formatDiagnostic_ts[&quot;src/diagnostics/formatDiagnostic.ts&quot;]
@@ -7882,6 +7979,19 @@ Runtime is bounded by at most 64 predicate evaluations after the endpoint checks
     <p>Run one keyed async operation while rejecting overlapping work for the same key.</p>
 </article>
     </section>
+  </section><section id="view-src-date-formatdateintimezone-ts" class="view" data-view="src/date/formatDateInTimeZone.ts" hidden>
+    <section class="panel">
+      <h2>src/date/formatDateInTimeZone.ts</h2>
+      <article class="item" data-search="formatDateInTimeZone src/date/formatDateInTimeZone.ts Format an instant&#39;s calendar date in an IANA timezone as a zero-padded `YYYY-MM-DD` identifier.">
+    <h3>formatDateInTimeZone</h3>
+    <p class="muted"><code>src/date/formatDateInTimeZone.ts:2:1</code></p>
+    <p>Format an instant&#39;s calendar date in an IANA timezone as a zero-padded `YYYY-MM-DD` identifier.</p>
+</article><article class="item" data-search="readDatePart src/date/formatDateInTimeZone.ts Read a required date-field value from Intl formatting parts.">
+    <h3>readDatePart</h3>
+    <p class="muted"><code>src/date/formatDateInTimeZone.ts:13:1</code></p>
+    <p>Read a required date-field value from Intl formatting parts.</p>
+</article>
+    </section>
   </section><section id="view-src-date-formatdatetime-ts" class="view" data-view="src/date/formatDateTime.ts" hidden>
     <section class="panel">
       <h2>src/date/formatDateTime.ts</h2>
@@ -7889,6 +7999,37 @@ Runtime is bounded by at most 64 predicate evaluations after the endpoint checks
     <h3>formatDateTime</h3>
     <p class="muted"><code>src/date/formatDateTime.ts:4:1</code></p>
     <p>Format an optional date input for human display with configurable missing and invalid-value behavior.</p>
+</article>
+    </section>
+  </section><section id="view-src-date-formatlocaldate-ts" class="view" data-view="src/date/formatLocalDate.ts" hidden>
+    <section class="panel">
+      <h2>src/date/formatLocalDate.ts</h2>
+      <article class="item" data-search="formatLocalDate src/date/formatLocalDate.ts Format a Date&#39;s local calendar fields as a zero-padded `YYYY-MM-DD` identifier.">
+    <h3>formatLocalDate</h3>
+    <p class="muted"><code>src/date/formatLocalDate.ts:2:1</code></p>
+    <p>Format a Date&#39;s local calendar fields as a zero-padded `YYYY-MM-DD` identifier.</p>
+</article>
+    </section>
+  </section><section id="view-src-date-parseiso8601duration-ts" class="view" data-view="src/date/parseIso8601Duration.ts" hidden>
+    <section class="panel">
+      <h2>src/date/parseIso8601Duration.ts</h2>
+      <article class="item" data-search="parseIso8601Duration src/date/parseIso8601Duration.ts Parse a positive ISO-8601 duration while preserving its separate calendar and clock units.">
+    <h3>parseIso8601Duration</h3>
+    <p class="muted"><code>src/date/parseIso8601Duration.ts:7:1</code></p>
+    <p>Parse a positive ISO-8601 duration while preserving its separate calendar and clock units.</p>
+</article><article class="item" data-search="parseDurationPart src/date/parseIso8601Duration.ts Read one optional duration component, accepting ISO-8601&#39;s decimal comma notation.">
+    <h3>parseDurationPart</h3>
+    <p class="muted"><code>src/date/parseIso8601Duration.ts:22:1</code></p>
+    <p>Read one optional duration component, accepting ISO-8601&#39;s decimal comma notation.</p>
+</article>
+    </section>
+  </section><section id="view-src-date-toiso8601durationmilliseconds-ts" class="view" data-view="src/date/toIso8601DurationMilliseconds.ts" hidden>
+    <section class="panel">
+      <h2>src/date/toIso8601DurationMilliseconds.ts</h2>
+      <article class="item" data-search="toIso8601DurationMilliseconds src/date/toIso8601DurationMilliseconds.ts Convert a duration without calendar years or months to milliseconds, or return null when conversion needs a reference date.">
+    <h3>toIso8601DurationMilliseconds</h3>
+    <p class="muted"><code>src/date/toIso8601DurationMilliseconds.ts:10:1</code></p>
+    <p>Convert a duration without calendar years or months to milliseconds, or return null when conversion needs a reference date.</p>
 </article>
     </section>
   </section><section id="view-src-diagnostics-creatediagnostic-ts" class="view" data-view="src/diagnostics/createDiagnostic.ts" hidden>
