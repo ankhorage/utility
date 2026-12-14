@@ -263,6 +263,21 @@
       <small>2 functions</small>
     </button>
   </li><li>
+    <button class="nav-button" type="button" data-target="src/date/addLocalDays.ts">
+      src/date/addLocalDays.ts
+      <small>1 function</small>
+    </button>
+  </li><li>
+    <button class="nav-button" type="button" data-target="src/date/addLocalMonths.ts">
+      src/date/addLocalMonths.ts
+      <small>1 function</small>
+    </button>
+  </li><li>
+    <button class="nav-button" type="button" data-target="src/date/createLocalDate.ts">
+      src/date/createLocalDate.ts
+      <small>1 function</small>
+    </button>
+  </li><li>
     <button class="nav-button" type="button" data-target="src/date/formatDateInTimeZone.ts">
       src/date/formatDateInTimeZone.ts
       <small>2 functions</small>
@@ -278,9 +293,29 @@
       <small>1 function</small>
     </button>
   </li><li>
+    <button class="nav-button" type="button" data-target="src/date/localCalendar.test.ts">
+      src/date/localCalendar.test.ts
+      <small>1 function</small>
+    </button>
+  </li><li>
     <button class="nav-button" type="button" data-target="src/date/parseIso8601Duration.ts">
       src/date/parseIso8601Duration.ts
       <small>2 functions</small>
+    </button>
+  </li><li>
+    <button class="nav-button" type="button" data-target="src/date/parseLocalDate.ts">
+      src/date/parseLocalDate.ts
+      <small>1 function</small>
+    </button>
+  </li><li>
+    <button class="nav-button" type="button" data-target="src/date/startOfLocalDay.ts">
+      src/date/startOfLocalDay.ts
+      <small>1 function</small>
+    </button>
+  </li><li>
+    <button class="nav-button" type="button" data-target="src/date/startOfLocalMonth.ts">
+      src/date/startOfLocalMonth.ts
+      <small>1 function</small>
     </button>
   </li><li>
     <button class="nav-button" type="button" data-target="src/date/toIso8601DurationMilliseconds.ts">
@@ -755,6 +790,11 @@
   </li><li>
     <button class="nav-button" type="button" data-target="src/node/process/stopProcess.ts">
       src/node/process/stopProcess.ts
+      <small>1 function</small>
+    </button>
+  </li><li>
+    <button class="nav-button" type="button" data-target="src/number/clamp.ts">
+      src/number/clamp.ts
       <small>1 function</small>
     </button>
   </li><li>
@@ -1419,7 +1459,7 @@
       <div class="summary">
         <div><strong>5</strong><span class="muted">public exports</span></div>
         <div><strong>0</strong><span class="muted">components</span></div>
-        <div><strong>401</strong><span class="muted">modules</span></div>
+        <div><strong>410</strong><span class="muted">modules</span></div>
         <div><strong>1</strong><span class="muted">entrypoints</span></div>
       </div>
       <h3>Entrypoints</h3>
@@ -1657,6 +1697,21 @@
     <p class="muted">Referenced module</p>
     <p><strong>Dependencies:</strong> <span class="empty">None</span></p>
     <p><strong>Exports:</strong> <code>ExclusiveKeyedAsyncCoordinator</code>, <code>ExclusiveKeyedAsyncFailureReason</code>, <code>ExclusiveKeyedAsyncResult</code>, <code>KeyedAsyncMutex</code>, <code>KeyedAsyncMutexOptions</code></p>
+  </article><article class="item" data-search="src/date/addLocalDays.ts src/date/createLocalDate.ts addLocalDays">
+    <h3>src/date/addLocalDays.ts</h3>
+    <p class="muted">Referenced module</p>
+    <p><strong>Dependencies:</strong> <code>src/date/createLocalDate.ts</code></p>
+    <p><strong>Exports:</strong> <code>addLocalDays</code></p>
+  </article><article class="item" data-search="src/date/addLocalMonths.ts src/date/createLocalDate.ts addLocalMonths">
+    <h3>src/date/addLocalMonths.ts</h3>
+    <p class="muted">Referenced module</p>
+    <p><strong>Dependencies:</strong> <code>src/date/createLocalDate.ts</code></p>
+    <p><strong>Exports:</strong> <code>addLocalMonths</code></p>
+  </article><article class="item" data-search="src/date/createLocalDate.ts createLocalDate">
+    <h3>src/date/createLocalDate.ts</h3>
+    <p class="muted">Referenced module</p>
+    <p><strong>Dependencies:</strong> <span class="empty">None</span></p>
+    <p><strong>Exports:</strong> <code>createLocalDate</code></p>
   </article><article class="item" data-search="src/date/date.test.ts src/date/index.ts">
     <h3>src/date/date.test.ts</h3>
     <p class="muted">Referenced module</p>
@@ -1677,16 +1732,36 @@
     <p class="muted">Referenced module</p>
     <p><strong>Dependencies:</strong> <span class="empty">None</span></p>
     <p><strong>Exports:</strong> <code>formatLocalDate</code></p>
-  </article><article class="item" data-search="src/date/index.ts formatDateInTimeZone formatDateTime FormatDateTimeOptions formatLocalDate Iso8601Duration parseIso8601Duration toIso8601DurationMilliseconds">
+  </article><article class="item" data-search="src/date/index.ts addLocalDays addLocalMonths formatDateInTimeZone formatDateTime FormatDateTimeOptions formatLocalDate Iso8601Duration parseIso8601Duration parseLocalDate startOfLocalDay startOfLocalMonth toIso8601DurationMilliseconds">
     <h3>src/date/index.ts</h3>
     <p class="muted">Referenced module</p>
     <p><strong>Dependencies:</strong> <span class="empty">None</span></p>
-    <p><strong>Exports:</strong> <code>formatDateInTimeZone</code>, <code>formatDateTime</code>, <code>FormatDateTimeOptions</code>, <code>formatLocalDate</code>, <code>Iso8601Duration</code>, <code>parseIso8601Duration</code>, <code>toIso8601DurationMilliseconds</code></p>
+    <p><strong>Exports:</strong> <code>addLocalDays</code>, <code>addLocalMonths</code>, <code>formatDateInTimeZone</code>, <code>formatDateTime</code>, <code>FormatDateTimeOptions</code>, <code>formatLocalDate</code>, <code>Iso8601Duration</code>, <code>parseIso8601Duration</code>, <code>parseLocalDate</code>, <code>startOfLocalDay</code>, <code>startOfLocalMonth</code>, <code>toIso8601DurationMilliseconds</code></p>
+  </article><article class="item" data-search="src/date/localCalendar.test.ts src/date/index.ts">
+    <h3>src/date/localCalendar.test.ts</h3>
+    <p class="muted">Referenced module</p>
+    <p><strong>Dependencies:</strong> <code>src/date/index.ts</code></p>
+    <p><strong>Exports:</strong> <span class="empty">None</span></p>
   </article><article class="item" data-search="src/date/parseIso8601Duration.ts src/date/types.ts parseIso8601Duration">
     <h3>src/date/parseIso8601Duration.ts</h3>
     <p class="muted">Referenced module</p>
     <p><strong>Dependencies:</strong> <code>src/date/types.ts</code></p>
     <p><strong>Exports:</strong> <code>parseIso8601Duration</code></p>
+  </article><article class="item" data-search="src/date/parseLocalDate.ts src/date/createLocalDate.ts parseLocalDate">
+    <h3>src/date/parseLocalDate.ts</h3>
+    <p class="muted">Referenced module</p>
+    <p><strong>Dependencies:</strong> <code>src/date/createLocalDate.ts</code></p>
+    <p><strong>Exports:</strong> <code>parseLocalDate</code></p>
+  </article><article class="item" data-search="src/date/startOfLocalDay.ts src/date/createLocalDate.ts startOfLocalDay">
+    <h3>src/date/startOfLocalDay.ts</h3>
+    <p class="muted">Referenced module</p>
+    <p><strong>Dependencies:</strong> <code>src/date/createLocalDate.ts</code></p>
+    <p><strong>Exports:</strong> <code>startOfLocalDay</code></p>
+  </article><article class="item" data-search="src/date/startOfLocalMonth.ts src/date/createLocalDate.ts startOfLocalMonth">
+    <h3>src/date/startOfLocalMonth.ts</h3>
+    <p class="muted">Referenced module</p>
+    <p><strong>Dependencies:</strong> <code>src/date/createLocalDate.ts</code></p>
+    <p><strong>Exports:</strong> <code>startOfLocalMonth</code></p>
   </article><article class="item" data-search="src/date/toIso8601DurationMilliseconds.ts src/date/types.ts toIso8601DurationMilliseconds">
     <h3>src/date/toIso8601DurationMilliseconds.ts</h3>
     <p class="muted">Referenced module</p>
@@ -2527,6 +2602,16 @@
     <p class="muted">Referenced module</p>
     <p><strong>Dependencies:</strong> <span class="empty">None</span></p>
     <p><strong>Exports:</strong> <code>stopProcess</code></p>
+  </article><article class="item" data-search="src/number/clamp.test.ts src/number/clamp.ts">
+    <h3>src/number/clamp.test.ts</h3>
+    <p class="muted">Referenced module</p>
+    <p><strong>Dependencies:</strong> <code>src/number/clamp.ts</code></p>
+    <p><strong>Exports:</strong> <span class="empty">None</span></p>
+  </article><article class="item" data-search="src/number/clamp.ts clamp">
+    <h3>src/number/clamp.ts</h3>
+    <p class="muted">Referenced module</p>
+    <p><strong>Dependencies:</strong> <span class="empty">None</span></p>
+    <p><strong>Exports:</strong> <code>clamp</code></p>
   </article><article class="item" data-search="src/number/formatBytes.test.ts src/number/formatBytes.ts">
     <h3>src/number/formatBytes.test.ts</h3>
     <p class="muted">Referenced module</p>
@@ -2537,11 +2622,11 @@
     <p class="muted">Referenced module</p>
     <p><strong>Dependencies:</strong> <span class="empty">None</span></p>
     <p><strong>Exports:</strong> <code>formatBytes</code></p>
-  </article><article class="item" data-search="src/number/index.ts formatBytes parseFiniteNumber parseNonNegativeNumber parseTcpPort">
+  </article><article class="item" data-search="src/number/index.ts clamp formatBytes parseFiniteNumber parseNonNegativeNumber parseTcpPort">
     <h3>src/number/index.ts</h3>
     <p class="muted">Referenced module</p>
     <p><strong>Dependencies:</strong> <span class="empty">None</span></p>
-    <p><strong>Exports:</strong> <code>formatBytes</code>, <code>parseFiniteNumber</code>, <code>parseNonNegativeNumber</code>, <code>parseTcpPort</code></p>
+    <p><strong>Exports:</strong> <code>clamp</code>, <code>formatBytes</code>, <code>parseFiniteNumber</code>, <code>parseNonNegativeNumber</code>, <code>parseTcpPort</code></p>
   </article><article class="item" data-search="src/number/parseFiniteNumber.ts parseFiniteNumber">
     <h3>src/number/parseFiniteNumber.ts</h3>
     <p class="muted">Referenced module</p>
@@ -3703,6 +3788,14 @@
   package__ankhorage_utility -.-&gt; module_src_concurrency_index_ts
   module_src_concurrency_types_ts[&quot;src/concurrency/types.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_concurrency_types_ts
+  module_src_date_addLocalDays_ts[&quot;src/date/addLocalDays.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_date_addLocalDays_ts
+  module_src_date_addLocalDays_ts --&gt; module_src_date_createLocalDate_ts
+  module_src_date_addLocalMonths_ts[&quot;src/date/addLocalMonths.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_date_addLocalMonths_ts
+  module_src_date_addLocalMonths_ts --&gt; module_src_date_createLocalDate_ts
+  module_src_date_createLocalDate_ts[&quot;src/date/createLocalDate.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_date_createLocalDate_ts
   module_src_date_date_test_ts[&quot;src/date/date.test.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_date_date_test_ts
   module_src_date_date_test_ts --&gt; module_src_date_index_ts
@@ -3715,9 +3808,21 @@
   package__ankhorage_utility -.-&gt; module_src_date_formatLocalDate_ts
   module_src_date_index_ts[&quot;src/date/index.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_date_index_ts
+  module_src_date_localCalendar_test_ts[&quot;src/date/localCalendar.test.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_date_localCalendar_test_ts
+  module_src_date_localCalendar_test_ts --&gt; module_src_date_index_ts
   module_src_date_parseIso8601Duration_ts[&quot;src/date/parseIso8601Duration.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_date_parseIso8601Duration_ts
   module_src_date_parseIso8601Duration_ts --&gt; module_src_date_types_ts
+  module_src_date_parseLocalDate_ts[&quot;src/date/parseLocalDate.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_date_parseLocalDate_ts
+  module_src_date_parseLocalDate_ts --&gt; module_src_date_createLocalDate_ts
+  module_src_date_startOfLocalDay_ts[&quot;src/date/startOfLocalDay.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_date_startOfLocalDay_ts
+  module_src_date_startOfLocalDay_ts --&gt; module_src_date_createLocalDate_ts
+  module_src_date_startOfLocalMonth_ts[&quot;src/date/startOfLocalMonth.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_date_startOfLocalMonth_ts
+  module_src_date_startOfLocalMonth_ts --&gt; module_src_date_createLocalDate_ts
   module_src_date_toIso8601DurationMilliseconds_ts[&quot;src/date/toIso8601DurationMilliseconds.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_date_toIso8601DurationMilliseconds_ts
   module_src_date_toIso8601DurationMilliseconds_ts --&gt; module_src_date_types_ts
@@ -4133,6 +4238,11 @@
   package__ankhorage_utility -.-&gt; module_src_node_process_runProcessWithTimeout_ts
   module_src_node_process_stopProcess_ts[&quot;src/node/process/stopProcess.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_node_process_stopProcess_ts
+  module_src_number_clamp_test_ts[&quot;src/number/clamp.test.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_number_clamp_test_ts
+  module_src_number_clamp_test_ts --&gt; module_src_number_clamp_ts
+  module_src_number_clamp_ts[&quot;src/number/clamp.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_number_clamp_ts
   module_src_number_formatBytes_test_ts[&quot;src/number/formatBytes.test.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_number_formatBytes_test_ts
   module_src_number_formatBytes_test_ts --&gt; module_src_number_formatBytes_ts
@@ -4702,6 +4812,14 @@
   package__ankhorage_utility -.-&gt; module_src_concurrency_index_ts
   module_src_concurrency_types_ts[&quot;src/concurrency/types.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_concurrency_types_ts
+  module_src_date_addLocalDays_ts[&quot;src/date/addLocalDays.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_date_addLocalDays_ts
+  module_src_date_addLocalDays_ts --&gt; module_src_date_createLocalDate_ts
+  module_src_date_addLocalMonths_ts[&quot;src/date/addLocalMonths.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_date_addLocalMonths_ts
+  module_src_date_addLocalMonths_ts --&gt; module_src_date_createLocalDate_ts
+  module_src_date_createLocalDate_ts[&quot;src/date/createLocalDate.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_date_createLocalDate_ts
   module_src_date_date_test_ts[&quot;src/date/date.test.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_date_date_test_ts
   module_src_date_date_test_ts --&gt; module_src_date_index_ts
@@ -4714,9 +4832,21 @@
   package__ankhorage_utility -.-&gt; module_src_date_formatLocalDate_ts
   module_src_date_index_ts[&quot;src/date/index.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_date_index_ts
+  module_src_date_localCalendar_test_ts[&quot;src/date/localCalendar.test.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_date_localCalendar_test_ts
+  module_src_date_localCalendar_test_ts --&gt; module_src_date_index_ts
   module_src_date_parseIso8601Duration_ts[&quot;src/date/parseIso8601Duration.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_date_parseIso8601Duration_ts
   module_src_date_parseIso8601Duration_ts --&gt; module_src_date_types_ts
+  module_src_date_parseLocalDate_ts[&quot;src/date/parseLocalDate.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_date_parseLocalDate_ts
+  module_src_date_parseLocalDate_ts --&gt; module_src_date_createLocalDate_ts
+  module_src_date_startOfLocalDay_ts[&quot;src/date/startOfLocalDay.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_date_startOfLocalDay_ts
+  module_src_date_startOfLocalDay_ts --&gt; module_src_date_createLocalDate_ts
+  module_src_date_startOfLocalMonth_ts[&quot;src/date/startOfLocalMonth.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_date_startOfLocalMonth_ts
+  module_src_date_startOfLocalMonth_ts --&gt; module_src_date_createLocalDate_ts
   module_src_date_toIso8601DurationMilliseconds_ts[&quot;src/date/toIso8601DurationMilliseconds.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_date_toIso8601DurationMilliseconds_ts
   module_src_date_toIso8601DurationMilliseconds_ts --&gt; module_src_date_types_ts
@@ -5132,6 +5262,11 @@
   package__ankhorage_utility -.-&gt; module_src_node_process_runProcessWithTimeout_ts
   module_src_node_process_stopProcess_ts[&quot;src/node/process/stopProcess.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_node_process_stopProcess_ts
+  module_src_number_clamp_test_ts[&quot;src/number/clamp.test.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_number_clamp_test_ts
+  module_src_number_clamp_test_ts --&gt; module_src_number_clamp_ts
+  module_src_number_clamp_ts[&quot;src/number/clamp.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_number_clamp_ts
   module_src_number_formatBytes_test_ts[&quot;src/number/formatBytes.test.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_number_formatBytes_test_ts
   module_src_number_formatBytes_test_ts --&gt; module_src_number_formatBytes_ts
@@ -5643,12 +5778,19 @@
   module_src_concurrency_createKeyedAsyncMutex_ts[&quot;src/concurrency/createKeyedAsyncMutex.ts&quot;]
   module_src_concurrency_index_ts[&quot;src/concurrency/index.ts&quot;]
   module_src_concurrency_types_ts[&quot;src/concurrency/types.ts&quot;]
+  module_src_date_addLocalDays_ts[&quot;src/date/addLocalDays.ts&quot;]
+  module_src_date_addLocalMonths_ts[&quot;src/date/addLocalMonths.ts&quot;]
+  module_src_date_createLocalDate_ts[&quot;src/date/createLocalDate.ts&quot;]
   module_src_date_date_test_ts[&quot;src/date/date.test.ts&quot;]
   module_src_date_formatDateInTimeZone_ts[&quot;src/date/formatDateInTimeZone.ts&quot;]
   module_src_date_formatDateTime_ts[&quot;src/date/formatDateTime.ts&quot;]
   module_src_date_formatLocalDate_ts[&quot;src/date/formatLocalDate.ts&quot;]
   module_src_date_index_ts[&quot;src/date/index.ts&quot;]
+  module_src_date_localCalendar_test_ts[&quot;src/date/localCalendar.test.ts&quot;]
   module_src_date_parseIso8601Duration_ts[&quot;src/date/parseIso8601Duration.ts&quot;]
+  module_src_date_parseLocalDate_ts[&quot;src/date/parseLocalDate.ts&quot;]
+  module_src_date_startOfLocalDay_ts[&quot;src/date/startOfLocalDay.ts&quot;]
+  module_src_date_startOfLocalMonth_ts[&quot;src/date/startOfLocalMonth.ts&quot;]
   module_src_date_toIso8601DurationMilliseconds_ts[&quot;src/date/toIso8601DurationMilliseconds.ts&quot;]
   module_src_date_types_ts[&quot;src/date/types.ts&quot;]
   module_src_diagnostics_createDiagnostic_ts[&quot;src/diagnostics/createDiagnostic.ts&quot;]
@@ -5817,6 +5959,8 @@
   module_src_node_process_resolveProjectOwnedExecutableAsync_ts[&quot;src/node/process/resolveProjectOwnedExecutableAsync.ts&quot;]
   module_src_node_process_runProcessWithTimeout_ts[&quot;src/node/process/runProcessWithTimeout.ts&quot;]
   module_src_node_process_stopProcess_ts[&quot;src/node/process/stopProcess.ts&quot;]
+  module_src_number_clamp_test_ts[&quot;src/number/clamp.test.ts&quot;]
+  module_src_number_clamp_ts[&quot;src/number/clamp.ts&quot;]
   module_src_number_formatBytes_test_ts[&quot;src/number/formatBytes.test.ts&quot;]
   module_src_number_formatBytes_ts[&quot;src/number/formatBytes.ts&quot;]
   module_src_number_index_ts[&quot;src/number/index.ts&quot;]
@@ -6011,9 +6155,15 @@
   module_src_concurrency_createExclusiveKeyedAsyncCoordinator_ts --&gt; module_src_concurrency_types_ts
   module_src_concurrency_createKeyedAsyncMutex_test_ts --&gt; module_src_concurrency_createKeyedAsyncMutex_ts
   module_src_concurrency_createKeyedAsyncMutex_ts --&gt; module_src_concurrency_types_ts
+  module_src_date_addLocalDays_ts --&gt; module_src_date_createLocalDate_ts
+  module_src_date_addLocalMonths_ts --&gt; module_src_date_createLocalDate_ts
   module_src_date_date_test_ts --&gt; module_src_date_index_ts
   module_src_date_formatDateTime_ts --&gt; module_src_date_types_ts
+  module_src_date_localCalendar_test_ts --&gt; module_src_date_index_ts
   module_src_date_parseIso8601Duration_ts --&gt; module_src_date_types_ts
+  module_src_date_parseLocalDate_ts --&gt; module_src_date_createLocalDate_ts
+  module_src_date_startOfLocalDay_ts --&gt; module_src_date_createLocalDate_ts
+  module_src_date_startOfLocalMonth_ts --&gt; module_src_date_createLocalDate_ts
   module_src_date_toIso8601DurationMilliseconds_ts --&gt; module_src_date_types_ts
   module_src_diagnostics_createDiagnostic_ts --&gt; module_src_diagnostics_types_ts
   module_src_diagnostics_formatDiagnostic_ts --&gt; module_src_diagnostics_types_ts
@@ -6093,6 +6243,7 @@
   module_src_node_path_toPortablePath_test_ts --&gt; module_src_node_path_toPortablePath_ts
   module_src_node_path_toRelativeImportPath_ts --&gt; module_src_node_path_toPortablePath_ts
   module_src_node_process_openBrowser_test_ts --&gt; module_src_node_process_openBrowser_ts
+  module_src_number_clamp_test_ts --&gt; module_src_number_clamp_ts
   module_src_number_formatBytes_test_ts --&gt; module_src_number_formatBytes_ts
   module_src_number_parseNonNegativeNumber_ts --&gt; module_src_number_parseFiniteNumber_ts
   module_src_object_asRecord_ts --&gt; module_src_object_isRecord_ts
@@ -6239,12 +6390,19 @@
   module_src_concurrency_createKeyedAsyncMutex_ts[&quot;src/concurrency/createKeyedAsyncMutex.ts&quot;]
   module_src_concurrency_index_ts[&quot;src/concurrency/index.ts&quot;]
   module_src_concurrency_types_ts[&quot;src/concurrency/types.ts&quot;]
+  module_src_date_addLocalDays_ts[&quot;src/date/addLocalDays.ts&quot;]
+  module_src_date_addLocalMonths_ts[&quot;src/date/addLocalMonths.ts&quot;]
+  module_src_date_createLocalDate_ts[&quot;src/date/createLocalDate.ts&quot;]
   module_src_date_date_test_ts[&quot;src/date/date.test.ts&quot;]
   module_src_date_formatDateInTimeZone_ts[&quot;src/date/formatDateInTimeZone.ts&quot;]
   module_src_date_formatDateTime_ts[&quot;src/date/formatDateTime.ts&quot;]
   module_src_date_formatLocalDate_ts[&quot;src/date/formatLocalDate.ts&quot;]
   module_src_date_index_ts[&quot;src/date/index.ts&quot;]
+  module_src_date_localCalendar_test_ts[&quot;src/date/localCalendar.test.ts&quot;]
   module_src_date_parseIso8601Duration_ts[&quot;src/date/parseIso8601Duration.ts&quot;]
+  module_src_date_parseLocalDate_ts[&quot;src/date/parseLocalDate.ts&quot;]
+  module_src_date_startOfLocalDay_ts[&quot;src/date/startOfLocalDay.ts&quot;]
+  module_src_date_startOfLocalMonth_ts[&quot;src/date/startOfLocalMonth.ts&quot;]
   module_src_date_toIso8601DurationMilliseconds_ts[&quot;src/date/toIso8601DurationMilliseconds.ts&quot;]
   module_src_date_types_ts[&quot;src/date/types.ts&quot;]
   module_src_diagnostics_createDiagnostic_ts[&quot;src/diagnostics/createDiagnostic.ts&quot;]
@@ -6413,6 +6571,8 @@
   module_src_node_process_resolveProjectOwnedExecutableAsync_ts[&quot;src/node/process/resolveProjectOwnedExecutableAsync.ts&quot;]
   module_src_node_process_runProcessWithTimeout_ts[&quot;src/node/process/runProcessWithTimeout.ts&quot;]
   module_src_node_process_stopProcess_ts[&quot;src/node/process/stopProcess.ts&quot;]
+  module_src_number_clamp_test_ts[&quot;src/number/clamp.test.ts&quot;]
+  module_src_number_clamp_ts[&quot;src/number/clamp.ts&quot;]
   module_src_number_formatBytes_test_ts[&quot;src/number/formatBytes.test.ts&quot;]
   module_src_number_formatBytes_ts[&quot;src/number/formatBytes.ts&quot;]
   module_src_number_index_ts[&quot;src/number/index.ts&quot;]
@@ -6607,9 +6767,15 @@
   module_src_concurrency_createExclusiveKeyedAsyncCoordinator_ts --&gt; module_src_concurrency_types_ts
   module_src_concurrency_createKeyedAsyncMutex_test_ts --&gt; module_src_concurrency_createKeyedAsyncMutex_ts
   module_src_concurrency_createKeyedAsyncMutex_ts --&gt; module_src_concurrency_types_ts
+  module_src_date_addLocalDays_ts --&gt; module_src_date_createLocalDate_ts
+  module_src_date_addLocalMonths_ts --&gt; module_src_date_createLocalDate_ts
   module_src_date_date_test_ts --&gt; module_src_date_index_ts
   module_src_date_formatDateTime_ts --&gt; module_src_date_types_ts
+  module_src_date_localCalendar_test_ts --&gt; module_src_date_index_ts
   module_src_date_parseIso8601Duration_ts --&gt; module_src_date_types_ts
+  module_src_date_parseLocalDate_ts --&gt; module_src_date_createLocalDate_ts
+  module_src_date_startOfLocalDay_ts --&gt; module_src_date_createLocalDate_ts
+  module_src_date_startOfLocalMonth_ts --&gt; module_src_date_createLocalDate_ts
   module_src_date_toIso8601DurationMilliseconds_ts --&gt; module_src_date_types_ts
   module_src_diagnostics_createDiagnostic_ts --&gt; module_src_diagnostics_types_ts
   module_src_diagnostics_formatDiagnostic_ts --&gt; module_src_diagnostics_types_ts
@@ -6689,6 +6855,7 @@
   module_src_node_path_toPortablePath_test_ts --&gt; module_src_node_path_toPortablePath_ts
   module_src_node_path_toRelativeImportPath_ts --&gt; module_src_node_path_toPortablePath_ts
   module_src_node_process_openBrowser_test_ts --&gt; module_src_node_process_openBrowser_ts
+  module_src_number_clamp_test_ts --&gt; module_src_number_clamp_ts
   module_src_number_formatBytes_test_ts --&gt; module_src_number_formatBytes_ts
   module_src_number_parseNonNegativeNumber_ts --&gt; module_src_number_parseFiniteNumber_ts
   module_src_object_asRecord_ts --&gt; module_src_object_isRecord_ts
@@ -6837,12 +7004,19 @@
   module_src_concurrency_createKeyedAsyncMutex_ts[&quot;src/concurrency/createKeyedAsyncMutex.ts&quot;]
   module_src_concurrency_index_ts[&quot;src/concurrency/index.ts&quot;]
   module_src_concurrency_types_ts[&quot;src/concurrency/types.ts&quot;]
+  module_src_date_addLocalDays_ts[&quot;src/date/addLocalDays.ts&quot;]
+  module_src_date_addLocalMonths_ts[&quot;src/date/addLocalMonths.ts&quot;]
+  module_src_date_createLocalDate_ts[&quot;src/date/createLocalDate.ts&quot;]
   module_src_date_date_test_ts[&quot;src/date/date.test.ts&quot;]
   module_src_date_formatDateInTimeZone_ts[&quot;src/date/formatDateInTimeZone.ts&quot;]
   module_src_date_formatDateTime_ts[&quot;src/date/formatDateTime.ts&quot;]
   module_src_date_formatLocalDate_ts[&quot;src/date/formatLocalDate.ts&quot;]
   module_src_date_index_ts[&quot;src/date/index.ts&quot;]
+  module_src_date_localCalendar_test_ts[&quot;src/date/localCalendar.test.ts&quot;]
   module_src_date_parseIso8601Duration_ts[&quot;src/date/parseIso8601Duration.ts&quot;]
+  module_src_date_parseLocalDate_ts[&quot;src/date/parseLocalDate.ts&quot;]
+  module_src_date_startOfLocalDay_ts[&quot;src/date/startOfLocalDay.ts&quot;]
+  module_src_date_startOfLocalMonth_ts[&quot;src/date/startOfLocalMonth.ts&quot;]
   module_src_date_toIso8601DurationMilliseconds_ts[&quot;src/date/toIso8601DurationMilliseconds.ts&quot;]
   module_src_date_types_ts[&quot;src/date/types.ts&quot;]
   module_src_diagnostics_createDiagnostic_ts[&quot;src/diagnostics/createDiagnostic.ts&quot;]
@@ -7011,6 +7185,8 @@
   module_src_node_process_resolveProjectOwnedExecutableAsync_ts[&quot;src/node/process/resolveProjectOwnedExecutableAsync.ts&quot;]
   module_src_node_process_runProcessWithTimeout_ts[&quot;src/node/process/runProcessWithTimeout.ts&quot;]
   module_src_node_process_stopProcess_ts[&quot;src/node/process/stopProcess.ts&quot;]
+  module_src_number_clamp_test_ts[&quot;src/number/clamp.test.ts&quot;]
+  module_src_number_clamp_ts[&quot;src/number/clamp.ts&quot;]
   module_src_number_formatBytes_test_ts[&quot;src/number/formatBytes.test.ts&quot;]
   module_src_number_formatBytes_ts[&quot;src/number/formatBytes.ts&quot;]
   module_src_number_index_ts[&quot;src/number/index.ts&quot;]
@@ -7252,12 +7428,19 @@
   module_src_concurrency_createKeyedAsyncMutex_ts[&quot;src/concurrency/createKeyedAsyncMutex.ts&quot;]
   module_src_concurrency_index_ts[&quot;src/concurrency/index.ts&quot;]
   module_src_concurrency_types_ts[&quot;src/concurrency/types.ts&quot;]
+  module_src_date_addLocalDays_ts[&quot;src/date/addLocalDays.ts&quot;]
+  module_src_date_addLocalMonths_ts[&quot;src/date/addLocalMonths.ts&quot;]
+  module_src_date_createLocalDate_ts[&quot;src/date/createLocalDate.ts&quot;]
   module_src_date_date_test_ts[&quot;src/date/date.test.ts&quot;]
   module_src_date_formatDateInTimeZone_ts[&quot;src/date/formatDateInTimeZone.ts&quot;]
   module_src_date_formatDateTime_ts[&quot;src/date/formatDateTime.ts&quot;]
   module_src_date_formatLocalDate_ts[&quot;src/date/formatLocalDate.ts&quot;]
   module_src_date_index_ts[&quot;src/date/index.ts&quot;]
+  module_src_date_localCalendar_test_ts[&quot;src/date/localCalendar.test.ts&quot;]
   module_src_date_parseIso8601Duration_ts[&quot;src/date/parseIso8601Duration.ts&quot;]
+  module_src_date_parseLocalDate_ts[&quot;src/date/parseLocalDate.ts&quot;]
+  module_src_date_startOfLocalDay_ts[&quot;src/date/startOfLocalDay.ts&quot;]
+  module_src_date_startOfLocalMonth_ts[&quot;src/date/startOfLocalMonth.ts&quot;]
   module_src_date_toIso8601DurationMilliseconds_ts[&quot;src/date/toIso8601DurationMilliseconds.ts&quot;]
   module_src_date_types_ts[&quot;src/date/types.ts&quot;]
   module_src_diagnostics_createDiagnostic_ts[&quot;src/diagnostics/createDiagnostic.ts&quot;]
@@ -7426,6 +7609,8 @@
   module_src_node_process_resolveProjectOwnedExecutableAsync_ts[&quot;src/node/process/resolveProjectOwnedExecutableAsync.ts&quot;]
   module_src_node_process_runProcessWithTimeout_ts[&quot;src/node/process/runProcessWithTimeout.ts&quot;]
   module_src_node_process_stopProcess_ts[&quot;src/node/process/stopProcess.ts&quot;]
+  module_src_number_clamp_test_ts[&quot;src/number/clamp.test.ts&quot;]
+  module_src_number_clamp_ts[&quot;src/number/clamp.ts&quot;]
   module_src_number_formatBytes_test_ts[&quot;src/number/formatBytes.test.ts&quot;]
   module_src_number_formatBytes_ts[&quot;src/number/formatBytes.ts&quot;]
   module_src_number_index_ts[&quot;src/number/index.ts&quot;]
@@ -7979,6 +8164,33 @@ Runtime is bounded by at most 64 predicate evaluations after the endpoint checks
     <p>Run one keyed async operation while rejecting overlapping work for the same key.</p>
 </article>
     </section>
+  </section><section id="view-src-date-addlocaldays-ts" class="view" data-view="src/date/addLocalDays.ts" hidden>
+    <section class="panel">
+      <h2>src/date/addLocalDays.ts</h2>
+      <article class="item" data-search="addLocalDays src/date/addLocalDays.ts Move a Date by whole local calendar days and return local midnight, independent of DST offset changes.">
+    <h3>addLocalDays</h3>
+    <p class="muted"><code>src/date/addLocalDays.ts:4:1</code></p>
+    <p>Move a Date by whole local calendar days and return local midnight, independent of DST offset changes.</p>
+</article>
+    </section>
+  </section><section id="view-src-date-addlocalmonths-ts" class="view" data-view="src/date/addLocalMonths.ts" hidden>
+    <section class="panel">
+      <h2>src/date/addLocalMonths.ts</h2>
+      <article class="item" data-search="addLocalMonths src/date/addLocalMonths.ts Move a Date by whole local calendar months, clamping the day to the target month&#39;s last day, and return local midnight.">
+    <h3>addLocalMonths</h3>
+    <p class="muted"><code>src/date/addLocalMonths.ts:4:1</code></p>
+    <p>Move a Date by whole local calendar months, clamping the day to the target month&#39;s last day, and return local midnight.</p>
+</article>
+    </section>
+  </section><section id="view-src-date-createlocaldate-ts" class="view" data-view="src/date/createLocalDate.ts" hidden>
+    <section class="panel">
+      <h2>src/date/createLocalDate.ts</h2>
+      <article class="item" data-search="createLocalDate src/date/createLocalDate.ts Create local midnight for calendar fields, preserving years below 100 and normalizing overflow.">
+    <h3>createLocalDate</h3>
+    <p class="muted"><code>src/date/createLocalDate.ts:2:1</code></p>
+    <p>Create local midnight for calendar fields, preserving years below 100 and normalizing overflow.</p>
+</article>
+    </section>
   </section><section id="view-src-date-formatdateintimezone-ts" class="view" data-view="src/date/formatDateInTimeZone.ts" hidden>
     <section class="panel">
       <h2>src/date/formatDateInTimeZone.ts</h2>
@@ -8010,6 +8222,15 @@ Runtime is bounded by at most 64 predicate evaluations after the endpoint checks
     <p>Format a Date&#39;s local calendar fields as a zero-padded `YYYY-MM-DD` identifier.</p>
 </article>
     </section>
+  </section><section id="view-src-date-localcalendar-test-ts" class="view" data-view="src/date/localCalendar.test.ts" hidden>
+    <section class="panel">
+      <h2>src/date/localCalendar.test.ts</h2>
+      <article class="item" data-search="format src/date/localCalendar.test.ts ">
+    <h3>format</h3>
+    <p class="muted"><code>src/date/localCalendar.test.ts:12:7</code></p>
+    <p class="empty">No description available.</p>
+</article>
+    </section>
   </section><section id="view-src-date-parseiso8601duration-ts" class="view" data-view="src/date/parseIso8601Duration.ts" hidden>
     <section class="panel">
       <h2>src/date/parseIso8601Duration.ts</h2>
@@ -8021,6 +8242,33 @@ Runtime is bounded by at most 64 predicate evaluations after the endpoint checks
     <h3>parseDurationPart</h3>
     <p class="muted"><code>src/date/parseIso8601Duration.ts:22:1</code></p>
     <p>Read one optional duration component, accepting ISO-8601&#39;s decimal comma notation.</p>
+</article>
+    </section>
+  </section><section id="view-src-date-parselocaldate-ts" class="view" data-view="src/date/parseLocalDate.ts" hidden>
+    <section class="panel">
+      <h2>src/date/parseLocalDate.ts</h2>
+      <article class="item" data-search="parseLocalDate src/date/parseLocalDate.ts Parse a strict `YYYY-MM-DD` calendar date as local midnight without applying a UTC offset. Malformed or impossible dates return `undefined`.">
+    <h3>parseLocalDate</h3>
+    <p class="muted"><code>src/date/parseLocalDate.ts:6:1</code></p>
+    <p>Parse a strict `YYYY-MM-DD` calendar date as local midnight without applying a UTC offset. Malformed or impossible dates return `undefined`.</p>
+</article>
+    </section>
+  </section><section id="view-src-date-startoflocalday-ts" class="view" data-view="src/date/startOfLocalDay.ts" hidden>
+    <section class="panel">
+      <h2>src/date/startOfLocalDay.ts</h2>
+      <article class="item" data-search="startOfLocalDay src/date/startOfLocalDay.ts Normalize a Date to local midnight of its local calendar day.">
+    <h3>startOfLocalDay</h3>
+    <p class="muted"><code>src/date/startOfLocalDay.ts:4:1</code></p>
+    <p>Normalize a Date to local midnight of its local calendar day.</p>
+</article>
+    </section>
+  </section><section id="view-src-date-startoflocalmonth-ts" class="view" data-view="src/date/startOfLocalMonth.ts" hidden>
+    <section class="panel">
+      <h2>src/date/startOfLocalMonth.ts</h2>
+      <article class="item" data-search="startOfLocalMonth src/date/startOfLocalMonth.ts Normalize a Date to local midnight of the first day of its local calendar month.">
+    <h3>startOfLocalMonth</h3>
+    <p class="muted"><code>src/date/startOfLocalMonth.ts:4:1</code></p>
+    <p>Normalize a Date to local midnight of the first day of its local calendar month.</p>
 </article>
     </section>
   </section><section id="view-src-date-toiso8601durationmilliseconds-ts" class="view" data-view="src/date/toIso8601DurationMilliseconds.ts" hidden>
@@ -9046,6 +9294,15 @@ between validation and connection establishment.</p>
     <h3>stopProcess</h3>
     <p class="muted"><code>src/node/process/stopProcess.ts:4:1</code></p>
     <p>Stop a child-process group when possible and fall back to stopping the child process itself.</p>
+</article>
+    </section>
+  </section><section id="view-src-number-clamp-ts" class="view" data-view="src/number/clamp.ts" hidden>
+    <section class="panel">
+      <h2>src/number/clamp.ts</h2>
+      <article class="item" data-search="clamp src/number/clamp.ts Constrains a number to the inclusive range from `min` to `max`. Throws a `RangeError` when a bound is `NaN` or `min` is greater than `max`; a `NaN` value is returned unchanged.">
+    <h3>clamp</h3>
+    <p class="muted"><code>src/number/clamp.ts:2:1</code></p>
+    <p>Constrains a number to the inclusive range from `min` to `max`. Throws a `RangeError` when a bound is `NaN` or `min` is greater than `max`; a `NaN` value is returned unchanged.</p>
 </article>
     </section>
   </section><section id="view-src-number-formatbytes-ts" class="view" data-view="src/number/formatBytes.ts" hidden>

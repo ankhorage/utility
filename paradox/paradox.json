@@ -18,7 +18,7 @@
     {
       "id": "npm",
       "label": "npm",
-      "value": "v1.12.0",
+      "value": "v1.13.0",
       "color": "cb3837"
     },
     {
@@ -481,6 +481,34 @@
       ]
     },
     {
+      "path": "src/date/addLocalDays.ts",
+      "isEntrypoint": false,
+      "dependencies": [
+        "src/date/createLocalDate.ts"
+      ],
+      "exports": [
+        "addLocalDays"
+      ]
+    },
+    {
+      "path": "src/date/addLocalMonths.ts",
+      "isEntrypoint": false,
+      "dependencies": [
+        "src/date/createLocalDate.ts"
+      ],
+      "exports": [
+        "addLocalMonths"
+      ]
+    },
+    {
+      "path": "src/date/createLocalDate.ts",
+      "isEntrypoint": false,
+      "dependencies": [],
+      "exports": [
+        "createLocalDate"
+      ]
+    },
+    {
       "path": "src/date/date.test.ts",
       "isEntrypoint": false,
       "dependencies": [
@@ -519,14 +547,27 @@
       "isEntrypoint": false,
       "dependencies": [],
       "exports": [
+        "addLocalDays",
+        "addLocalMonths",
         "formatDateInTimeZone",
         "formatDateTime",
         "FormatDateTimeOptions",
         "formatLocalDate",
         "Iso8601Duration",
         "parseIso8601Duration",
+        "parseLocalDate",
+        "startOfLocalDay",
+        "startOfLocalMonth",
         "toIso8601DurationMilliseconds"
       ]
+    },
+    {
+      "path": "src/date/localCalendar.test.ts",
+      "isEntrypoint": false,
+      "dependencies": [
+        "src/date/index.ts"
+      ],
+      "exports": []
     },
     {
       "path": "src/date/parseIso8601Duration.ts",
@@ -536,6 +577,36 @@
       ],
       "exports": [
         "parseIso8601Duration"
+      ]
+    },
+    {
+      "path": "src/date/parseLocalDate.ts",
+      "isEntrypoint": false,
+      "dependencies": [
+        "src/date/createLocalDate.ts"
+      ],
+      "exports": [
+        "parseLocalDate"
+      ]
+    },
+    {
+      "path": "src/date/startOfLocalDay.ts",
+      "isEntrypoint": false,
+      "dependencies": [
+        "src/date/createLocalDate.ts"
+      ],
+      "exports": [
+        "startOfLocalDay"
+      ]
+    },
+    {
+      "path": "src/date/startOfLocalMonth.ts",
+      "isEntrypoint": false,
+      "dependencies": [
+        "src/date/createLocalDate.ts"
+      ],
+      "exports": [
+        "startOfLocalMonth"
       ]
     },
     {
@@ -2065,6 +2136,22 @@
       ]
     },
     {
+      "path": "src/number/clamp.test.ts",
+      "isEntrypoint": false,
+      "dependencies": [
+        "src/number/clamp.ts"
+      ],
+      "exports": []
+    },
+    {
+      "path": "src/number/clamp.ts",
+      "isEntrypoint": false,
+      "dependencies": [],
+      "exports": [
+        "clamp"
+      ]
+    },
+    {
       "path": "src/number/formatBytes.test.ts",
       "isEntrypoint": false,
       "dependencies": [
@@ -2085,6 +2172,7 @@
       "isEntrypoint": false,
       "dependencies": [],
       "exports": [
+        "clamp",
         "formatBytes",
         "parseFiniteNumber",
         "parseNonNegativeNumber",
@@ -4540,6 +4628,39 @@
       }
     },
     {
+      "name": "addLocalDays",
+      "description": "Move a Date by whole local calendar days and return local midnight, independent of DST offset changes.",
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/date/addLocalDays.ts",
+        "line": 4,
+        "column": 1
+      }
+    },
+    {
+      "name": "addLocalMonths",
+      "description": "Move a Date by whole local calendar months, clamping the day to the target month's last day, and return local midnight.",
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/date/addLocalMonths.ts",
+        "line": 4,
+        "column": 1
+      }
+    },
+    {
+      "name": "createLocalDate",
+      "description": "Create local midnight for calendar fields, preserving years below 100 and normalizing overflow.",
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/date/createLocalDate.ts",
+        "line": 2,
+        "column": 1
+      }
+    },
+    {
       "name": "formatDateInTimeZone",
       "description": "Format an instant's calendar date in an IANA timezone as a zero-padded `YYYY-MM-DD` identifier.",
       "see": [],
@@ -4584,6 +4705,17 @@
       }
     },
     {
+      "name": "format",
+      "description": null,
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/date/localCalendar.test.ts",
+        "line": 12,
+        "column": 7
+      }
+    },
+    {
       "name": "parseIso8601Duration",
       "description": "Parse a positive ISO-8601 duration while preserving its separate calendar and clock units.",
       "see": [],
@@ -4602,6 +4734,39 @@
       "sourceLocation": {
         "filePath": "src/date/parseIso8601Duration.ts",
         "line": 22,
+        "column": 1
+      }
+    },
+    {
+      "name": "parseLocalDate",
+      "description": "Parse a strict `YYYY-MM-DD` calendar date as local midnight without applying a UTC offset. Malformed or impossible dates return `undefined`.",
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/date/parseLocalDate.ts",
+        "line": 6,
+        "column": 1
+      }
+    },
+    {
+      "name": "startOfLocalDay",
+      "description": "Normalize a Date to local midnight of its local calendar day.",
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/date/startOfLocalDay.ts",
+        "line": 4,
+        "column": 1
+      }
+    },
+    {
+      "name": "startOfLocalMonth",
+      "description": "Normalize a Date to local midnight of the first day of its local calendar month.",
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/date/startOfLocalMonth.ts",
+        "line": 4,
         "column": 1
       }
     },
@@ -6109,6 +6274,17 @@
       "sourceLocation": {
         "filePath": "src/node/process/stopProcess.ts",
         "line": 4,
+        "column": 1
+      }
+    },
+    {
+      "name": "clamp",
+      "description": "Constrains a number to the inclusive range from `min` to `max`. Throws a `RangeError` when a bound is `NaN` or `min` is greater than `max`; a `NaN` value is returned unchanged.",
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/number/clamp.ts",
+        "line": 2,
         "column": 1
       }
     },
@@ -8038,6 +8214,16 @@
         "sourcePath": "src/concurrency/index.ts"
       },
       {
+        "fromPath": "src/date/addLocalDays.ts",
+        "toPath": "src/date/createLocalDate.ts",
+        "sourcePath": "src/date/addLocalDays.ts"
+      },
+      {
+        "fromPath": "src/date/addLocalMonths.ts",
+        "toPath": "src/date/createLocalDate.ts",
+        "sourcePath": "src/date/addLocalMonths.ts"
+      },
+      {
         "fromPath": "src/date/date.test.ts",
         "toPath": "src/date/index.ts",
         "sourcePath": "src/date/date.test.ts"
@@ -8046,6 +8232,16 @@
         "fromPath": "src/date/formatDateTime.ts",
         "toPath": "src/date/types.ts",
         "sourcePath": "src/date/formatDateTime.ts"
+      },
+      {
+        "fromPath": "src/date/index.ts",
+        "toPath": "src/date/addLocalDays.ts",
+        "sourcePath": "src/date/index.ts"
+      },
+      {
+        "fromPath": "src/date/index.ts",
+        "toPath": "src/date/addLocalMonths.ts",
+        "sourcePath": "src/date/index.ts"
       },
       {
         "fromPath": "src/date/index.ts",
@@ -8069,6 +8265,21 @@
       },
       {
         "fromPath": "src/date/index.ts",
+        "toPath": "src/date/parseLocalDate.ts",
+        "sourcePath": "src/date/index.ts"
+      },
+      {
+        "fromPath": "src/date/index.ts",
+        "toPath": "src/date/startOfLocalDay.ts",
+        "sourcePath": "src/date/index.ts"
+      },
+      {
+        "fromPath": "src/date/index.ts",
+        "toPath": "src/date/startOfLocalMonth.ts",
+        "sourcePath": "src/date/index.ts"
+      },
+      {
+        "fromPath": "src/date/index.ts",
         "toPath": "src/date/toIso8601DurationMilliseconds.ts",
         "sourcePath": "src/date/index.ts"
       },
@@ -8078,9 +8289,29 @@
         "sourcePath": "src/date/index.ts"
       },
       {
+        "fromPath": "src/date/localCalendar.test.ts",
+        "toPath": "src/date/index.ts",
+        "sourcePath": "src/date/localCalendar.test.ts"
+      },
+      {
         "fromPath": "src/date/parseIso8601Duration.ts",
         "toPath": "src/date/types.ts",
         "sourcePath": "src/date/parseIso8601Duration.ts"
+      },
+      {
+        "fromPath": "src/date/parseLocalDate.ts",
+        "toPath": "src/date/createLocalDate.ts",
+        "sourcePath": "src/date/parseLocalDate.ts"
+      },
+      {
+        "fromPath": "src/date/startOfLocalDay.ts",
+        "toPath": "src/date/createLocalDate.ts",
+        "sourcePath": "src/date/startOfLocalDay.ts"
+      },
+      {
+        "fromPath": "src/date/startOfLocalMonth.ts",
+        "toPath": "src/date/createLocalDate.ts",
+        "sourcePath": "src/date/startOfLocalMonth.ts"
       },
       {
         "fromPath": "src/date/toIso8601DurationMilliseconds.ts",
@@ -8603,9 +8834,19 @@
         "sourcePath": "src/media/index.ts"
       },
       {
+        "fromPath": "src/number/clamp.test.ts",
+        "toPath": "src/number/clamp.ts",
+        "sourcePath": "src/number/clamp.test.ts"
+      },
+      {
         "fromPath": "src/number/formatBytes.test.ts",
         "toPath": "src/number/formatBytes.ts",
         "sourcePath": "src/number/formatBytes.test.ts"
+      },
+      {
+        "fromPath": "src/number/index.ts",
+        "toPath": "src/number/clamp.ts",
+        "sourcePath": "src/number/index.ts"
       },
       {
         "fromPath": "src/number/index.ts",
@@ -10509,6 +10750,18 @@
         "sourcePath": "src/concurrency/createKeyedAsyncMutex.ts"
       },
       {
+        "fromSymbol": "addLocalDays",
+        "toSymbol": "createLocalDate",
+        "callExpression": "createLocalDate",
+        "sourcePath": "src/date/addLocalDays.ts"
+      },
+      {
+        "fromSymbol": "addLocalMonths",
+        "toSymbol": "createLocalDate",
+        "callExpression": "createLocalDate",
+        "sourcePath": "src/date/addLocalMonths.ts"
+      },
+      {
         "fromSymbol": "src/date/date.test.ts",
         "toSymbol": "describe",
         "callExpression": "describe",
@@ -10557,10 +10810,88 @@
         "sourcePath": "src/date/formatDateInTimeZone.ts"
       },
       {
+        "fromSymbol": "format",
+        "toSymbol": "formatLocalDate",
+        "callExpression": "formatLocalDate",
+        "sourcePath": "src/date/localCalendar.test.ts"
+      },
+      {
+        "fromSymbol": "src/date/localCalendar.test.ts",
+        "toSymbol": "describe",
+        "callExpression": "describe",
+        "sourcePath": "src/date/localCalendar.test.ts"
+      },
+      {
+        "fromSymbol": "src/date/localCalendar.test.ts",
+        "toSymbol": "it",
+        "callExpression": "it",
+        "sourcePath": "src/date/localCalendar.test.ts"
+      },
+      {
+        "fromSymbol": "src/date/localCalendar.test.ts",
+        "toSymbol": "parseLocalDate",
+        "callExpression": "parseLocalDate",
+        "sourcePath": "src/date/localCalendar.test.ts"
+      },
+      {
+        "fromSymbol": "src/date/localCalendar.test.ts",
+        "toSymbol": "expect",
+        "callExpression": "expect",
+        "sourcePath": "src/date/localCalendar.test.ts"
+      },
+      {
+        "fromSymbol": "src/date/localCalendar.test.ts",
+        "toSymbol": "format",
+        "callExpression": "format",
+        "sourcePath": "src/date/localCalendar.test.ts"
+      },
+      {
+        "fromSymbol": "src/date/localCalendar.test.ts",
+        "toSymbol": "addLocalDays",
+        "callExpression": "addLocalDays",
+        "sourcePath": "src/date/localCalendar.test.ts"
+      },
+      {
+        "fromSymbol": "src/date/localCalendar.test.ts",
+        "toSymbol": "addLocalMonths",
+        "callExpression": "addLocalMonths",
+        "sourcePath": "src/date/localCalendar.test.ts"
+      },
+      {
+        "fromSymbol": "src/date/localCalendar.test.ts",
+        "toSymbol": "startOfLocalDay",
+        "callExpression": "startOfLocalDay",
+        "sourcePath": "src/date/localCalendar.test.ts"
+      },
+      {
+        "fromSymbol": "src/date/localCalendar.test.ts",
+        "toSymbol": "startOfLocalMonth",
+        "callExpression": "startOfLocalMonth",
+        "sourcePath": "src/date/localCalendar.test.ts"
+      },
+      {
         "fromSymbol": "parseIso8601Duration",
         "toSymbol": "parseDurationPart",
         "callExpression": "parseDurationPart",
         "sourcePath": "src/date/parseIso8601Duration.ts"
+      },
+      {
+        "fromSymbol": "parseLocalDate",
+        "toSymbol": "createLocalDate",
+        "callExpression": "createLocalDate",
+        "sourcePath": "src/date/parseLocalDate.ts"
+      },
+      {
+        "fromSymbol": "startOfLocalDay",
+        "toSymbol": "createLocalDate",
+        "callExpression": "createLocalDate",
+        "sourcePath": "src/date/startOfLocalDay.ts"
+      },
+      {
+        "fromSymbol": "startOfLocalMonth",
+        "toSymbol": "createLocalDate",
+        "callExpression": "createLocalDate",
+        "sourcePath": "src/date/startOfLocalMonth.ts"
       },
       {
         "fromSymbol": "src/diagnostics/highestSeverity.ts",
@@ -11119,6 +11450,30 @@
         "toSymbol": "isValue",
         "callExpression": "isValue",
         "sourcePath": "src/json/parseJsonWithFallback.ts"
+      },
+      {
+        "fromSymbol": "src/number/clamp.test.ts",
+        "toSymbol": "describe",
+        "callExpression": "describe",
+        "sourcePath": "src/number/clamp.test.ts"
+      },
+      {
+        "fromSymbol": "src/number/clamp.test.ts",
+        "toSymbol": "test",
+        "callExpression": "test",
+        "sourcePath": "src/number/clamp.test.ts"
+      },
+      {
+        "fromSymbol": "src/number/clamp.test.ts",
+        "toSymbol": "expect",
+        "callExpression": "expect",
+        "sourcePath": "src/number/clamp.test.ts"
+      },
+      {
+        "fromSymbol": "src/number/clamp.test.ts",
+        "toSymbol": "clamp",
+        "callExpression": "clamp",
+        "sourcePath": "src/number/clamp.test.ts"
       },
       {
         "fromSymbol": "src/number/formatBytes.test.ts",

@@ -104,6 +104,14 @@ graph TD
   package__ankhorage_utility -.-> module_src_concurrency_index_ts
   module_src_concurrency_types_ts["src/concurrency/types.ts"]
   package__ankhorage_utility -.-> module_src_concurrency_types_ts
+  module_src_date_addLocalDays_ts["src/date/addLocalDays.ts"]
+  package__ankhorage_utility -.-> module_src_date_addLocalDays_ts
+  module_src_date_addLocalDays_ts --> module_src_date_createLocalDate_ts
+  module_src_date_addLocalMonths_ts["src/date/addLocalMonths.ts"]
+  package__ankhorage_utility -.-> module_src_date_addLocalMonths_ts
+  module_src_date_addLocalMonths_ts --> module_src_date_createLocalDate_ts
+  module_src_date_createLocalDate_ts["src/date/createLocalDate.ts"]
+  package__ankhorage_utility -.-> module_src_date_createLocalDate_ts
   module_src_date_date_test_ts["src/date/date.test.ts"]
   package__ankhorage_utility -.-> module_src_date_date_test_ts
   module_src_date_date_test_ts --> module_src_date_index_ts
@@ -116,9 +124,21 @@ graph TD
   package__ankhorage_utility -.-> module_src_date_formatLocalDate_ts
   module_src_date_index_ts["src/date/index.ts"]
   package__ankhorage_utility -.-> module_src_date_index_ts
+  module_src_date_localCalendar_test_ts["src/date/localCalendar.test.ts"]
+  package__ankhorage_utility -.-> module_src_date_localCalendar_test_ts
+  module_src_date_localCalendar_test_ts --> module_src_date_index_ts
   module_src_date_parseIso8601Duration_ts["src/date/parseIso8601Duration.ts"]
   package__ankhorage_utility -.-> module_src_date_parseIso8601Duration_ts
   module_src_date_parseIso8601Duration_ts --> module_src_date_types_ts
+  module_src_date_parseLocalDate_ts["src/date/parseLocalDate.ts"]
+  package__ankhorage_utility -.-> module_src_date_parseLocalDate_ts
+  module_src_date_parseLocalDate_ts --> module_src_date_createLocalDate_ts
+  module_src_date_startOfLocalDay_ts["src/date/startOfLocalDay.ts"]
+  package__ankhorage_utility -.-> module_src_date_startOfLocalDay_ts
+  module_src_date_startOfLocalDay_ts --> module_src_date_createLocalDate_ts
+  module_src_date_startOfLocalMonth_ts["src/date/startOfLocalMonth.ts"]
+  package__ankhorage_utility -.-> module_src_date_startOfLocalMonth_ts
+  module_src_date_startOfLocalMonth_ts --> module_src_date_createLocalDate_ts
   module_src_date_toIso8601DurationMilliseconds_ts["src/date/toIso8601DurationMilliseconds.ts"]
   package__ankhorage_utility -.-> module_src_date_toIso8601DurationMilliseconds_ts
   module_src_date_toIso8601DurationMilliseconds_ts --> module_src_date_types_ts
@@ -534,6 +554,11 @@ graph TD
   package__ankhorage_utility -.-> module_src_node_process_runProcessWithTimeout_ts
   module_src_node_process_stopProcess_ts["src/node/process/stopProcess.ts"]
   package__ankhorage_utility -.-> module_src_node_process_stopProcess_ts
+  module_src_number_clamp_test_ts["src/number/clamp.test.ts"]
+  package__ankhorage_utility -.-> module_src_number_clamp_test_ts
+  module_src_number_clamp_test_ts --> module_src_number_clamp_ts
+  module_src_number_clamp_ts["src/number/clamp.ts"]
+  package__ankhorage_utility -.-> module_src_number_clamp_ts
   module_src_number_formatBytes_test_ts["src/number/formatBytes.test.ts"]
   package__ankhorage_utility -.-> module_src_number_formatBytes_test_ts
   module_src_number_formatBytes_test_ts --> module_src_number_formatBytes_ts

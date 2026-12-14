@@ -1,5 +1,12 @@
 # @ankhorage/utility
 
+## 1.13.0
+
+### Minor Changes
+
+- 112b310: Add `clamp` to `@ankhorage/utility/number` for constraining a number to an inclusive range.
+- 17481e1: Add `parseLocalDate`, `addLocalDays`, `addLocalMonths`, `startOfLocalDay` and `startOfLocalMonth` to `@ankhorage/utility/date` for timezone-free local calendar-date handling.
+
 ## 1.12.0
 
 ### Minor Changes
