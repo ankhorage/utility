@@ -1,6 +1,11 @@
+export { addLocalDays } from './addLocalDays.js';
+export { addLocalMonths } from './addLocalMonths.js';
 export { formatDateInTimeZone } from './formatDateInTimeZone.js';
 export { formatDateTime } from './formatDateTime.js';
 export { formatLocalDate } from './formatLocalDate.js';
 export { parseIso8601Duration } from './parseIso8601Duration.js';
+export { parseLocalDate } from './parseLocalDate.js';
+export { startOfLocalDay } from './startOfLocalDay.js';
+export { startOfLocalMonth } from './startOfLocalMonth.js';
 export { toIso8601DurationMilliseconds } from './toIso8601DurationMilliseconds.js';
 export type { FormatDateTimeOptions, Iso8601Duration } from './types.js';
