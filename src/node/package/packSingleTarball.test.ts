@@ -59,3 +59,19 @@ test('throws when the destination does not contain exactly one tarball', () =>
       }),
     ).toThrow(/exactly one packed tarball/);
   }));
+
+test('throws with captured diagnostics when npm pack fails', () =>
+  withSandbox((root) => {
+    const sourceDirectory = join(root, 'empty');
+    mkdirSync(sourceDirectory);
+    const destinationDirectory = join(root, 'out');
+    mkdirSync(destinationDirectory);
+
+    expect(() =>
+      packSingleTarball({
+        cacheDirectory: join(root, 'cache'),
+        destinationDirectory,
+        sourceDirectory,
+      }),
+    ).toThrow(/npm pack --ignore-scripts .* failed with exit code/);
+  }));
