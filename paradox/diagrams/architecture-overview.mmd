@@ -55,6 +55,11 @@ graph TD
   package__ankhorage_utility -.-> module_src_bun_index_ts
   module_src_bun_process_index_ts["src/bun/process/index.ts"]
   package__ankhorage_utility -.-> module_src_bun_process_index_ts
+  module_src_bun_process_runBunCommand_test_ts["src/bun/process/runBunCommand.test.ts"]
+  package__ankhorage_utility -.-> module_src_bun_process_runBunCommand_test_ts
+  module_src_bun_process_runBunCommand_test_ts --> module_src_bun_process_index_ts
+  module_src_bun_process_runBunCommand_ts["src/bun/process/runBunCommand.ts"]
+  package__ankhorage_utility -.-> module_src_bun_process_runBunCommand_ts
   module_src_bun_process_runBunCommandAsync_ts["src/bun/process/runBunCommandAsync.ts"]
   package__ankhorage_utility -.-> module_src_bun_process_runBunCommandAsync_ts
   module_src_classification_classifySupportedKey_ts["src/classification/classifySupportedKey.ts"]
@@ -511,6 +516,11 @@ graph TD
   package__ankhorage_utility -.-> module_src_node_package_listNodeModulesRootsAsync_ts
   module_src_node_package_listNodeModulesRootsAsync_ts --> module_src_node_fs_isDirectory_ts
   module_src_node_package_listNodeModulesRootsAsync_ts --> module_src_node_fs_pathExists_ts
+  module_src_node_package_packSingleTarball_test_ts["src/node/package/packSingleTarball.test.ts"]
+  package__ankhorage_utility -.-> module_src_node_package_packSingleTarball_test_ts
+  module_src_node_package_packSingleTarball_test_ts --> module_src_node_package_index_ts
+  module_src_node_package_packSingleTarball_ts["src/node/package/packSingleTarball.ts"]
+  package__ankhorage_utility -.-> module_src_node_package_packSingleTarball_ts
   module_src_node_package_readPackageJsonAsync_ts["src/node/package/readPackageJsonAsync.ts"]
   package__ankhorage_utility -.-> module_src_node_package_readPackageJsonAsync_ts
   module_src_node_package_readPackageJsonAsync_ts --> module_src_object_isRecord_ts

@@ -1,5 +1,11 @@
 # @ankhorage/utility
 
+## 1.14.0
+
+### Minor Changes
+
+- a743fc2: Add `runBunCommand` to `@ankhorage/utility/bun/process` and `packSingleTarball` to `@ankhorage/utility/node/package`.
+
 ## 1.13.0
 
 ### Minor Changes

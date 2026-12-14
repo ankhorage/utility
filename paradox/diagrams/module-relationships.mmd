@@ -24,6 +24,8 @@ graph LR
   module_src_bun_http_index_ts["src/bun/http/index.ts"]
   module_src_bun_index_ts["src/bun/index.ts"]
   module_src_bun_process_index_ts["src/bun/process/index.ts"]
+  module_src_bun_process_runBunCommand_test_ts["src/bun/process/runBunCommand.test.ts"]
+  module_src_bun_process_runBunCommand_ts["src/bun/process/runBunCommand.ts"]
   module_src_bun_process_runBunCommandAsync_ts["src/bun/process/runBunCommandAsync.ts"]
   module_src_classification_classifySupportedKey_ts["src/classification/classifySupportedKey.ts"]
   module_src_classification_index_ts["src/classification/index.ts"]
@@ -206,6 +208,8 @@ graph LR
   module_src_node_net_reserveTcpPort_ts["src/node/net/reserveTcpPort.ts"]
   module_src_node_package_index_ts["src/node/package/index.ts"]
   module_src_node_package_listNodeModulesRootsAsync_ts["src/node/package/listNodeModulesRootsAsync.ts"]
+  module_src_node_package_packSingleTarball_test_ts["src/node/package/packSingleTarball.test.ts"]
+  module_src_node_package_packSingleTarball_ts["src/node/package/packSingleTarball.ts"]
   module_src_node_package_readPackageJsonAsync_ts["src/node/package/readPackageJsonAsync.ts"]
   module_src_node_path_findAncestorDirectory_ts["src/node/path/findAncestorDirectory.ts"]
   module_src_node_path_index_ts["src/node/path/index.ts"]
@@ -412,6 +416,7 @@ graph LR
   module_src_algorithms_findMinimumAcceptedNumber_test_ts --> module_src_algorithms_findMinimumAcceptedNumber_ts
   module_src_async_captureAsync_ts --> module_src_async_types_ts
   module_src_bun_http_createStaticExportServer_ts --> module_src_http_resolveStaticExportPaths_ts
+  module_src_bun_process_runBunCommand_test_ts --> module_src_bun_process_index_ts
   module_src_classification_classifySupportedKey_ts --> module_src_classification_types_ts
   module_src_classification_classifySupportedKey_ts --> module_src_object_readOwnProperty_ts
   module_src_classification_isSupportedKey_ts --> module_src_classification_classifySupportedKey_ts
@@ -504,6 +509,7 @@ graph LR
   module_src_node_net_isPublicIpAddress_test_ts --> module_src_node_net_isPublicIpAddress_ts
   module_src_node_package_listNodeModulesRootsAsync_ts --> module_src_node_fs_isDirectory_ts
   module_src_node_package_listNodeModulesRootsAsync_ts --> module_src_node_fs_pathExists_ts
+  module_src_node_package_packSingleTarball_test_ts --> module_src_node_package_index_ts
   module_src_node_package_readPackageJsonAsync_ts --> module_src_object_isRecord_ts
   module_src_node_path_resolvePackageRoot_ts --> module_src_node_path_resolveModuleRelativePath_ts
   module_src_node_path_toPortablePath_test_ts --> module_src_node_path_toPortablePath_ts

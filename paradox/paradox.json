@@ -18,7 +18,7 @@
     {
       "id": "npm",
       "label": "npm",
-      "value": "v1.13.0",
+      "value": "v1.14.0",
       "color": "cb3837"
     },
     {
@@ -286,7 +286,24 @@
       "isEntrypoint": false,
       "dependencies": [],
       "exports": [
+        "runBunCommand",
         "runBunCommandAsync"
+      ]
+    },
+    {
+      "path": "src/bun/process/runBunCommand.test.ts",
+      "isEntrypoint": false,
+      "dependencies": [
+        "src/bun/process/index.ts"
+      ],
+      "exports": []
+    },
+    {
+      "path": "src/bun/process/runBunCommand.ts",
+      "isEntrypoint": false,
+      "dependencies": [],
+      "exports": [
+        "runBunCommand"
       ]
     },
     {
@@ -1951,6 +1968,7 @@
       "dependencies": [],
       "exports": [
         "listNodeModulesRootsAsync",
+        "packSingleTarball",
         "readPackageJsonAsync"
       ]
     },
@@ -1963,6 +1981,22 @@
       ],
       "exports": [
         "listNodeModulesRootsAsync"
+      ]
+    },
+    {
+      "path": "src/node/package/packSingleTarball.test.ts",
+      "isEntrypoint": false,
+      "dependencies": [
+        "src/node/package/index.ts"
+      ],
+      "exports": []
+    },
+    {
+      "path": "src/node/package/packSingleTarball.ts",
+      "isEntrypoint": false,
+      "dependencies": [],
+      "exports": [
+        "packSingleTarball"
       ]
     },
     {
@@ -4276,6 +4310,61 @@
       }
     },
     {
+      "name": "printEnv",
+      "description": null,
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/bun/process/runBunCommand.test.ts",
+        "line": 7,
+        "column": 7
+      }
+    },
+    {
+      "name": "run",
+      "description": null,
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/bun/process/runBunCommand.test.ts",
+        "line": 21,
+        "column": 9
+      }
+    },
+    {
+      "name": "run",
+      "description": null,
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/bun/process/runBunCommand.test.ts",
+        "line": 35,
+        "column": 9
+      }
+    },
+    {
+      "name": "run",
+      "description": null,
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/bun/process/runBunCommand.test.ts",
+        "line": 44,
+        "column": 9
+      }
+    },
+    {
+      "name": "runBunCommand",
+      "description": "Run a Bun child process synchronously with CI semantics and return its captured stdout.\nEnvironment overrides apply on top of the ambient environment, and a non-zero exit throws an\nerror that retains both stdout and stderr.",
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/bun/process/runBunCommand.ts",
+        "line": 6,
+        "column": 1
+      }
+    },
+    {
       "name": "runBunCommandAsync",
       "description": "Run a Bun child process with optional stdout capture and a bounded timeout.",
       "see": [],
@@ -6010,6 +6099,39 @@
       "sourceLocation": {
         "filePath": "src/node/package/listNodeModulesRootsAsync.ts",
         "line": 28,
+        "column": 1
+      }
+    },
+    {
+      "name": "withSandbox",
+      "description": null,
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/node/package/packSingleTarball.test.ts",
+        "line": 9,
+        "column": 7
+      }
+    },
+    {
+      "name": "createPackage",
+      "description": null,
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/node/package/packSingleTarball.test.ts",
+        "line": 18,
+        "column": 7
+      }
+    },
+    {
+      "name": "packSingleTarball",
+      "description": "Pack one package with `npm pack --ignore-scripts` into a destination directory and return the\npath of its only tarball. The npm cache is redirected to the supplied directory.",
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/node/package/packSingleTarball.ts",
+        "line": 9,
         "column": 1
       }
     },
@@ -10215,6 +10337,11 @@
       },
       {
         "fromPath": "src/node/package/index.ts",
+        "toPath": "src/node/package/packSingleTarball.ts",
+        "sourcePath": "src/node/package/index.ts"
+      },
+      {
+        "fromPath": "src/node/package/index.ts",
         "toPath": "src/node/package/readPackageJsonAsync.ts",
         "sourcePath": "src/node/package/index.ts"
       },
@@ -10227,6 +10354,11 @@
         "fromPath": "src/node/package/listNodeModulesRootsAsync.ts",
         "toPath": "src/node/fs/pathExists.ts",
         "sourcePath": "src/node/package/listNodeModulesRootsAsync.ts"
+      },
+      {
+        "fromPath": "src/node/package/packSingleTarball.test.ts",
+        "toPath": "src/node/package/index.ts",
+        "sourcePath": "src/node/package/packSingleTarball.test.ts"
       },
       {
         "fromPath": "src/node/package/readPackageJsonAsync.ts",
@@ -10400,8 +10532,18 @@
       },
       {
         "fromPath": "src/bun/process/index.ts",
+        "toPath": "src/bun/process/runBunCommand.ts",
+        "sourcePath": "src/bun/process/index.ts"
+      },
+      {
+        "fromPath": "src/bun/process/index.ts",
         "toPath": "src/bun/process/runBunCommandAsync.ts",
         "sourcePath": "src/bun/process/index.ts"
+      },
+      {
+        "fromPath": "src/bun/process/runBunCommand.test.ts",
+        "toPath": "src/bun/process/index.ts",
+        "sourcePath": "src/bun/process/runBunCommand.test.ts"
       },
       {
         "fromPath": "src/http/fastify/index.ts",
@@ -13414,6 +13556,126 @@
         "sourcePath": "src/node/package/listNodeModulesRootsAsync.ts"
       },
       {
+        "fromSymbol": "withSandbox",
+        "toSymbol": "mkdtempSync",
+        "callExpression": "mkdtempSync",
+        "sourcePath": "src/node/package/packSingleTarball.test.ts"
+      },
+      {
+        "fromSymbol": "withSandbox",
+        "toSymbol": "join",
+        "callExpression": "join",
+        "sourcePath": "src/node/package/packSingleTarball.test.ts"
+      },
+      {
+        "fromSymbol": "withSandbox",
+        "toSymbol": "tmpdir",
+        "callExpression": "tmpdir",
+        "sourcePath": "src/node/package/packSingleTarball.test.ts"
+      },
+      {
+        "fromSymbol": "withSandbox",
+        "toSymbol": "run",
+        "callExpression": "run",
+        "sourcePath": "src/node/package/packSingleTarball.test.ts"
+      },
+      {
+        "fromSymbol": "withSandbox",
+        "toSymbol": "rmSync",
+        "callExpression": "rmSync",
+        "sourcePath": "src/node/package/packSingleTarball.test.ts"
+      },
+      {
+        "fromSymbol": "createPackage",
+        "toSymbol": "join",
+        "callExpression": "join",
+        "sourcePath": "src/node/package/packSingleTarball.test.ts"
+      },
+      {
+        "fromSymbol": "createPackage",
+        "toSymbol": "mkdirSync",
+        "callExpression": "mkdirSync",
+        "sourcePath": "src/node/package/packSingleTarball.test.ts"
+      },
+      {
+        "fromSymbol": "createPackage",
+        "toSymbol": "writeFileSync",
+        "callExpression": "writeFileSync",
+        "sourcePath": "src/node/package/packSingleTarball.test.ts"
+      },
+      {
+        "fromSymbol": "src/node/package/packSingleTarball.test.ts",
+        "toSymbol": "test",
+        "callExpression": "test",
+        "sourcePath": "src/node/package/packSingleTarball.test.ts"
+      },
+      {
+        "fromSymbol": "src/node/package/packSingleTarball.test.ts",
+        "toSymbol": "withSandbox",
+        "callExpression": "withSandbox",
+        "sourcePath": "src/node/package/packSingleTarball.test.ts"
+      },
+      {
+        "fromSymbol": "src/node/package/packSingleTarball.test.ts",
+        "toSymbol": "createPackage",
+        "callExpression": "createPackage",
+        "sourcePath": "src/node/package/packSingleTarball.test.ts"
+      },
+      {
+        "fromSymbol": "src/node/package/packSingleTarball.test.ts",
+        "toSymbol": "join",
+        "callExpression": "join",
+        "sourcePath": "src/node/package/packSingleTarball.test.ts"
+      },
+      {
+        "fromSymbol": "src/node/package/packSingleTarball.test.ts",
+        "toSymbol": "mkdirSync",
+        "callExpression": "mkdirSync",
+        "sourcePath": "src/node/package/packSingleTarball.test.ts"
+      },
+      {
+        "fromSymbol": "src/node/package/packSingleTarball.test.ts",
+        "toSymbol": "packSingleTarball",
+        "callExpression": "packSingleTarball",
+        "sourcePath": "src/node/package/packSingleTarball.test.ts"
+      },
+      {
+        "fromSymbol": "src/node/package/packSingleTarball.test.ts",
+        "toSymbol": "expect",
+        "callExpression": "expect",
+        "sourcePath": "src/node/package/packSingleTarball.test.ts"
+      },
+      {
+        "fromSymbol": "src/node/package/packSingleTarball.test.ts",
+        "toSymbol": "existsSync",
+        "callExpression": "existsSync",
+        "sourcePath": "src/node/package/packSingleTarball.test.ts"
+      },
+      {
+        "fromSymbol": "src/node/package/packSingleTarball.test.ts",
+        "toSymbol": "writeFileSync",
+        "callExpression": "writeFileSync",
+        "sourcePath": "src/node/package/packSingleTarball.test.ts"
+      },
+      {
+        "fromSymbol": "packSingleTarball",
+        "toSymbol": "spawnSync",
+        "callExpression": "spawnSync",
+        "sourcePath": "src/node/package/packSingleTarball.ts"
+      },
+      {
+        "fromSymbol": "packSingleTarball",
+        "toSymbol": "readdirSync",
+        "callExpression": "readdirSync",
+        "sourcePath": "src/node/package/packSingleTarball.ts"
+      },
+      {
+        "fromSymbol": "packSingleTarball",
+        "toSymbol": "join",
+        "callExpression": "join",
+        "sourcePath": "src/node/package/packSingleTarball.ts"
+      },
+      {
         "fromSymbol": "readPackageJsonAsync",
         "toSymbol": "readFile",
         "callExpression": "readFile",
@@ -13646,6 +13908,60 @@
         "toSymbol": "resolveStaticExportPaths",
         "callExpression": "resolveStaticExportPaths",
         "sourcePath": "src/bun/http/createStaticExportServer.ts"
+      },
+      {
+        "fromSymbol": "src/bun/process/runBunCommand.test.ts",
+        "toSymbol": "test",
+        "callExpression": "test",
+        "sourcePath": "src/bun/process/runBunCommand.test.ts"
+      },
+      {
+        "fromSymbol": "src/bun/process/runBunCommand.test.ts",
+        "toSymbol": "runBunCommand",
+        "callExpression": "runBunCommand",
+        "sourcePath": "src/bun/process/runBunCommand.test.ts"
+      },
+      {
+        "fromSymbol": "src/bun/process/runBunCommand.test.ts",
+        "toSymbol": "printEnv",
+        "callExpression": "printEnv",
+        "sourcePath": "src/bun/process/runBunCommand.test.ts"
+      },
+      {
+        "fromSymbol": "src/bun/process/runBunCommand.test.ts",
+        "toSymbol": "tmpdir",
+        "callExpression": "tmpdir",
+        "sourcePath": "src/bun/process/runBunCommand.test.ts"
+      },
+      {
+        "fromSymbol": "src/bun/process/runBunCommand.test.ts",
+        "toSymbol": "expect",
+        "callExpression": "expect",
+        "sourcePath": "src/bun/process/runBunCommand.test.ts"
+      },
+      {
+        "fromSymbol": "run",
+        "toSymbol": "runBunCommand",
+        "callExpression": "runBunCommand",
+        "sourcePath": "src/bun/process/runBunCommand.test.ts"
+      },
+      {
+        "fromSymbol": "run",
+        "toSymbol": "printEnv",
+        "callExpression": "printEnv",
+        "sourcePath": "src/bun/process/runBunCommand.test.ts"
+      },
+      {
+        "fromSymbol": "run",
+        "toSymbol": "tmpdir",
+        "callExpression": "tmpdir",
+        "sourcePath": "src/bun/process/runBunCommand.test.ts"
+      },
+      {
+        "fromSymbol": "src/bun/process/runBunCommand.test.ts",
+        "toSymbol": "run",
+        "callExpression": "run",
+        "sourcePath": "src/bun/process/runBunCommand.test.ts"
       },
       {
         "fromSymbol": "src/http/fastify/ensureBinaryBodyParser.ts",

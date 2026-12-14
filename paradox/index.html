@@ -203,6 +203,16 @@
       <small>1 function</small>
     </button>
   </li><li>
+    <button class="nav-button" type="button" data-target="src/bun/process/runBunCommand.test.ts">
+      src/bun/process/runBunCommand.test.ts
+      <small>4 functions</small>
+    </button>
+  </li><li>
+    <button class="nav-button" type="button" data-target="src/bun/process/runBunCommand.ts">
+      src/bun/process/runBunCommand.ts
+      <small>1 function</small>
+    </button>
+  </li><li>
     <button class="nav-button" type="button" data-target="src/bun/process/runBunCommandAsync.ts">
       src/bun/process/runBunCommandAsync.ts
       <small>1 function</small>
@@ -716,6 +726,16 @@
     <button class="nav-button" type="button" data-target="src/node/package/listNodeModulesRootsAsync.ts">
       src/node/package/listNodeModulesRootsAsync.ts
       <small>2 functions</small>
+    </button>
+  </li><li>
+    <button class="nav-button" type="button" data-target="src/node/package/packSingleTarball.test.ts">
+      src/node/package/packSingleTarball.test.ts
+      <small>2 functions</small>
+    </button>
+  </li><li>
+    <button class="nav-button" type="button" data-target="src/node/package/packSingleTarball.ts">
+      src/node/package/packSingleTarball.ts
+      <small>1 function</small>
     </button>
   </li><li>
     <button class="nav-button" type="button" data-target="src/node/package/readPackageJsonAsync.ts">
@@ -1459,7 +1479,7 @@
       <div class="summary">
         <div><strong>5</strong><span class="muted">public exports</span></div>
         <div><strong>0</strong><span class="muted">components</span></div>
-        <div><strong>410</strong><span class="muted">modules</span></div>
+        <div><strong>414</strong><span class="muted">modules</span></div>
         <div><strong>1</strong><span class="muted">entrypoints</span></div>
       </div>
       <h3>Entrypoints</h3>
@@ -1592,11 +1612,21 @@
     <p class="muted">Referenced module</p>
     <p><strong>Dependencies:</strong> <span class="empty">None</span></p>
     <p><strong>Exports:</strong> <code>bunLockfileReferencesPackageVersion</code></p>
-  </article><article class="item" data-search="src/bun/process/index.ts runBunCommandAsync">
+  </article><article class="item" data-search="src/bun/process/index.ts runBunCommand runBunCommandAsync">
     <h3>src/bun/process/index.ts</h3>
     <p class="muted">Referenced module</p>
     <p><strong>Dependencies:</strong> <span class="empty">None</span></p>
-    <p><strong>Exports:</strong> <code>runBunCommandAsync</code></p>
+    <p><strong>Exports:</strong> <code>runBunCommand</code>, <code>runBunCommandAsync</code></p>
+  </article><article class="item" data-search="src/bun/process/runBunCommand.test.ts src/bun/process/index.ts">
+    <h3>src/bun/process/runBunCommand.test.ts</h3>
+    <p class="muted">Referenced module</p>
+    <p><strong>Dependencies:</strong> <code>src/bun/process/index.ts</code></p>
+    <p><strong>Exports:</strong> <span class="empty">None</span></p>
+  </article><article class="item" data-search="src/bun/process/runBunCommand.ts runBunCommand">
+    <h3>src/bun/process/runBunCommand.ts</h3>
+    <p class="muted">Referenced module</p>
+    <p><strong>Dependencies:</strong> <span class="empty">None</span></p>
+    <p><strong>Exports:</strong> <code>runBunCommand</code></p>
   </article><article class="item" data-search="src/bun/process/runBunCommandAsync.ts runBunCommandAsync">
     <h3>src/bun/process/runBunCommandAsync.ts</h3>
     <p class="muted">Referenced module</p>
@@ -2497,16 +2527,26 @@
     <p class="muted">Referenced module</p>
     <p><strong>Dependencies:</strong> <span class="empty">None</span></p>
     <p><strong>Exports:</strong> <code>reserveTcpPort</code></p>
-  </article><article class="item" data-search="src/node/package/index.ts listNodeModulesRootsAsync readPackageJsonAsync">
+  </article><article class="item" data-search="src/node/package/index.ts listNodeModulesRootsAsync packSingleTarball readPackageJsonAsync">
     <h3>src/node/package/index.ts</h3>
     <p class="muted">Referenced module</p>
     <p><strong>Dependencies:</strong> <span class="empty">None</span></p>
-    <p><strong>Exports:</strong> <code>listNodeModulesRootsAsync</code>, <code>readPackageJsonAsync</code></p>
+    <p><strong>Exports:</strong> <code>listNodeModulesRootsAsync</code>, <code>packSingleTarball</code>, <code>readPackageJsonAsync</code></p>
   </article><article class="item" data-search="src/node/package/listNodeModulesRootsAsync.ts src/node/fs/isDirectory.ts src/node/fs/pathExists.ts listNodeModulesRootsAsync">
     <h3>src/node/package/listNodeModulesRootsAsync.ts</h3>
     <p class="muted">Referenced module</p>
     <p><strong>Dependencies:</strong> <code>src/node/fs/isDirectory.ts</code>, <code>src/node/fs/pathExists.ts</code></p>
     <p><strong>Exports:</strong> <code>listNodeModulesRootsAsync</code></p>
+  </article><article class="item" data-search="src/node/package/packSingleTarball.test.ts src/node/package/index.ts">
+    <h3>src/node/package/packSingleTarball.test.ts</h3>
+    <p class="muted">Referenced module</p>
+    <p><strong>Dependencies:</strong> <code>src/node/package/index.ts</code></p>
+    <p><strong>Exports:</strong> <span class="empty">None</span></p>
+  </article><article class="item" data-search="src/node/package/packSingleTarball.ts packSingleTarball">
+    <h3>src/node/package/packSingleTarball.ts</h3>
+    <p class="muted">Referenced module</p>
+    <p><strong>Dependencies:</strong> <span class="empty">None</span></p>
+    <p><strong>Exports:</strong> <code>packSingleTarball</code></p>
   </article><article class="item" data-search="src/node/package/readPackageJsonAsync.ts src/object/isRecord.ts readPackageJsonAsync">
     <h3>src/node/package/readPackageJsonAsync.ts</h3>
     <p class="muted">Referenced module</p>
@@ -3739,6 +3779,11 @@
   package__ankhorage_utility -.-&gt; module_src_bun_index_ts
   module_src_bun_process_index_ts[&quot;src/bun/process/index.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_bun_process_index_ts
+  module_src_bun_process_runBunCommand_test_ts[&quot;src/bun/process/runBunCommand.test.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_bun_process_runBunCommand_test_ts
+  module_src_bun_process_runBunCommand_test_ts --&gt; module_src_bun_process_index_ts
+  module_src_bun_process_runBunCommand_ts[&quot;src/bun/process/runBunCommand.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_bun_process_runBunCommand_ts
   module_src_bun_process_runBunCommandAsync_ts[&quot;src/bun/process/runBunCommandAsync.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_bun_process_runBunCommandAsync_ts
   module_src_classification_classifySupportedKey_ts[&quot;src/classification/classifySupportedKey.ts&quot;]
@@ -4195,6 +4240,11 @@
   package__ankhorage_utility -.-&gt; module_src_node_package_listNodeModulesRootsAsync_ts
   module_src_node_package_listNodeModulesRootsAsync_ts --&gt; module_src_node_fs_isDirectory_ts
   module_src_node_package_listNodeModulesRootsAsync_ts --&gt; module_src_node_fs_pathExists_ts
+  module_src_node_package_packSingleTarball_test_ts[&quot;src/node/package/packSingleTarball.test.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_node_package_packSingleTarball_test_ts
+  module_src_node_package_packSingleTarball_test_ts --&gt; module_src_node_package_index_ts
+  module_src_node_package_packSingleTarball_ts[&quot;src/node/package/packSingleTarball.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_node_package_packSingleTarball_ts
   module_src_node_package_readPackageJsonAsync_ts[&quot;src/node/package/readPackageJsonAsync.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_node_package_readPackageJsonAsync_ts
   module_src_node_package_readPackageJsonAsync_ts --&gt; module_src_object_isRecord_ts
@@ -4763,6 +4813,11 @@
   package__ankhorage_utility -.-&gt; module_src_bun_index_ts
   module_src_bun_process_index_ts[&quot;src/bun/process/index.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_bun_process_index_ts
+  module_src_bun_process_runBunCommand_test_ts[&quot;src/bun/process/runBunCommand.test.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_bun_process_runBunCommand_test_ts
+  module_src_bun_process_runBunCommand_test_ts --&gt; module_src_bun_process_index_ts
+  module_src_bun_process_runBunCommand_ts[&quot;src/bun/process/runBunCommand.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_bun_process_runBunCommand_ts
   module_src_bun_process_runBunCommandAsync_ts[&quot;src/bun/process/runBunCommandAsync.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_bun_process_runBunCommandAsync_ts
   module_src_classification_classifySupportedKey_ts[&quot;src/classification/classifySupportedKey.ts&quot;]
@@ -5219,6 +5274,11 @@
   package__ankhorage_utility -.-&gt; module_src_node_package_listNodeModulesRootsAsync_ts
   module_src_node_package_listNodeModulesRootsAsync_ts --&gt; module_src_node_fs_isDirectory_ts
   module_src_node_package_listNodeModulesRootsAsync_ts --&gt; module_src_node_fs_pathExists_ts
+  module_src_node_package_packSingleTarball_test_ts[&quot;src/node/package/packSingleTarball.test.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_node_package_packSingleTarball_test_ts
+  module_src_node_package_packSingleTarball_test_ts --&gt; module_src_node_package_index_ts
+  module_src_node_package_packSingleTarball_ts[&quot;src/node/package/packSingleTarball.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_node_package_packSingleTarball_ts
   module_src_node_package_readPackageJsonAsync_ts[&quot;src/node/package/readPackageJsonAsync.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_node_package_readPackageJsonAsync_ts
   module_src_node_package_readPackageJsonAsync_ts --&gt; module_src_object_isRecord_ts
@@ -5758,6 +5818,8 @@
   module_src_bun_http_index_ts[&quot;src/bun/http/index.ts&quot;]
   module_src_bun_index_ts[&quot;src/bun/index.ts&quot;]
   module_src_bun_process_index_ts[&quot;src/bun/process/index.ts&quot;]
+  module_src_bun_process_runBunCommand_test_ts[&quot;src/bun/process/runBunCommand.test.ts&quot;]
+  module_src_bun_process_runBunCommand_ts[&quot;src/bun/process/runBunCommand.ts&quot;]
   module_src_bun_process_runBunCommandAsync_ts[&quot;src/bun/process/runBunCommandAsync.ts&quot;]
   module_src_classification_classifySupportedKey_ts[&quot;src/classification/classifySupportedKey.ts&quot;]
   module_src_classification_index_ts[&quot;src/classification/index.ts&quot;]
@@ -5940,6 +6002,8 @@
   module_src_node_net_reserveTcpPort_ts[&quot;src/node/net/reserveTcpPort.ts&quot;]
   module_src_node_package_index_ts[&quot;src/node/package/index.ts&quot;]
   module_src_node_package_listNodeModulesRootsAsync_ts[&quot;src/node/package/listNodeModulesRootsAsync.ts&quot;]
+  module_src_node_package_packSingleTarball_test_ts[&quot;src/node/package/packSingleTarball.test.ts&quot;]
+  module_src_node_package_packSingleTarball_ts[&quot;src/node/package/packSingleTarball.ts&quot;]
   module_src_node_package_readPackageJsonAsync_ts[&quot;src/node/package/readPackageJsonAsync.ts&quot;]
   module_src_node_path_findAncestorDirectory_ts[&quot;src/node/path/findAncestorDirectory.ts&quot;]
   module_src_node_path_index_ts[&quot;src/node/path/index.ts&quot;]
@@ -6146,6 +6210,7 @@
   module_src_algorithms_findMinimumAcceptedNumber_test_ts --&gt; module_src_algorithms_findMinimumAcceptedNumber_ts
   module_src_async_captureAsync_ts --&gt; module_src_async_types_ts
   module_src_bun_http_createStaticExportServer_ts --&gt; module_src_http_resolveStaticExportPaths_ts
+  module_src_bun_process_runBunCommand_test_ts --&gt; module_src_bun_process_index_ts
   module_src_classification_classifySupportedKey_ts --&gt; module_src_classification_types_ts
   module_src_classification_classifySupportedKey_ts --&gt; module_src_object_readOwnProperty_ts
   module_src_classification_isSupportedKey_ts --&gt; module_src_classification_classifySupportedKey_ts
@@ -6238,6 +6303,7 @@
   module_src_node_net_isPublicIpAddress_test_ts --&gt; module_src_node_net_isPublicIpAddress_ts
   module_src_node_package_listNodeModulesRootsAsync_ts --&gt; module_src_node_fs_isDirectory_ts
   module_src_node_package_listNodeModulesRootsAsync_ts --&gt; module_src_node_fs_pathExists_ts
+  module_src_node_package_packSingleTarball_test_ts --&gt; module_src_node_package_index_ts
   module_src_node_package_readPackageJsonAsync_ts --&gt; module_src_object_isRecord_ts
   module_src_node_path_resolvePackageRoot_ts --&gt; module_src_node_path_resolveModuleRelativePath_ts
   module_src_node_path_toPortablePath_test_ts --&gt; module_src_node_path_toPortablePath_ts
@@ -6370,6 +6436,8 @@
   module_src_bun_http_index_ts[&quot;src/bun/http/index.ts&quot;]
   module_src_bun_index_ts[&quot;src/bun/index.ts&quot;]
   module_src_bun_process_index_ts[&quot;src/bun/process/index.ts&quot;]
+  module_src_bun_process_runBunCommand_test_ts[&quot;src/bun/process/runBunCommand.test.ts&quot;]
+  module_src_bun_process_runBunCommand_ts[&quot;src/bun/process/runBunCommand.ts&quot;]
   module_src_bun_process_runBunCommandAsync_ts[&quot;src/bun/process/runBunCommandAsync.ts&quot;]
   module_src_classification_classifySupportedKey_ts[&quot;src/classification/classifySupportedKey.ts&quot;]
   module_src_classification_index_ts[&quot;src/classification/index.ts&quot;]
@@ -6552,6 +6620,8 @@
   module_src_node_net_reserveTcpPort_ts[&quot;src/node/net/reserveTcpPort.ts&quot;]
   module_src_node_package_index_ts[&quot;src/node/package/index.ts&quot;]
   module_src_node_package_listNodeModulesRootsAsync_ts[&quot;src/node/package/listNodeModulesRootsAsync.ts&quot;]
+  module_src_node_package_packSingleTarball_test_ts[&quot;src/node/package/packSingleTarball.test.ts&quot;]
+  module_src_node_package_packSingleTarball_ts[&quot;src/node/package/packSingleTarball.ts&quot;]
   module_src_node_package_readPackageJsonAsync_ts[&quot;src/node/package/readPackageJsonAsync.ts&quot;]
   module_src_node_path_findAncestorDirectory_ts[&quot;src/node/path/findAncestorDirectory.ts&quot;]
   module_src_node_path_index_ts[&quot;src/node/path/index.ts&quot;]
@@ -6758,6 +6828,7 @@
   module_src_algorithms_findMinimumAcceptedNumber_test_ts --&gt; module_src_algorithms_findMinimumAcceptedNumber_ts
   module_src_async_captureAsync_ts --&gt; module_src_async_types_ts
   module_src_bun_http_createStaticExportServer_ts --&gt; module_src_http_resolveStaticExportPaths_ts
+  module_src_bun_process_runBunCommand_test_ts --&gt; module_src_bun_process_index_ts
   module_src_classification_classifySupportedKey_ts --&gt; module_src_classification_types_ts
   module_src_classification_classifySupportedKey_ts --&gt; module_src_object_readOwnProperty_ts
   module_src_classification_isSupportedKey_ts --&gt; module_src_classification_classifySupportedKey_ts
@@ -6850,6 +6921,7 @@
   module_src_node_net_isPublicIpAddress_test_ts --&gt; module_src_node_net_isPublicIpAddress_ts
   module_src_node_package_listNodeModulesRootsAsync_ts --&gt; module_src_node_fs_isDirectory_ts
   module_src_node_package_listNodeModulesRootsAsync_ts --&gt; module_src_node_fs_pathExists_ts
+  module_src_node_package_packSingleTarball_test_ts --&gt; module_src_node_package_index_ts
   module_src_node_package_readPackageJsonAsync_ts --&gt; module_src_object_isRecord_ts
   module_src_node_path_resolvePackageRoot_ts --&gt; module_src_node_path_resolveModuleRelativePath_ts
   module_src_node_path_toPortablePath_test_ts --&gt; module_src_node_path_toPortablePath_ts
@@ -6984,6 +7056,8 @@
   module_src_bun_http_index_ts[&quot;src/bun/http/index.ts&quot;]
   module_src_bun_index_ts[&quot;src/bun/index.ts&quot;]
   module_src_bun_process_index_ts[&quot;src/bun/process/index.ts&quot;]
+  module_src_bun_process_runBunCommand_test_ts[&quot;src/bun/process/runBunCommand.test.ts&quot;]
+  module_src_bun_process_runBunCommand_ts[&quot;src/bun/process/runBunCommand.ts&quot;]
   module_src_bun_process_runBunCommandAsync_ts[&quot;src/bun/process/runBunCommandAsync.ts&quot;]
   module_src_classification_classifySupportedKey_ts[&quot;src/classification/classifySupportedKey.ts&quot;]
   module_src_classification_index_ts[&quot;src/classification/index.ts&quot;]
@@ -7166,6 +7240,8 @@
   module_src_node_net_reserveTcpPort_ts[&quot;src/node/net/reserveTcpPort.ts&quot;]
   module_src_node_package_index_ts[&quot;src/node/package/index.ts&quot;]
   module_src_node_package_listNodeModulesRootsAsync_ts[&quot;src/node/package/listNodeModulesRootsAsync.ts&quot;]
+  module_src_node_package_packSingleTarball_test_ts[&quot;src/node/package/packSingleTarball.test.ts&quot;]
+  module_src_node_package_packSingleTarball_ts[&quot;src/node/package/packSingleTarball.ts&quot;]
   module_src_node_package_readPackageJsonAsync_ts[&quot;src/node/package/readPackageJsonAsync.ts&quot;]
   module_src_node_path_findAncestorDirectory_ts[&quot;src/node/path/findAncestorDirectory.ts&quot;]
   module_src_node_path_index_ts[&quot;src/node/path/index.ts&quot;]
@@ -7408,6 +7484,8 @@
   module_src_bun_http_index_ts[&quot;src/bun/http/index.ts&quot;]
   module_src_bun_index_ts[&quot;src/bun/index.ts&quot;]
   module_src_bun_process_index_ts[&quot;src/bun/process/index.ts&quot;]
+  module_src_bun_process_runBunCommand_test_ts[&quot;src/bun/process/runBunCommand.test.ts&quot;]
+  module_src_bun_process_runBunCommand_ts[&quot;src/bun/process/runBunCommand.ts&quot;]
   module_src_bun_process_runBunCommandAsync_ts[&quot;src/bun/process/runBunCommandAsync.ts&quot;]
   module_src_classification_classifySupportedKey_ts[&quot;src/classification/classifySupportedKey.ts&quot;]
   module_src_classification_index_ts[&quot;src/classification/index.ts&quot;]
@@ -7590,6 +7668,8 @@
   module_src_node_net_reserveTcpPort_ts[&quot;src/node/net/reserveTcpPort.ts&quot;]
   module_src_node_package_index_ts[&quot;src/node/package/index.ts&quot;]
   module_src_node_package_listNodeModulesRootsAsync_ts[&quot;src/node/package/listNodeModulesRootsAsync.ts&quot;]
+  module_src_node_package_packSingleTarball_test_ts[&quot;src/node/package/packSingleTarball.test.ts&quot;]
+  module_src_node_package_packSingleTarball_ts[&quot;src/node/package/packSingleTarball.ts&quot;]
   module_src_node_package_readPackageJsonAsync_ts[&quot;src/node/package/readPackageJsonAsync.ts&quot;]
   module_src_node_path_findAncestorDirectory_ts[&quot;src/node/path/findAncestorDirectory.ts&quot;]
   module_src_node_path_index_ts[&quot;src/node/path/index.ts&quot;]
@@ -7974,6 +8054,38 @@ Runtime is bounded by at most 64 predicate evaluations after the endpoint checks
     <h3>createStaticExportServer</h3>
     <p class="muted"><code>src/bun/http/createStaticExportServer.ts:6:1</code></p>
     <p>Serve static-export files through an ephemeral loopback Bun server.</p>
+</article>
+    </section>
+  </section><section id="view-src-bun-process-runbuncommand-test-ts" class="view" data-view="src/bun/process/runBunCommand.test.ts" hidden>
+    <section class="panel">
+      <h2>src/bun/process/runBunCommand.test.ts</h2>
+      <article class="item" data-search="printEnv src/bun/process/runBunCommand.test.ts ">
+    <h3>printEnv</h3>
+    <p class="muted"><code>src/bun/process/runBunCommand.test.ts:7:7</code></p>
+    <p class="empty">No description available.</p>
+</article><article class="item" data-search="run src/bun/process/runBunCommand.test.ts ">
+    <h3>run</h3>
+    <p class="muted"><code>src/bun/process/runBunCommand.test.ts:21:9</code></p>
+    <p class="empty">No description available.</p>
+</article><article class="item" data-search="run src/bun/process/runBunCommand.test.ts ">
+    <h3>run</h3>
+    <p class="muted"><code>src/bun/process/runBunCommand.test.ts:35:9</code></p>
+    <p class="empty">No description available.</p>
+</article><article class="item" data-search="run src/bun/process/runBunCommand.test.ts ">
+    <h3>run</h3>
+    <p class="muted"><code>src/bun/process/runBunCommand.test.ts:44:9</code></p>
+    <p class="empty">No description available.</p>
+</article>
+    </section>
+  </section><section id="view-src-bun-process-runbuncommand-ts" class="view" data-view="src/bun/process/runBunCommand.ts" hidden>
+    <section class="panel">
+      <h2>src/bun/process/runBunCommand.ts</h2>
+      <article class="item" data-search="runBunCommand src/bun/process/runBunCommand.ts Run a Bun child process synchronously with CI semantics and return its captured stdout.&#10;Environment overrides apply on top of the ambient environment, and a non-zero exit throws an&#10;error that retains both stdout and stderr.">
+    <h3>runBunCommand</h3>
+    <p class="muted"><code>src/bun/process/runBunCommand.ts:6:1</code></p>
+    <p>Run a Bun child process synchronously with CI semantics and return its captured stdout.
+Environment overrides apply on top of the ambient environment, and a non-zero exit throws an
+error that retains both stdout and stderr.</p>
 </article>
     </section>
   </section><section id="view-src-bun-process-runbuncommandasync-ts" class="view" data-view="src/bun/process/runBunCommandAsync.ts" hidden>
@@ -9123,6 +9235,29 @@ between validation and connection establishment.</p>
     <h3>findNestedNodeModulesPathsAsync</h3>
     <p class="muted"><code>src/node/package/listNodeModulesRootsAsync.ts:28:1</code></p>
     <p>Find nested node_modules paths for installed packages and Bun store entries.</p>
+</article>
+    </section>
+  </section><section id="view-src-node-package-packsingletarball-test-ts" class="view" data-view="src/node/package/packSingleTarball.test.ts" hidden>
+    <section class="panel">
+      <h2>src/node/package/packSingleTarball.test.ts</h2>
+      <article class="item" data-search="withSandbox src/node/package/packSingleTarball.test.ts ">
+    <h3>withSandbox</h3>
+    <p class="muted"><code>src/node/package/packSingleTarball.test.ts:9:7</code></p>
+    <p class="empty">No description available.</p>
+</article><article class="item" data-search="createPackage src/node/package/packSingleTarball.test.ts ">
+    <h3>createPackage</h3>
+    <p class="muted"><code>src/node/package/packSingleTarball.test.ts:18:7</code></p>
+    <p class="empty">No description available.</p>
+</article>
+    </section>
+  </section><section id="view-src-node-package-packsingletarball-ts" class="view" data-view="src/node/package/packSingleTarball.ts" hidden>
+    <section class="panel">
+      <h2>src/node/package/packSingleTarball.ts</h2>
+      <article class="item" data-search="packSingleTarball src/node/package/packSingleTarball.ts Pack one package with `npm pack --ignore-scripts` into a destination directory and return the&#10;path of its only tarball. The npm cache is redirected to the supplied directory.">
+    <h3>packSingleTarball</h3>
+    <p class="muted"><code>src/node/package/packSingleTarball.ts:9:1</code></p>
+    <p>Pack one package with `npm pack --ignore-scripts` into a destination directory and return the
+path of its only tarball. The npm cache is redirected to the supplied directory.</p>
 </article>
     </section>
   </section><section id="view-src-node-package-readpackagejsonasync-ts" class="view" data-view="src/node/package/readPackageJsonAsync.ts" hidden>
