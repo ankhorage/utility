@@ -5,9 +5,9 @@ const MAX_DROP_ZONE_SIZE = 96;
 
 /*** Resolve before, inside, or after drop-zone geometry from target and dragged rectangles. */
 export function resolveDropZoneRect(args: {
+  readonly draggedRect: Rect;
   readonly kind: DropZoneKind;
   readonly targetRect: Rect;
-  readonly draggedRect: Rect;
 }): Rect {
   const { kind, targetRect, draggedRect } = args;
   const edgeSize = Math.max(MIN_DROP_ZONE_SIZE, Math.min(MAX_DROP_ZONE_SIZE, draggedRect.height));

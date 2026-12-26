@@ -1,14 +1,14 @@
 export type FormDraftControl = 'json' | 'string-list' | 'text';
 
 export interface FormDraftField {
+  readonly control: FormDraftControl;
   readonly key: string;
   readonly label: string;
-  readonly control: FormDraftControl;
   readonly required?: boolean;
 }
 
 export type FormDraft = Readonly<Record<string, string>>;
 
 export type ParseFormDraftResult =
-  | { readonly ok: true; readonly values: Record<string, unknown> }
-  | { readonly ok: false; readonly field: string; readonly message: string };
+  | { readonly field: string; readonly message: string; readonly ok: false }
+  | { readonly ok: true; readonly values: Record<string, unknown> };

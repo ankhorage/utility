@@ -4,10 +4,10 @@ import { confirmAction } from './confirmAction.js';
 import type { ConfirmationButton, ConfirmationRequest } from './types.js';
 
 const REQUEST: ConfirmationRequest = {
-  title: 'Delete project',
-  message: 'Delete Release Monitor?',
   confirmText: 'Delete',
   destructive: true,
+  message: 'Delete Release Monitor?',
+  title: 'Delete project',
 };
 
 test('web cancellation does not fall through to fallback alert', () => {

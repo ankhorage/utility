@@ -5,6 +5,6 @@ export function sendOkOrError<TResult extends { readonly ok: boolean }>(
   reply: FastifyReply,
   result: TResult,
   failureStatus: number,
-): TResult | FastifyReply {
+): FastifyReply | TResult {
   return result.ok ? result : reply.status(failureStatus).send(result);
 }

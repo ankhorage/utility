@@ -1,6 +1,6 @@
 export interface FormatDateTimeOptions {
   readonly fallback?: string;
-  readonly invalid?: 'input' | 'fallback';
+  readonly invalid?: 'fallback' | 'input';
   readonly locale?: Intl.LocalesArgument;
   readonly options?: Intl.DateTimeFormatOptions;
 }

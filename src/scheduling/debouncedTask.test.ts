@@ -5,7 +5,7 @@ import { createDebouncedTask } from './index.js';
 function createFakeScheduler() {
   let now = 0;
   let nextHandle = 1;
-  const callbacks = new Map<number, { callback: () => void; deadline: number }>();
+  const callbacks = new Map<number, { deadline: number; callback: () => void }>();
 
   return {
     scheduler: {

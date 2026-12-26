@@ -3,8 +3,8 @@ import { expect, test } from 'bun:test';
 import { resolveDropZoneRect } from './resolveDropZoneRect.js';
 
 test('derives before, inside, and after geometry from measured Runtime bounds', () => {
-  const targetRect = { x: 20, y: 40, width: 200, height: 120 };
-  const draggedRect = { x: 0, y: 0, width: 100, height: 48 };
+  const targetRect = { height: 120, width: 200, x: 20, y: 40 };
+  const draggedRect = { height: 48, width: 100, x: 0, y: 0 };
 
   expect(resolveDropZoneRect({ kind: 'before', targetRect, draggedRect })).toEqual({
     x: 20,

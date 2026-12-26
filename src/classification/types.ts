@@ -1,1 +1,1 @@
-export type SupportClassification = 'primary' | 'explicit' | 'unsupported';
+export type SupportClassification = 'explicit' | 'primary' | 'unsupported';

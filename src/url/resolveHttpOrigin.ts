@@ -5,7 +5,7 @@ export function resolveHttpOrigin(
   value: string | undefined,
   portValue: string | undefined,
   localhost = '127.0.0.1',
-): string | null {
+): null | string {
   if (value?.trim()) {
     try {
       return new URL(value.trim()).origin;

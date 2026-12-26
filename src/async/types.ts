@@ -1,3 +1,3 @@
 export type AsyncLoadable<TValue> =
-  | { readonly status: 'ready'; readonly data: TValue }
-  | { readonly status: 'error'; readonly message: string };
+  | { readonly data: TValue; readonly status: 'ready' }
+  | { readonly message: string; readonly status: 'error' };

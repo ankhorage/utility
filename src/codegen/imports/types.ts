@@ -7,8 +7,8 @@ export interface GeneratedNamedImport {
 export interface GeneratedImportRequirement {
   readonly source: string;
   readonly defaultImport?: string;
-  readonly namespaceImport?: string;
   readonly namedImports?: readonly GeneratedNamedImport[];
+  readonly namespaceImport?: string;
   readonly sideEffectOnly?: boolean;
   readonly typeOnlyDefaultImport?: string;
   readonly typeOnlyNamespaceImport?: string;

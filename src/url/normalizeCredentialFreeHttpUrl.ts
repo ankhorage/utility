@@ -1,5 +1,5 @@
 /*** Normalize an HTTP(S) URL and reject embedded credentials or non-HTTP protocols. */
-export function normalizeCredentialFreeHttpUrl(value: string): string | null {
+export function normalizeCredentialFreeHttpUrl(value: string): null | string {
   const normalized = value.trim();
   if (normalized.length === 0) return null;
   try {

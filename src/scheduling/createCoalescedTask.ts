@@ -6,7 +6,7 @@ export function createCoalescedTask<THandle>(
   scheduler: Scheduler<THandle>,
   delayMs = 0,
 ): CoalescedTask {
-  let pendingHandle: THandle | null = null;
+  let pendingHandle: null | THandle = null;
 
   /*** Cancel the currently pending task when one exists. */
   function cancel(): void {

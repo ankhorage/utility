@@ -1,8 +1,8 @@
-export type DropZoneKind = 'before' | 'inside' | 'after';
+export type DropZoneKind = 'after' | 'before' | 'inside';
 
 export interface Rect {
+  readonly height: number;
+  readonly width: number;
   readonly x: number;
   readonly y: number;
-  readonly width: number;
-  readonly height: number;
 }

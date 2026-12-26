@@ -2,7 +2,7 @@
 export function findFileTreeChange(
   expected: ReadonlyMap<string, Uint8Array>,
   actual: ReadonlyMap<string, Uint8Array>,
-): { readonly kind: 'file-set' } | { readonly kind: 'content'; readonly path: string } | null {
+): null | { readonly kind: 'content'; readonly path: string } | { readonly kind: 'file-set' } {
   if (actual.size !== expected.size) return { kind: 'file-set' };
   for (const [filePath, expectedContent] of expected) {
     const actualContent = actual.get(filePath);

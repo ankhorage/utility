@@ -6,7 +6,7 @@ describe('deepMerge', () => {
   test('merges nested records without mutating either input', () => {
     const target = {
       mode: 'light',
-      tokens: { spacing: { s: 4, m: 8 }, weights: { regular: 400 } },
+      tokens: { spacing: { m: 8, s: 4 }, weights: { regular: 400 } },
     };
     const source = {
       tokens: { spacing: { m: 10 } },
@@ -16,7 +16,7 @@ describe('deepMerge', () => {
 
     expect(result).toEqual({
       mode: 'light',
-      tokens: { spacing: { s: 4, m: 10 }, weights: { regular: 400 } },
+      tokens: { spacing: { m: 10, s: 4 }, weights: { regular: 400 } },
     });
     expect(target.tokens.spacing.m).toBe(8);
     expect(source.tokens.spacing.m).toBe(10);

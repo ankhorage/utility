@@ -1,5 +1,6 @@
 import { toRect } from '../geometry/toRect.js';
 import type { Rect } from '../geometry/types.js';
+
 import type { WebElementLike } from './types.js';
 
 /*** Measure an element, falling through zero-area wrappers to rendered descendant boxes. */
