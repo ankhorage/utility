@@ -282,6 +282,11 @@
       "import": "./dist/string/index.js",
       "default": "./dist/string/index.js"
     },
+    "./tabular": {
+      "types": "./dist/tabular/index.d.ts",
+      "import": "./dist/tabular/index.js",
+      "default": "./dist/tabular/index.js"
+    },
     "./tree": {
       "types": "./dist/tree/index.d.ts",
       "import": "./dist/tree/index.js",
@@ -337,6 +342,10 @@
     "prepack": "bun run build",
     "test": "bun test src",
     "typecheck": "bun x tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "read-excel-file": "9.3.32",
+    "write-excel-file": "4.1.23"
   },
   "peerDependencies": {
     "fastify": "^5.12.5"
