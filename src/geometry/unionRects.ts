@@ -1,7 +1,7 @@
 import type { Rect } from './types.js';
 
 /*** Return the smallest rectangle containing every supplied rectangle. */
-export function unionRects(rects: readonly Rect[]): Rect | null {
+export function unionRects(rects: readonly Rect[]): null | Rect {
   const [first, ...rest] = rects;
   if (!first) return null;
   const bounds = rest.reduce(

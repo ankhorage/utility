@@ -2,7 +2,7 @@ import type { ChildProcess } from 'node:child_process';
 
 /*** Stop a child-process group when possible and fall back to stopping the child process itself. */
 export function stopProcess(
-  processToStop: Pick<ChildProcess, 'exitCode' | 'kill' | 'pid'> | null | undefined,
+  processToStop: null | Pick<ChildProcess, 'exitCode' | 'kill' | 'pid'> | undefined,
   signal: NodeJS.Signals = 'SIGTERM',
 ): void {
   if (!processToStop?.pid || processToStop.exitCode !== null) return;

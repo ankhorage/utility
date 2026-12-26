@@ -5,6 +5,7 @@ import type {
   PublicHttpsRequest,
   PublicHttpsResolvedTarget,
 } from '../../types/publicHttps.js';
+
 import { validatePublicHttpsUrlAsync } from './validatePublicHttpsUrlAsync.js';
 
 const publicLookup: PublicHttpsLookup = (hostname) =>

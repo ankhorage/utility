@@ -1,10 +1,10 @@
 import type { ExclusiveKeyedAsyncCoordinator, ExclusiveKeyedAsyncResult } from './types.js';
 
 interface CoordinatorState<TPrimaryKey, TSecondaryKey> {
-  exclusiveActive: boolean;
   readonly activePrimaryKeys: Set<TPrimaryKey>;
-  readonly activeSecondaryKeys: Set<TSecondaryKey>;
   readonly activeSecondaryExclusiveKeys: Set<TSecondaryKey>;
+  readonly activeSecondaryKeys: Set<TSecondaryKey>;
+  exclusiveActive: boolean;
 }
 
 /*** Create the isolated mutable state owned by one concurrency coordinator. */

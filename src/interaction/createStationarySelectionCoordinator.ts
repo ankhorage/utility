@@ -37,8 +37,8 @@ function recordNode<TValue>(
 function commitSelection<TValue>(
   state: CoordinatorState<TValue>,
   isEnabled: boolean,
-  selectedValue: TValue | null,
-  selectValue: (value: TValue | null) => void,
+  selectedValue: null | TValue,
+  selectValue: (value: null | TValue) => void,
   generation: number,
 ): CommitSelectionResult {
   if (!isEnabled) return 'preview';

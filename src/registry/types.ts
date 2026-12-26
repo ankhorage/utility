@@ -4,9 +4,9 @@ export interface KeyedMultiValueRegistry<TKey, TValue> {
 }
 
 export interface KeyedValueStore<TKey, TValue> {
-  readonly list: () => readonly TValue[];
-  readonly get: (key: TKey) => TValue | null;
-  readonly set: (value: TValue) => void;
   readonly delete: (key: TKey) => void;
   readonly deleteWhere: (predicate: (value: TValue, key: TKey) => boolean) => readonly TValue[];
+  readonly get: (key: TKey) => null | TValue;
+  readonly list: () => readonly TValue[];
+  readonly set: (value: TValue) => void;
 }

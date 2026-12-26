@@ -5,8 +5,8 @@ import { pruneEmptyDirectories } from './pruneEmptyDirectories.js';
 
 /*** Remove a file only when it stays inside an allowed root, optionally pruning empty parents. */
 export async function removeFileWithinRoot(args: {
-  readonly rootPath: string;
   readonly filePath: string;
+  readonly rootPath: string;
   readonly pruneEmptyParents?: boolean;
 }): Promise<void> {
   const root = path.resolve(args.rootPath);

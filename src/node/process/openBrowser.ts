@@ -19,7 +19,7 @@ export function openBrowser(url: string): void {
 }
 
 /*** Resolve the fixed platform executable and argument vector for one browser URL. */
-function resolveBrowserCommand(url: string): { readonly command: string; readonly args: string[] } {
+function resolveBrowserCommand(url: string): { readonly args: string[]; readonly command: string } {
   if (process.platform === 'darwin') {
     return { command: 'open', args: [url] };
   }

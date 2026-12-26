@@ -2,17 +2,17 @@ export type ExclusiveKeyedAsyncFailureReason =
   'exclusive_busy' | 'keyed_busy' | 'primary_busy' | 'secondary_busy' | 'secondary_exclusive_busy';
 
 export type ExclusiveKeyedAsyncResult<TValue> =
-  | { readonly ok: true; readonly value: TValue }
-  | { readonly ok: false; readonly reason: ExclusiveKeyedAsyncFailureReason };
+  | { readonly ok: false; readonly reason: ExclusiveKeyedAsyncFailureReason }
+  | { readonly ok: true; readonly value: TValue };
 
 export interface ExclusiveKeyedAsyncCoordinator<TPrimaryKey, TSecondaryKey> {
-  readonly isExclusiveActive: () => boolean;
+  readonly getBusyPrimaryKeys: () => ReadonlySet<TPrimaryKey>;
+  readonly getBusySecondaryExclusiveKeys: () => ReadonlySet<TSecondaryKey>;
+  readonly getBusySecondaryKeys: () => ReadonlySet<TSecondaryKey>;
   readonly hasActiveKeyed: () => boolean;
+  readonly isExclusiveActive: () => boolean;
   readonly isPrimaryBusy: (key: TPrimaryKey) => boolean;
   readonly isSecondaryBusy: (key: TSecondaryKey) => boolean;
-  readonly getBusyPrimaryKeys: () => ReadonlySet<TPrimaryKey>;
-  readonly getBusySecondaryKeys: () => ReadonlySet<TSecondaryKey>;
-  readonly getBusySecondaryExclusiveKeys: () => ReadonlySet<TSecondaryKey>;
   readonly runExclusive: <TValue>(
     operation: () => Promise<TValue>,
   ) => Promise<ExclusiveKeyedAsyncResult<TValue>>;

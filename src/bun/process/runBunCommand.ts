@@ -22,9 +22,9 @@ export function runBunCommand(options: RunBunCommandOptions): string {
 }
 
 interface RunBunCommandOptions {
-  readonly args?: readonly string[];
   readonly command: string;
   readonly cwd: string;
+  readonly args?: readonly string[];
   readonly env?: Readonly<Record<string, string>>;
   readonly label?: string;
 }

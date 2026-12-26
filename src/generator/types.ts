@@ -1,6 +1,6 @@
 export interface GenerateAsyncPrevious<TOutput, TFeedback> {
-  readonly output: TOutput;
   readonly feedback: TFeedback;
+  readonly output: TOutput;
 }
 
 export interface GenerateAsyncContext<TOutput, TFeedback> {

@@ -6,7 +6,7 @@ export function createDebouncedTask<THandle>(
   scheduler: Scheduler<THandle>,
   delayMs: number,
 ): DebouncedTask {
-  let pendingHandle: THandle | null = null;
+  let pendingHandle: null | THandle = null;
 
   /*** Cancel the pending callback without executing it. */
   function cancel(): void {

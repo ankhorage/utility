@@ -9,7 +9,7 @@ export interface SchemaShape extends SchemaReferenceLike {
   readonly format?: string;
   readonly items?: unknown;
   readonly properties?: Readonly<Record<string, unknown>>;
-  readonly type?: SchemaPrimitiveType | readonly SchemaPrimitiveType[];
+  readonly type?: readonly SchemaPrimitiveType[] | SchemaPrimitiveType;
 }
 
 export type EffectiveSchemaType =

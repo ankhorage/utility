@@ -7,7 +7,7 @@ const HOURS_PER_DAY = 24;
 const DAYS_PER_WEEK = 7;
 
 /*** Convert a duration without calendar years or months to milliseconds, or return null when conversion needs a reference date. */
-export function toIso8601DurationMilliseconds(value: Iso8601Duration): number | null {
+export function toIso8601DurationMilliseconds(value: Iso8601Duration): null | number {
   if (value.years !== 0 || value.months !== 0) return null;
   return (
     ((((value.weeks * DAYS_PER_WEEK + value.days) * HOURS_PER_DAY + value.hours) *

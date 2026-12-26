@@ -1,18 +1,7 @@
 {
   "name": "@ankhorage/utility",
-  "type": "module",
   "version": "1.14.0",
   "description": "Shared functional utilities for Ankhorage packages and compatible external projects.",
-  "homepage": "https://github.com/ankhorage/utility#readme",
-  "bugs": {
-    "url": "https://github.com/ankhorage/utility/issues"
-  },
-  "license": "MIT",
-  "sideEffects": false,
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/ankhorage/utility.git"
-  },
   "keywords": [
     "ankhorage",
     "expo",
@@ -22,13 +11,21 @@
     "typescript",
     "utilities"
   ],
-  "files": [
-    "dist",
-    "package.json",
-    "README.md",
-    "CHANGELOG.md",
-    "LICENSE"
-  ],
+  "license": "MIT",
+  "homepage": "https://github.com/ankhorage/utility#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ankhorage/utility.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ankhorage/utility/issues"
+  },
+  "type": "module",
+  "packageManager": "bun@1.4.5",
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
   "exports": {
     "./bun": {
       "types": "./dist/bun/index.d.ts",
@@ -317,10 +314,13 @@
       "default": "./dist/node/http/index.js"
     }
   },
-  "packageManager": "bun@1.4.5",
-  "publishConfig": {
-    "access": "public"
-  },
+  "files": [
+    "dist",
+    "package.json",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
   "scripts": {
     "build": "rm -rf dist tsconfig.tsbuildinfo && bun x tsc -p tsconfig.build.json",
     "check-types": "bun x tsc --noEmit -p tsconfig.json",
@@ -338,14 +338,6 @@
     "test": "bun test src",
     "typecheck": "bun x tsc --noEmit -p tsconfig.json"
   },
-  "devDependencies": {
-    "@ankhorage/devtools": "^3.4.69",
-    "@ankhorage/paradox": "^0.7.8",
-    "@types/bun": "^1.4.5",
-    "@types/node": "^26.6.12",
-    "fastify": "^5.12.10",
-    "typescript": "^6.0.3"
-  },
   "peerDependencies": {
     "fastify": "^5.12.5"
   },
@@ -353,5 +345,13 @@
     "fastify": {
       "optional": true
     }
+  },
+  "devDependencies": {
+    "@ankhorage/devtools": "^3.4.73",
+    "@ankhorage/paradox": "^0.7.8",
+    "@types/bun": "^1.4.5",
+    "@types/node": "^26.6.12",
+    "fastify": "^5.12.10",
+    "typescript": "^6.0.3"
   }
 }

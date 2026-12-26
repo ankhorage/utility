@@ -2,7 +2,7 @@ import type { FormatDateTimeOptions } from './types.js';
 
 /*** Format an optional date input for human display with configurable missing and invalid-value behavior. */
 export function formatDateTime(
-  value: Date | number | string | null | undefined,
+  value: Date | null | number | string | undefined,
   options: FormatDateTimeOptions = {},
 ): string {
   const fallback = options.fallback ?? '';

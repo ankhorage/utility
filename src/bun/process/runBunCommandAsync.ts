@@ -19,11 +19,11 @@ export async function runBunCommandAsync(options: RunBunCommandOptions): Promise
 }
 
 interface RunBunCommandOptions {
-  readonly args?: readonly string[];
-  readonly captureOutput?: boolean;
   readonly command: string;
   readonly cwd: string;
-  readonly env?: Readonly<Record<string, string>>;
   readonly label: string;
+  readonly args?: readonly string[];
+  readonly captureOutput?: boolean;
+  readonly env?: Readonly<Record<string, string>>;
   readonly timeoutMs?: number;
 }

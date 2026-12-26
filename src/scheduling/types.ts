@@ -23,17 +23,17 @@ export interface SettleCoordinator {
 }
 
 export interface SettleCoordinatorOptions<TSnapshot, THandle> {
-  readonly areEqual: (left: TSnapshot, right: TSnapshot) => boolean;
   readonly intervalMs: number;
   readonly maxSamples: number;
-  readonly sample: () => Promise<TSnapshot | null>;
   readonly scheduler: Scheduler<THandle>;
   readonly stableSampleCount: number;
+  readonly areEqual: (left: TSnapshot, right: TSnapshot) => boolean;
+  readonly sample: () => Promise<null | TSnapshot>;
 }
 
 export type LatestAsyncResult<TValue> =
-  | { readonly applied: true; readonly value: TValue }
-  | { readonly applied: false; readonly error?: unknown };
+  | { readonly applied: false; readonly error?: unknown }
+  | { readonly applied: true; readonly value: TValue };
 
 export interface LatestAsyncCoordinator {
   readonly invalidate: () => void;
