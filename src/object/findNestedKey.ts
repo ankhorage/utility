@@ -1,8 +1,8 @@
 import { walkNestedValues } from './walkNestedValues.js';
 
 export interface NestedKeyMatch {
-  readonly path: string;
   readonly key: string;
+  readonly path: string;
 }
 
 /*** Return the first nested record key contained in a forbidden-key set, including its traversal path. */

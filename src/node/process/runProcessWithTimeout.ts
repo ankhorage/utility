@@ -5,24 +5,24 @@ type SpawnedProcess = ReturnType<typeof spawn>;
 
 interface RunProcessWithTimeoutOptions {
   readonly command: string;
+  readonly killGraceMs: number;
+  readonly spawnTimeoutMs: number;
+  readonly timeoutMs: number;
   readonly args?: readonly string[];
   readonly cwd?: string;
   readonly env?: NodeJS.ProcessEnv;
   readonly stdio?: 'ignore' | 'inherit';
-  readonly spawnTimeoutMs: number;
-  readonly timeoutMs: number;
-  readonly killGraceMs: number;
 }
 
 interface ProcessLifecycle {
   readonly child: SpawnedProcess;
   readonly options: RunProcessWithTimeoutOptions;
-  readonly resolve: () => void;
-  readonly reject: (error: Error) => void;
-  spawnTimeout?: TimerHandle;
+  settled: boolean;
   hardTimeout?: TimerHandle;
   killTimeout?: TimerHandle;
-  settled: boolean;
+  spawnTimeout?: TimerHandle;
+  readonly reject: (error: Error) => void;
+  readonly resolve: () => void;
 }
 
 /*** Run a child process with bounded spawn/runtime timeouts and SIGTERM/SIGKILL escalation. */
@@ -73,7 +73,7 @@ function handleProcessSpawn(lifecycle: ProcessLifecycle): void {
 /*** Terminate an overdue process with SIGTERM/SIGKILL escalation and reject its lifecycle. */
 function rejectProcessTimeout(
   lifecycle: ProcessLifecycle,
-  phase: 'start' | 'runtime',
+  phase: 'runtime' | 'start',
   timeoutMs: number,
 ): void {
   if (lifecycle.settled) return;
@@ -103,7 +103,7 @@ function rejectProcessError(lifecycle: ProcessLifecycle, error: Error): void {
 /*** Resolve or reject one process lifecycle from its final exit code or signal. */
 function settleProcessClose(
   lifecycle: ProcessLifecycle,
-  code: number | null,
+  code: null | number,
   signal: NodeJS.Signals | undefined,
 ): void {
   if (lifecycle.settled) {

@@ -1,6 +1,6 @@
 export interface TreeAdapter<TNode, TId = string> {
-  readonly getId: (node: TNode) => TId;
   readonly getChildren: (node: TNode) => readonly TNode[] | undefined;
+  readonly getId: (node: TNode) => TId;
   readonly withChildren: (node: TNode, children: readonly TNode[]) => TNode;
 }
 
@@ -9,17 +9,17 @@ export interface TreeCloneAdapter<TNode, TId = string> extends TreeAdapter<TNode
 }
 
 export interface TreeNodeLocation<TNode> {
-  readonly node: TNode;
-  readonly parent: TNode | null;
   readonly index: number;
+  readonly node: TNode;
+  readonly parent: null | TNode;
 }
 
 export interface TreeRemovalResult<TNode> {
-  readonly root: TNode | undefined;
   readonly removed: TNode | undefined;
+  readonly root: TNode | undefined;
 }
 
 export interface TreeInsertionResult<TNode> {
-  readonly root: TNode;
   readonly inserted: boolean;
+  readonly root: TNode;
 }

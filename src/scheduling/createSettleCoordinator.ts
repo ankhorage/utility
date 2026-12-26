@@ -2,12 +2,12 @@ import type { SettleCoordinator, SettleCoordinatorOptions } from './types.js';
 
 interface SettleState<TSnapshot, THandle> {
   active: boolean;
-  pendingHandle: THandle | null;
-  sampling: boolean;
+  pendingHandle: null | THandle;
+  previous: null | TSnapshot;
   revision: number;
   sampleCount: number;
+  sampling: boolean;
   stableCount: number;
-  previous: TSnapshot | null;
 }
 
 /*** Clear a scheduled sample without changing active state. */
@@ -99,11 +99,11 @@ export function createSettleCoordinator<TSnapshot, THandle>(
   const state: SettleState<TSnapshot, THandle> = {
     active: false,
     pendingHandle: null,
-    sampling: false,
+    previous: null,
     revision: 0,
     sampleCount: 0,
+    sampling: false,
     stableCount: 0,
-    previous: null,
   };
   return {
     cancel: () => cancel(state, options),

@@ -3,6 +3,6 @@ export function resolveWebResizeTarget<TTarget>(
   value: unknown,
   platform: string,
   isResizeTarget: (candidate: unknown) => candidate is TTarget,
-): TTarget | null {
+): null | TTarget {
   return platform === 'web' && isResizeTarget(value) ? value : null;
 }

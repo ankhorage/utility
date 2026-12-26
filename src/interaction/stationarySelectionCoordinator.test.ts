@@ -44,7 +44,7 @@ it('stale commit generation rejected', () => {
   const gen2 = coordinator.beginTransaction();
   coordinator.recordNode('node-a', gen2);
 
-  let selectedNodeId: string | null = null;
+  let selectedNodeId: null | string = null;
   const result = coordinator.commitSelection(
     true,
     null,
@@ -137,7 +137,7 @@ it('already-selected callback omitted', () => {
 });
 
 it('Preview callback omitted', () => {
-  let selectedId: string | null = 'initial';
+  let selectedId: null | string = 'initial';
   const coordinator = createStationarySelectionCoordinator();
   const gen = coordinator.beginTransaction();
   coordinator.recordNode('node-a', gen);
@@ -157,7 +157,7 @@ it('Preview callback omitted', () => {
 });
 
 it('empty path', () => {
-  let selectedId: string | null = null;
+  let selectedId: null | string = null;
   let callCount = 0;
   const coordinator = createStationarySelectionCoordinator();
   const gen = coordinator.beginTransaction();
@@ -177,7 +177,7 @@ it('empty path', () => {
 });
 
 it('moved transaction', () => {
-  let selectedId: string | null = 'initial';
+  let selectedId: null | string = 'initial';
   const coordinator = createStationarySelectionCoordinator();
   const gen = coordinator.beginTransaction();
   coordinator.recordNode('node-a', gen);

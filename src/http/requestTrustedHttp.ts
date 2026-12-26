@@ -1,4 +1,5 @@
 import { parseTrustedHttpUrl } from '../url/parseTrustedHttpUrl.js';
+
 import { readResponseTextLimited } from './readResponseTextLimited.js';
 import type {
   TrustedHttpRequestInit,

@@ -21,11 +21,11 @@ export function composeGeneratedImports(inputs: readonly GeneratedImportInput[])
 }
 
 interface MutableImportRequirement {
-  source: string;
   defaultImport: string | undefined;
-  namespaceImport: string | undefined;
   namedImports: Map<string, GeneratedNamedImport>;
+  namespaceImport: string | undefined;
   sideEffectOnly: boolean;
+  source: string;
   typeOnlyDefaultImport: string | undefined;
   typeOnlyNamespaceImport: string | undefined;
 }

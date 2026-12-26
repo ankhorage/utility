@@ -7,7 +7,7 @@ export function createStationarySelectionInputState<TValue = string>(args: {
   readonly hasActiveTransaction: () => boolean;
   readonly recordActiveNode: (value: TValue) => void;
 }): StationarySelectionInputState<TValue> {
-  let pendingInteractionKey: string | null = null;
+  let pendingInteractionKey: null | string = null;
   let pendingPath: TValue[] = [];
 
   /*** Reset the pending interaction identity and buffered path. */

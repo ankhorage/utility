@@ -54,8 +54,8 @@ function validateInput(input: FindMinimumAcceptedNumberInput): void {
 }
 
 interface FindMinimumAcceptedNumberInput {
-  readonly minimum: number;
   readonly maximum: number;
+  readonly minimum: number;
   readonly iterations?: number;
   readonly accepts: (value: number) => boolean;
 }

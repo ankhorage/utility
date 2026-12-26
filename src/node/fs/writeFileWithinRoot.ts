@@ -5,9 +5,9 @@ import { resolveFileSystemPathWithinRoot } from './resolveFileSystemPathWithinRo
 
 /*** Write bytes to a destination only when the resolved file stays inside an allowed root. */
 export async function writeFileWithinRoot(args: {
-  readonly rootPath: string;
-  readonly filePath: string;
   readonly body: Uint8Array;
+  readonly filePath: string;
+  readonly rootPath: string;
   readonly exclusive?: boolean;
 }): Promise<void> {
   const destination = resolveFileSystemPathWithinRoot(args.rootPath, args.filePath);

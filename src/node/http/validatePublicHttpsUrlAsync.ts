@@ -50,9 +50,9 @@ export async function validatePublicHttpsUrlAsync(
 
 interface ValidationContext {
   readonly lookupAsync: PublicHttpsLookup;
+  readonly maxRedirects: number;
   readonly requestAsync: PublicHttpsRequest;
   readonly timeoutMs: number;
-  readonly maxRedirects: number;
 }
 
 /***
@@ -182,7 +182,7 @@ async function lookupPublicAddressesAsync(
  */
 async function requestPinnedHttpsAsync(
   target: PublicHttpsResolvedTarget,
-  method: 'HEAD' | 'GET',
+  method: 'GET' | 'HEAD',
   timeoutMs: number,
 ): Promise<PublicHttpsResponseMetadata> {
   return new Promise((resolve, reject) => {

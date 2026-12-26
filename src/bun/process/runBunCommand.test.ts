@@ -1,6 +1,5 @@
-import { tmpdir } from 'node:os';
-
 import { expect, test } from 'bun:test';
+import { tmpdir } from 'node:os';
 
 import { runBunCommand } from './index.js';
 

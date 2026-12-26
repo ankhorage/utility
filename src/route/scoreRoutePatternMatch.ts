@@ -6,7 +6,7 @@ const OPTIONAL_CATCH_ALL_ROUTE_SEGMENT_PATTERN = /^\[\[\.\.\.[^\]]+\]\]$/u;
 export function scoreRoutePatternMatch(
   pattern: readonly string[],
   pathname: readonly string[],
-): number | null {
+): null | number {
   let patternIndex = 0;
   let pathnameIndex = 0;
   let score = 0;

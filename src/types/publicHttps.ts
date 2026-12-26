@@ -4,31 +4,31 @@ export interface PublicHttpsAddress {
 }
 
 export interface PublicHttpsResolvedTarget {
-  readonly url: URL;
   readonly address: PublicHttpsAddress;
+  readonly url: URL;
 }
 
 export interface PublicHttpsResponseMetadata {
+  readonly location: null | string;
   readonly status: number;
-  readonly location: string | null;
 }
 
 export type PublicHttpsLookup = (hostname: string) => Promise<readonly PublicHttpsAddress[]>;
 
 export type PublicHttpsRequest = (
   target: PublicHttpsResolvedTarget,
-  method: 'HEAD' | 'GET',
+  method: 'GET' | 'HEAD',
   timeoutMs: number,
 ) => Promise<PublicHttpsResponseMetadata>;
 
 export interface PublicHttpsValidationOptions {
-  readonly timeoutMs?: number;
-  readonly maxRedirects?: number;
   readonly lookup?: PublicHttpsLookup;
+  readonly maxRedirects?: number;
   readonly request?: PublicHttpsRequest;
+  readonly timeoutMs?: number;
 }
 
 export interface PublicHttpsValidationResult {
-  readonly url: string;
   readonly status: number;
+  readonly url: string;
 }

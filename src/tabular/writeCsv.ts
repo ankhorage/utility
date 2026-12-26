@@ -13,7 +13,7 @@ export function writeCsv(data: TabularData, options: WriteCsvOptions = {}): stri
 }
 
 /** Quote a cell only when its raw content requires CSV escaping. */
-function escapeCell(cell: string | null, delimiter: string): string {
+function escapeCell(cell: null | string, delimiter: string): string {
   if (cell === null) return '';
   return cell.length === 0 ||
     cell.includes(delimiter) ||

@@ -1,5 +1,5 @@
 export interface CompactIdOptions {
+  readonly randomLength?: number;
   readonly now?: () => number;
   readonly random?: () => number;
-  readonly randomLength?: number;
 }

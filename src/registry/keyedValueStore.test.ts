@@ -3,8 +3,8 @@ import { describe, expect, test } from 'bun:test';
 import { createKeyedValueStore } from './createKeyedValueStore.js';
 
 interface Link {
-  readonly providerId: string;
   readonly credentialsRef: string;
+  readonly providerId: string;
 }
 
 function createLink(providerId = 'google'): Link {

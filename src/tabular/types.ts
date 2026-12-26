@@ -1,5 +1,5 @@
 /** A raw tabular cell. `null` represents a missing cell; all present values remain text. */
-export type TabularCell = string | null;
+export type TabularCell = null | string;
 
 /** A portable rectangular or ragged collection of raw tabular rows. */
 export interface TabularData {
@@ -24,8 +24,8 @@ export interface TabularReadError {
 
 /** The explicit result returned by a tabular reader. */
 export type TabularReadResult =
-  | { readonly ok: true; readonly data: TabularData }
-  | { readonly ok: false; readonly error: TabularReadError };
+  | { readonly data: TabularData; readonly ok: true }
+  | { readonly error: TabularReadError; readonly ok: false };
 
 /** A platform-native binary input supported by the XLSX reader. */
 export type TabularBinaryInput = ArrayBuffer | ArrayBufferView | Blob;

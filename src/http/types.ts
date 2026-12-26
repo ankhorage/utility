@@ -6,26 +6,26 @@ export interface JsonHttpResponse<TValue = unknown> {
 }
 
 export interface ParsedJsonRequestOptions<TValue> {
-  readonly request: (input: string, init?: RequestInit) => Promise<Response>;
   readonly input: string;
   readonly init?: RequestInit;
+  readonly label?: string;
   readonly parse: (value: unknown) => TValue;
+  readonly request: (input: string, init?: RequestInit) => Promise<Response>;
   readonly assertSafe?: (value: unknown) => void;
   readonly createHttpError?: (value: unknown, response: Response) => Error;
-  readonly label?: string;
 }
 
 export interface TrustedHttpRequestInit {
-  readonly method: string;
   readonly headers: Readonly<Record<string, string>>;
+  readonly method: string;
   readonly body?: string;
 }
 
 export interface TrustedHttpRequestOptions {
-  readonly timeoutMs?: number;
-  readonly maxResponseBytes?: number;
   readonly blockedHostnames?: ReadonlySet<string>;
   readonly fetcher?: FetchLike;
+  readonly maxResponseBytes?: number;
+  readonly timeoutMs?: number;
 }
 
 export interface TrustedHttpResponse {
@@ -35,8 +35,8 @@ export interface TrustedHttpResponse {
 
 export interface WaitForHttpOptions {
   readonly timeoutMs: number;
-  readonly intervalMs?: number;
   readonly fetcher?: FetchLike;
+  readonly intervalMs?: number;
   readonly isReady?: (response: Response) => boolean;
   readonly now?: () => number;
   readonly sleep?: (delayMs: number) => Promise<void>;

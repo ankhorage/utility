@@ -30,7 +30,7 @@ export async function readXlsxAsync(input: TabularBinaryInput): Promise<TabularR
 }
 
 /** Preserve only source values whose raw representation is available without coercion. */
-function normalizeCell(cell: string | boolean | Date | null): TabularCell | TabularReadResult {
+function normalizeCell(cell: boolean | Date | null | string): TabularCell | TabularReadResult {
   if (cell === null || typeof cell === 'string') return cell;
   return {
     ok: false,

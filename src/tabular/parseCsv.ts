@@ -19,14 +19,14 @@ export function parseCsv(input: string, options: CsvOptions = {}): TabularReadRe
 }
 
 interface CsvParsingState {
-  rows: TabularCell[][];
-  row: TabularCell[];
-  cell: string;
-  quoted: boolean;
-  skipEscapedQuote: boolean;
-  quotedCell: boolean;
   afterQuote: boolean;
   atCellStart: boolean;
+  cell: string;
+  quoted: boolean;
+  quotedCell: boolean;
+  row: TabularCell[];
+  rows: TabularCell[][];
+  skipEscapedQuote: boolean;
 }
 
 /** Create the mutable state needed while scanning one CSV input. */

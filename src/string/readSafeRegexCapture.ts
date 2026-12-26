@@ -1,6 +1,6 @@
 export interface SafeRegexCaptureOptions {
-  readonly maxLength?: number;
   readonly allowWhitespace?: boolean;
+  readonly maxLength?: number;
 }
 
 /*** Read and trim the first regex capture only when it satisfies configured length and whitespace constraints. */

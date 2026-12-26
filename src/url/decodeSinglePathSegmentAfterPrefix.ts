@@ -2,7 +2,7 @@
 export function decodeSinglePathSegmentAfterPrefix(
   pathname: string,
   prefix: string,
-): string | null {
+): null | string {
   if (!pathname.startsWith(prefix)) return null;
   const remainder = pathname.slice(prefix.length);
   if (!remainder || remainder.includes('/')) return null;

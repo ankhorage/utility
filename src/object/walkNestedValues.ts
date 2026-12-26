@@ -1,6 +1,6 @@
 export interface NestedValueVisit {
+  readonly key: null | number | string;
   readonly path: string;
-  readonly key: string | number | null;
   readonly value: unknown;
 }
 
@@ -13,7 +13,7 @@ export function walkNestedValues(
   const seen = new Set<object>();
 
   /*** Visit one nested value and recursively traverse its children when it is an unseen object. */
-  function walk(current: unknown, path: string, key: string | number | null): void {
+  function walk(current: unknown, path: string, key: null | number | string): void {
     visit({ path, key, value: current });
     if (typeof current !== 'object' || current === null || seen.has(current)) return;
     seen.add(current);

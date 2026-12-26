@@ -1,4 +1,5 @@
 import { readOwnProperty } from '../object/readOwnProperty.js';
+
 import type { SupportClassification } from './types.js';
 
 /*** Classify a string key against a primary predicate and an explicit supported-key record. */

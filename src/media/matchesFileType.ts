@@ -1,7 +1,7 @@
 /*** Validate a filename extension and optional MIME type against caller-provided allowlists. */
 export function matchesFileType(args: {
-  readonly fileName: string;
   readonly extensions: readonly string[];
+  readonly fileName: string;
   readonly contentType?: string;
   readonly contentTypes?: readonly string[];
 }): boolean {
