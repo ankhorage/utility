@@ -875,6 +875,29 @@ graph TD
   package__ankhorage_utility -.-> module_src_string_truncateText_ts
   module_src_string_types_ts["src/string/types.ts"]
   package__ankhorage_utility -.-> module_src_string_types_ts
+  module_src_tabular_index_ts["src/tabular/index.ts"]
+  package__ankhorage_utility -.-> module_src_tabular_index_ts
+  module_src_tabular_parseCsv_ts["src/tabular/parseCsv.ts"]
+  package__ankhorage_utility -.-> module_src_tabular_parseCsv_ts
+  module_src_tabular_parseCsv_ts --> module_src_tabular_resolveCsvDelimiter_ts
+  module_src_tabular_parseCsv_ts --> module_src_tabular_types_ts
+  module_src_tabular_readXlsxAsync_ts["src/tabular/readXlsxAsync.ts"]
+  package__ankhorage_utility -.-> module_src_tabular_readXlsxAsync_ts
+  module_src_tabular_readXlsxAsync_ts --> module_src_tabular_types_ts
+  module_src_tabular_resolveCsvDelimiter_ts["src/tabular/resolveCsvDelimiter.ts"]
+  package__ankhorage_utility -.-> module_src_tabular_resolveCsvDelimiter_ts
+  module_src_tabular_tabular_test_ts["src/tabular/tabular.test.ts"]
+  package__ankhorage_utility -.-> module_src_tabular_tabular_test_ts
+  module_src_tabular_tabular_test_ts --> module_src_tabular_index_ts
+  module_src_tabular_types_ts["src/tabular/types.ts"]
+  package__ankhorage_utility -.-> module_src_tabular_types_ts
+  module_src_tabular_writeCsv_ts["src/tabular/writeCsv.ts"]
+  package__ankhorage_utility -.-> module_src_tabular_writeCsv_ts
+  module_src_tabular_writeCsv_ts --> module_src_tabular_resolveCsvDelimiter_ts
+  module_src_tabular_writeCsv_ts --> module_src_tabular_types_ts
+  module_src_tabular_writeXlsxAsync_ts["src/tabular/writeXlsxAsync.ts"]
+  package__ankhorage_utility -.-> module_src_tabular_writeXlsxAsync_ts
+  module_src_tabular_writeXlsxAsync_ts --> module_src_tabular_types_ts
   module_src_tree_cloneTreeWithNewIds_ts["src/tree/cloneTreeWithNewIds.ts"]
   package__ankhorage_utility -.-> module_src_tree_cloneTreeWithNewIds_ts
   module_src_tree_cloneTreeWithNewIds_ts --> module_src_tree_types_ts

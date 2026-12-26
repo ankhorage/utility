@@ -18,7 +18,7 @@
     {
       "id": "npm",
       "label": "npm",
-      "value": "v1.14.0",
+      "value": "v1.15.0",
       "color": "cb3837"
     },
     {
@@ -36,14 +36,14 @@
     {
       "id": "eslint",
       "label": "eslint",
-      "value": "checked",
-      "color": "0a7f3f"
+      "value": "configured",
+      "color": "2563eb"
     },
     {
       "id": "prettier",
       "label": "prettier",
-      "value": "checked",
-      "color": "0a7f3f"
+      "value": "configured",
+      "color": "2563eb"
     },
     {
       "id": "build",
@@ -3360,6 +3360,96 @@
       ]
     },
     {
+      "path": "src/tabular/index.ts",
+      "isEntrypoint": false,
+      "dependencies": [],
+      "exports": [
+        "CsvOptions",
+        "parseCsv",
+        "readXlsxAsync",
+        "TabularBinaryInput",
+        "TabularCell",
+        "TabularData",
+        "TabularReadError",
+        "TabularReadResult",
+        "writeCsv",
+        "WriteCsvOptions",
+        "writeXlsxAsync"
+      ]
+    },
+    {
+      "path": "src/tabular/parseCsv.ts",
+      "isEntrypoint": false,
+      "dependencies": [
+        "src/tabular/resolveCsvDelimiter.ts",
+        "src/tabular/types.ts"
+      ],
+      "exports": [
+        "parseCsv"
+      ]
+    },
+    {
+      "path": "src/tabular/readXlsxAsync.ts",
+      "isEntrypoint": false,
+      "dependencies": [
+        "src/tabular/types.ts"
+      ],
+      "exports": [
+        "readXlsxAsync"
+      ]
+    },
+    {
+      "path": "src/tabular/resolveCsvDelimiter.ts",
+      "isEntrypoint": false,
+      "dependencies": [],
+      "exports": [
+        "resolveCsvDelimiter"
+      ]
+    },
+    {
+      "path": "src/tabular/tabular.test.ts",
+      "isEntrypoint": false,
+      "dependencies": [
+        "src/tabular/index.ts"
+      ],
+      "exports": []
+    },
+    {
+      "path": "src/tabular/types.ts",
+      "isEntrypoint": false,
+      "dependencies": [],
+      "exports": [
+        "CsvOptions",
+        "TabularBinaryInput",
+        "TabularCell",
+        "TabularData",
+        "TabularReadError",
+        "TabularReadResult",
+        "WriteCsvOptions"
+      ]
+    },
+    {
+      "path": "src/tabular/writeCsv.ts",
+      "isEntrypoint": false,
+      "dependencies": [
+        "src/tabular/resolveCsvDelimiter.ts",
+        "src/tabular/types.ts"
+      ],
+      "exports": [
+        "writeCsv"
+      ]
+    },
+    {
+      "path": "src/tabular/writeXlsxAsync.ts",
+      "isEntrypoint": false,
+      "dependencies": [
+        "src/tabular/types.ts"
+      ],
+      "exports": [
+        "writeXlsxAsync"
+      ]
+    },
+    {
       "path": "src/tree/cloneTreeWithNewIds.ts",
       "isEntrypoint": false,
       "dependencies": [
@@ -4316,7 +4406,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/bun/process/runBunCommand.test.ts",
-        "line": 7,
+        "line": 6,
         "column": 7
       }
     },
@@ -4327,7 +4417,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/bun/process/runBunCommand.test.ts",
-        "line": 21,
+        "line": 20,
         "column": 9
       }
     },
@@ -4338,7 +4428,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/bun/process/runBunCommand.test.ts",
-        "line": 35,
+        "line": 34,
         "column": 9
       }
     },
@@ -4349,7 +4439,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/bun/process/runBunCommand.test.ts",
-        "line": 44,
+        "line": 43,
         "column": 9
       }
     },
@@ -4382,7 +4472,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/classification/classifySupportedKey.ts",
-        "line": 5,
+        "line": 6,
         "column": 1
       }
     },
@@ -4987,7 +5077,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/form/createFormDraft.ts",
-        "line": 5,
+        "line": 6,
         "column": 1
       }
     },
@@ -4998,7 +5088,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/form/createFormDraft.ts",
-        "line": 13,
+        "line": 14,
         "column": 1
       }
     },
@@ -5009,7 +5099,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/form/parseFormDraft.ts",
-        "line": 5,
+        "line": 6,
         "column": 1
       }
     },
@@ -5284,7 +5374,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/http/requestTrustedHttp.ts",
-        "line": 13,
+        "line": 14,
         "column": 1
       }
     },
@@ -5482,7 +5572,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/interaction/resolveSelectionIntent.ts",
-        "line": 5,
+        "line": 6,
         "column": 1
       }
     },
@@ -5878,7 +5968,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/node/http/validatePublicHttpsUrlAsync.test.ts",
-        "line": 10,
+        "line": 11,
         "column": 7
       }
     },
@@ -5889,7 +5979,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/node/http/validatePublicHttpsUrlAsync.test.ts",
-        "line": 52,
+        "line": 53,
         "column": 11
       }
     },
@@ -5900,7 +5990,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/node/http/validatePublicHttpsUrlAsync.test.ts",
-        "line": 70,
+        "line": 71,
         "column": 11
       }
     },
@@ -5911,7 +6001,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/node/http/validatePublicHttpsUrlAsync.test.ts",
-        "line": 90,
+        "line": 91,
         "column": 11
       }
     },
@@ -5922,7 +6012,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/node/http/validatePublicHttpsUrlAsync.test.ts",
-        "line": 96,
+        "line": 97,
         "column": 11
       }
     },
@@ -5933,7 +6023,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/node/http/validatePublicHttpsUrlAsync.test.ts",
-        "line": 112,
+        "line": 113,
         "column": 11
       }
     },
@@ -5944,7 +6034,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/node/http/validatePublicHttpsUrlAsync.test.ts",
-        "line": 129,
+        "line": 130,
         "column": 11
       }
     },
@@ -5955,7 +6045,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/node/http/validatePublicHttpsUrlAsync.test.ts",
-        "line": 143,
+        "line": 144,
         "column": 1
       }
     },
@@ -5966,7 +6056,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/node/http/validatePublicHttpsUrlAsync.test.ts",
-        "line": 155,
+        "line": 156,
         "column": 1
       }
     },
@@ -6109,7 +6199,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/node/package/packSingleTarball.test.ts",
-        "line": 9,
+        "line": 8,
         "column": 7
       }
     },
@@ -6120,7 +6210,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/node/package/packSingleTarball.test.ts",
-        "line": 18,
+        "line": 17,
         "column": 7
       }
     },
@@ -6747,7 +6837,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/react-native/measurement/measureCrossPlatformView.ts",
-        "line": 8,
+        "line": 9,
         "column": 1
       }
     },
@@ -6758,7 +6848,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/react-native/measurement/measureNativeView.ts",
-        "line": 5,
+        "line": 6,
         "column": 1
       }
     },
@@ -7610,6 +7700,193 @@
       }
     },
     {
+      "name": "parseCsv",
+      "description": null,
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/tabular/parseCsv.ts",
+        "line": 5,
+        "column": 1
+      }
+    },
+    {
+      "name": "createCsvParsingState",
+      "description": null,
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/tabular/parseCsv.ts",
+        "line": 33,
+        "column": 1
+      }
+    },
+    {
+      "name": "consumeCsvCharacter",
+      "description": null,
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/tabular/parseCsv.ts",
+        "line": 47,
+        "column": 1
+      }
+    },
+    {
+      "name": "consumeQuotedCharacter",
+      "description": null,
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/tabular/parseCsv.ts",
+        "line": 65,
+        "column": 1
+      }
+    },
+    {
+      "name": "beginQuotedCell",
+      "description": null,
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/tabular/parseCsv.ts",
+        "line": 89,
+        "column": 1
+      }
+    },
+    {
+      "name": "endCsvCell",
+      "description": null,
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/tabular/parseCsv.ts",
+        "line": 98,
+        "column": 1
+      }
+    },
+    {
+      "name": "endCsvRow",
+      "description": null,
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/tabular/parseCsv.ts",
+        "line": 108,
+        "column": 1
+      }
+    },
+    {
+      "name": "completeCsvParsing",
+      "description": null,
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/tabular/parseCsv.ts",
+        "line": 116,
+        "column": 1
+      }
+    },
+    {
+      "name": "invalidCsv",
+      "description": null,
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/tabular/parseCsv.ts",
+        "line": 127,
+        "column": 1
+      }
+    },
+    {
+      "name": "toCell",
+      "description": null,
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/tabular/parseCsv.ts",
+        "line": 132,
+        "column": 1
+      }
+    },
+    {
+      "name": "readXlsxAsync",
+      "description": null,
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/tabular/readXlsxAsync.ts",
+        "line": 6,
+        "column": 1
+      }
+    },
+    {
+      "name": "normalizeCell",
+      "description": null,
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/tabular/readXlsxAsync.ts",
+        "line": 33,
+        "column": 1
+      }
+    },
+    {
+      "name": "invalidXlsx",
+      "description": null,
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/tabular/readXlsxAsync.ts",
+        "line": 46,
+        "column": 1
+      }
+    },
+    {
+      "name": "resolveCsvDelimiter",
+      "description": null,
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/tabular/resolveCsvDelimiter.ts",
+        "line": 2,
+        "column": 1
+      }
+    },
+    {
+      "name": "writeCsv",
+      "description": null,
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/tabular/writeCsv.ts",
+        "line": 5,
+        "column": 1
+      }
+    },
+    {
+      "name": "escapeCell",
+      "description": null,
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/tabular/writeCsv.ts",
+        "line": 16,
+        "column": 1
+      }
+    },
+    {
+      "name": "writeXlsxAsync",
+      "description": null,
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/tabular/writeXlsxAsync.ts",
+        "line": 6,
+        "column": 1
+      }
+    },
+    {
       "name": "cloneTreeWithNewIds",
       "description": "Deep-clone a tree while assigning a fresh id to every cloned node.",
       "see": [],
@@ -8067,7 +8344,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/web/measureNonZeroWebElement.ts",
-        "line": 6,
+        "line": 7,
         "column": 1
       }
     },
@@ -8078,7 +8355,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/web/measureRenderedWebBoxes.ts",
-        "line": 6,
+        "line": 7,
         "column": 1
       }
     },
@@ -8089,7 +8366,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/web/measureWebDescendantUnion.ts",
-        "line": 7,
+        "line": 8,
         "column": 1
       }
     },
@@ -9659,6 +9936,66 @@
         "fromPath": "src/string/trimOutput.ts",
         "toPath": "src/string/types.ts",
         "sourcePath": "src/string/trimOutput.ts"
+      },
+      {
+        "fromPath": "src/tabular/index.ts",
+        "toPath": "src/tabular/parseCsv.ts",
+        "sourcePath": "src/tabular/index.ts"
+      },
+      {
+        "fromPath": "src/tabular/index.ts",
+        "toPath": "src/tabular/readXlsxAsync.ts",
+        "sourcePath": "src/tabular/index.ts"
+      },
+      {
+        "fromPath": "src/tabular/index.ts",
+        "toPath": "src/tabular/types.ts",
+        "sourcePath": "src/tabular/index.ts"
+      },
+      {
+        "fromPath": "src/tabular/index.ts",
+        "toPath": "src/tabular/writeCsv.ts",
+        "sourcePath": "src/tabular/index.ts"
+      },
+      {
+        "fromPath": "src/tabular/index.ts",
+        "toPath": "src/tabular/writeXlsxAsync.ts",
+        "sourcePath": "src/tabular/index.ts"
+      },
+      {
+        "fromPath": "src/tabular/parseCsv.ts",
+        "toPath": "src/tabular/resolveCsvDelimiter.ts",
+        "sourcePath": "src/tabular/parseCsv.ts"
+      },
+      {
+        "fromPath": "src/tabular/parseCsv.ts",
+        "toPath": "src/tabular/types.ts",
+        "sourcePath": "src/tabular/parseCsv.ts"
+      },
+      {
+        "fromPath": "src/tabular/readXlsxAsync.ts",
+        "toPath": "src/tabular/types.ts",
+        "sourcePath": "src/tabular/readXlsxAsync.ts"
+      },
+      {
+        "fromPath": "src/tabular/tabular.test.ts",
+        "toPath": "src/tabular/index.ts",
+        "sourcePath": "src/tabular/tabular.test.ts"
+      },
+      {
+        "fromPath": "src/tabular/writeCsv.ts",
+        "toPath": "src/tabular/resolveCsvDelimiter.ts",
+        "sourcePath": "src/tabular/writeCsv.ts"
+      },
+      {
+        "fromPath": "src/tabular/writeCsv.ts",
+        "toPath": "src/tabular/types.ts",
+        "sourcePath": "src/tabular/writeCsv.ts"
+      },
+      {
+        "fromPath": "src/tabular/writeXlsxAsync.ts",
+        "toPath": "src/tabular/types.ts",
+        "sourcePath": "src/tabular/writeXlsxAsync.ts"
       },
       {
         "fromPath": "src/tree/cloneTreeWithNewIds.ts",
@@ -12618,6 +12955,162 @@
         "toSymbol": "createMarker",
         "callExpression": "createMarker",
         "sourcePath": "src/string/trimOutput.ts"
+      },
+      {
+        "fromSymbol": "parseCsv",
+        "toSymbol": "resolveCsvDelimiter",
+        "callExpression": "resolveCsvDelimiter",
+        "sourcePath": "src/tabular/parseCsv.ts"
+      },
+      {
+        "fromSymbol": "parseCsv",
+        "toSymbol": "invalidCsv",
+        "callExpression": "invalidCsv",
+        "sourcePath": "src/tabular/parseCsv.ts"
+      },
+      {
+        "fromSymbol": "parseCsv",
+        "toSymbol": "createCsvParsingState",
+        "callExpression": "createCsvParsingState",
+        "sourcePath": "src/tabular/parseCsv.ts"
+      },
+      {
+        "fromSymbol": "parseCsv",
+        "toSymbol": "consumeCsvCharacter",
+        "callExpression": "consumeCsvCharacter",
+        "sourcePath": "src/tabular/parseCsv.ts"
+      },
+      {
+        "fromSymbol": "parseCsv",
+        "toSymbol": "completeCsvParsing",
+        "callExpression": "completeCsvParsing",
+        "sourcePath": "src/tabular/parseCsv.ts"
+      },
+      {
+        "fromSymbol": "consumeCsvCharacter",
+        "toSymbol": "consumeQuotedCharacter",
+        "callExpression": "consumeQuotedCharacter",
+        "sourcePath": "src/tabular/parseCsv.ts"
+      },
+      {
+        "fromSymbol": "consumeCsvCharacter",
+        "toSymbol": "beginQuotedCell",
+        "callExpression": "beginQuotedCell",
+        "sourcePath": "src/tabular/parseCsv.ts"
+      },
+      {
+        "fromSymbol": "consumeCsvCharacter",
+        "toSymbol": "endCsvCell",
+        "callExpression": "endCsvCell",
+        "sourcePath": "src/tabular/parseCsv.ts"
+      },
+      {
+        "fromSymbol": "consumeCsvCharacter",
+        "toSymbol": "endCsvRow",
+        "callExpression": "endCsvRow",
+        "sourcePath": "src/tabular/parseCsv.ts"
+      },
+      {
+        "fromSymbol": "endCsvCell",
+        "toSymbol": "toCell",
+        "callExpression": "toCell",
+        "sourcePath": "src/tabular/parseCsv.ts"
+      },
+      {
+        "fromSymbol": "endCsvRow",
+        "toSymbol": "endCsvCell",
+        "callExpression": "endCsvCell",
+        "sourcePath": "src/tabular/parseCsv.ts"
+      },
+      {
+        "fromSymbol": "completeCsvParsing",
+        "toSymbol": "invalidCsv",
+        "callExpression": "invalidCsv",
+        "sourcePath": "src/tabular/parseCsv.ts"
+      },
+      {
+        "fromSymbol": "completeCsvParsing",
+        "toSymbol": "endCsvRow",
+        "callExpression": "endCsvRow",
+        "sourcePath": "src/tabular/parseCsv.ts"
+      },
+      {
+        "fromSymbol": "readXlsxAsync",
+        "toSymbol": "readXlsxFile",
+        "callExpression": "readXlsxFile",
+        "sourcePath": "src/tabular/readXlsxAsync.ts"
+      },
+      {
+        "fromSymbol": "readXlsxAsync",
+        "toSymbol": "invalidXlsx",
+        "callExpression": "invalidXlsx",
+        "sourcePath": "src/tabular/readXlsxAsync.ts"
+      },
+      {
+        "fromSymbol": "readXlsxAsync",
+        "toSymbol": "normalizeCell",
+        "callExpression": "normalizeCell",
+        "sourcePath": "src/tabular/readXlsxAsync.ts"
+      },
+      {
+        "fromSymbol": "src/tabular/tabular.test.ts",
+        "toSymbol": "describe",
+        "callExpression": "describe",
+        "sourcePath": "src/tabular/tabular.test.ts"
+      },
+      {
+        "fromSymbol": "src/tabular/tabular.test.ts",
+        "toSymbol": "it",
+        "callExpression": "it",
+        "sourcePath": "src/tabular/tabular.test.ts"
+      },
+      {
+        "fromSymbol": "src/tabular/tabular.test.ts",
+        "toSymbol": "writeCsv",
+        "callExpression": "writeCsv",
+        "sourcePath": "src/tabular/tabular.test.ts"
+      },
+      {
+        "fromSymbol": "src/tabular/tabular.test.ts",
+        "toSymbol": "expect",
+        "callExpression": "expect",
+        "sourcePath": "src/tabular/tabular.test.ts"
+      },
+      {
+        "fromSymbol": "src/tabular/tabular.test.ts",
+        "toSymbol": "parseCsv",
+        "callExpression": "parseCsv",
+        "sourcePath": "src/tabular/tabular.test.ts"
+      },
+      {
+        "fromSymbol": "src/tabular/tabular.test.ts",
+        "toSymbol": "writeXlsxAsync",
+        "callExpression": "writeXlsxAsync",
+        "sourcePath": "src/tabular/tabular.test.ts"
+      },
+      {
+        "fromSymbol": "src/tabular/tabular.test.ts",
+        "toSymbol": "readXlsxAsync",
+        "callExpression": "readXlsxAsync",
+        "sourcePath": "src/tabular/tabular.test.ts"
+      },
+      {
+        "fromSymbol": "writeCsv",
+        "toSymbol": "resolveCsvDelimiter",
+        "callExpression": "resolveCsvDelimiter",
+        "sourcePath": "src/tabular/writeCsv.ts"
+      },
+      {
+        "fromSymbol": "src/tabular/writeCsv.ts",
+        "toSymbol": "escapeCell",
+        "callExpression": "escapeCell",
+        "sourcePath": "src/tabular/writeCsv.ts"
+      },
+      {
+        "fromSymbol": "writeXlsxAsync",
+        "toSymbol": "writeXlsxFile",
+        "callExpression": "writeXlsxFile",
+        "sourcePath": "src/tabular/writeXlsxAsync.ts"
       },
       {
         "fromSymbol": "cloneTreeWithNewIds",

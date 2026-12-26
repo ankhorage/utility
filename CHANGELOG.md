@@ -1,5 +1,11 @@
 # @ankhorage/utility
 
+## 1.15.0
+
+### Minor Changes
+
+- 8f9f982: Add generic CSV and XLSX tabular interchange that preserves raw cell text and distinguishes missing cells from explicit empty strings.
+
 ## 1.14.0
 
 ### Minor Changes
