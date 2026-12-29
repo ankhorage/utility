@@ -1,5 +1,11 @@
 # @ankhorage/utility
 
+## 1.15.1
+
+### Patch Changes
+
+- f77f217: Update dependencies: `read-excel-file`, `write-excel-file`.
+
 ## 1.15.0
 
 ### Minor Changes
