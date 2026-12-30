@@ -1,6 +1,6 @@
 {
   "name": "@ankhorage/utility",
-  "version": "1.15.1",
+  "version": "1.15.2",
   "description": "Shared functional utilities for Ankhorage packages and compatible external projects.",
   "keywords": [
     "ankhorage",
