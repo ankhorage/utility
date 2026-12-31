@@ -1,5 +1,11 @@
 # @ankhorage/utility
 
+## 1.15.3
+
+### Patch Changes
+
+- 22d4b10: Update dependencies: `read-excel-file`.
+
 ## 1.15.2
 
 ### Patch Changes
