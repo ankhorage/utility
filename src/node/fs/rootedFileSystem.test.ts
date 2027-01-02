@@ -52,7 +52,7 @@ test('rejects symlink escapes for reads and writes', async () => {
       }),
     ).toThrow('Path escaped the allowed root');
 
-    expect(
+    await expect(
       writeFileWithinRoot({
         rootPath: root,
         filePath: 'escape/output.txt',
