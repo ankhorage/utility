@@ -18,7 +18,7 @@
     {
       "id": "npm",
       "label": "npm",
-      "value": "v1.15.3",
+      "value": "v1.16.0",
       "color": "cb3837"
     },
     {
@@ -3086,7 +3086,24 @@
       "dependencies": [],
       "exports": [
         "chainComparators",
-        "Comparator"
+        "Comparator",
+        "sortByLocale"
+      ]
+    },
+    {
+      "path": "src/sort/sortByLocale.test.ts",
+      "isEntrypoint": false,
+      "dependencies": [
+        "src/sort/index.ts"
+      ],
+      "exports": []
+    },
+    {
+      "path": "src/sort/sortByLocale.ts",
+      "isEntrypoint": false,
+      "dependencies": [],
+      "exports": [
+        "sortByLocale"
       ]
     },
     {
@@ -7458,6 +7475,17 @@
       }
     },
     {
+      "name": "sortByLocale",
+      "description": "Sort a copy by projected text using the given locale. Missing keys sort last in either direction; equal keys retain input order.",
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/sort/sortByLocale.ts",
+        "line": 2,
+        "column": 1
+      }
+    },
+    {
       "name": "asPresentString",
       "description": "Narrow a value to a string containing at least one character.",
       "see": [],
@@ -9779,8 +9807,18 @@
       },
       {
         "fromPath": "src/sort/index.ts",
+        "toPath": "src/sort/sortByLocale.ts",
+        "sourcePath": "src/sort/index.ts"
+      },
+      {
+        "fromPath": "src/sort/index.ts",
         "toPath": "src/sort/types.ts",
         "sourcePath": "src/sort/index.ts"
+      },
+      {
+        "fromPath": "src/sort/sortByLocale.test.ts",
+        "toPath": "src/sort/index.ts",
+        "sourcePath": "src/sort/sortByLocale.test.ts"
       },
       {
         "fromPath": "src/string/createCompositeKey.test.ts",
@@ -12823,6 +12861,36 @@
         "toSymbol": "compare",
         "callExpression": "compare",
         "sourcePath": "src/sort/chainComparators.ts"
+      },
+      {
+        "fromSymbol": "src/sort/sortByLocale.test.ts",
+        "toSymbol": "describe",
+        "callExpression": "describe",
+        "sourcePath": "src/sort/sortByLocale.test.ts"
+      },
+      {
+        "fromSymbol": "src/sort/sortByLocale.test.ts",
+        "toSymbol": "test",
+        "callExpression": "test",
+        "sourcePath": "src/sort/sortByLocale.test.ts"
+      },
+      {
+        "fromSymbol": "src/sort/sortByLocale.test.ts",
+        "toSymbol": "expect",
+        "callExpression": "expect",
+        "sourcePath": "src/sort/sortByLocale.test.ts"
+      },
+      {
+        "fromSymbol": "src/sort/sortByLocale.test.ts",
+        "toSymbol": "sortByLocale",
+        "callExpression": "sortByLocale",
+        "sourcePath": "src/sort/sortByLocale.test.ts"
+      },
+      {
+        "fromSymbol": "src/sort/sortByLocale.ts",
+        "toSymbol": "project",
+        "callExpression": "project",
+        "sourcePath": "src/sort/sortByLocale.ts"
       },
       {
         "fromSymbol": "src/string/createCompositeKey.test.ts",

@@ -1,5 +1,11 @@
 # @ankhorage/utility
 
+## 1.16.0
+
+### Minor Changes
+
+- b6abc8a: Add stable, locale-aware ordering of arrays by projected text through the sort subpath.
+
 ## 1.15.3
 
 ### Patch Changes

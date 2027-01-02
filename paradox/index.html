@@ -1143,6 +1143,11 @@
       <small>1 function</small>
     </button>
   </li><li>
+    <button class="nav-button" type="button" data-target="src/sort/sortByLocale.ts">
+      src/sort/sortByLocale.ts
+      <small>1 function</small>
+    </button>
+  </li><li>
     <button class="nav-button" type="button" data-target="src/string/asPresentString.ts">
       src/string/asPresentString.ts
       <small>1 function</small>
@@ -1504,7 +1509,7 @@
       <div class="summary">
         <div><strong>5</strong><span class="muted">public exports</span></div>
         <div><strong>0</strong><span class="muted">components</span></div>
-        <div><strong>422</strong><span class="muted">modules</span></div>
+        <div><strong>424</strong><span class="muted">modules</span></div>
         <div><strong>1</strong><span class="muted">entrypoints</span></div>
       </div>
       <h3>Entrypoints</h3>
@@ -3142,11 +3147,21 @@
     <p class="muted">Referenced module</p>
     <p><strong>Dependencies:</strong> <code>src/sort/types.ts</code></p>
     <p><strong>Exports:</strong> <code>chainComparators</code></p>
-  </article><article class="item" data-search="src/sort/index.ts chainComparators Comparator">
+  </article><article class="item" data-search="src/sort/index.ts chainComparators Comparator sortByLocale">
     <h3>src/sort/index.ts</h3>
     <p class="muted">Referenced module</p>
     <p><strong>Dependencies:</strong> <span class="empty">None</span></p>
-    <p><strong>Exports:</strong> <code>chainComparators</code>, <code>Comparator</code></p>
+    <p><strong>Exports:</strong> <code>chainComparators</code>, <code>Comparator</code>, <code>sortByLocale</code></p>
+  </article><article class="item" data-search="src/sort/sortByLocale.test.ts src/sort/index.ts">
+    <h3>src/sort/sortByLocale.test.ts</h3>
+    <p class="muted">Referenced module</p>
+    <p><strong>Dependencies:</strong> <code>src/sort/index.ts</code></p>
+    <p><strong>Exports:</strong> <span class="empty">None</span></p>
+  </article><article class="item" data-search="src/sort/sortByLocale.ts sortByLocale">
+    <h3>src/sort/sortByLocale.ts</h3>
+    <p class="muted">Referenced module</p>
+    <p><strong>Dependencies:</strong> <span class="empty">None</span></p>
+    <p><strong>Exports:</strong> <code>sortByLocale</code></p>
   </article><article class="item" data-search="src/sort/types.ts Comparator">
     <h3>src/sort/types.ts</h3>
     <p class="muted">Referenced module</p>
@@ -4596,6 +4611,11 @@
   module_src_sort_chainComparators_ts --&gt; module_src_sort_types_ts
   module_src_sort_index_ts[&quot;src/sort/index.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_sort_index_ts
+  module_src_sort_sortByLocale_test_ts[&quot;src/sort/sortByLocale.test.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_sort_sortByLocale_test_ts
+  module_src_sort_sortByLocale_test_ts --&gt; module_src_sort_index_ts
+  module_src_sort_sortByLocale_ts[&quot;src/sort/sortByLocale.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_sort_sortByLocale_ts
   module_src_sort_types_ts[&quot;src/sort/types.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_sort_types_ts
   module_src_string_asPresentString_ts[&quot;src/string/asPresentString.ts&quot;]
@@ -5653,6 +5673,11 @@
   module_src_sort_chainComparators_ts --&gt; module_src_sort_types_ts
   module_src_sort_index_ts[&quot;src/sort/index.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_sort_index_ts
+  module_src_sort_sortByLocale_test_ts[&quot;src/sort/sortByLocale.test.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_sort_sortByLocale_test_ts
+  module_src_sort_sortByLocale_test_ts --&gt; module_src_sort_index_ts
+  module_src_sort_sortByLocale_ts[&quot;src/sort/sortByLocale.ts&quot;]
+  package__ankhorage_utility -.-&gt; module_src_sort_sortByLocale_ts
   module_src_sort_types_ts[&quot;src/sort/types.ts&quot;]
   package__ankhorage_utility -.-&gt; module_src_sort_types_ts
   module_src_string_asPresentString_ts[&quot;src/string/asPresentString.ts&quot;]
@@ -6230,6 +6255,8 @@
   module_src_semver_types_ts[&quot;src/semver/types.ts&quot;]
   module_src_sort_chainComparators_ts[&quot;src/sort/chainComparators.ts&quot;]
   module_src_sort_index_ts[&quot;src/sort/index.ts&quot;]
+  module_src_sort_sortByLocale_test_ts[&quot;src/sort/sortByLocale.test.ts&quot;]
+  module_src_sort_sortByLocale_ts[&quot;src/sort/sortByLocale.ts&quot;]
   module_src_sort_types_ts[&quot;src/sort/types.ts&quot;]
   module_src_string_asPresentString_ts[&quot;src/string/asPresentString.ts&quot;]
   module_src_string_createCompositeKey_test_ts[&quot;src/string/createCompositeKey.test.ts&quot;]
@@ -6480,6 +6507,7 @@
   module_src_semver_semver_test_ts --&gt; module_src_semver_satisfiesCaretSemverRange_ts
   module_src_semver_semver_test_ts --&gt; module_src_semver_semverPatterns_ts
   module_src_sort_chainComparators_ts --&gt; module_src_sort_types_ts
+  module_src_sort_sortByLocale_test_ts --&gt; module_src_sort_index_ts
   module_src_string_createCompositeKey_test_ts --&gt; module_src_string_createCompositeKey_ts
   module_src_string_formatSlugDisplayName_test_ts --&gt; module_src_string_index_ts
   module_src_string_isOptionalString_test_ts --&gt; module_src_string_index_ts
@@ -6863,6 +6891,8 @@
   module_src_semver_types_ts[&quot;src/semver/types.ts&quot;]
   module_src_sort_chainComparators_ts[&quot;src/sort/chainComparators.ts&quot;]
   module_src_sort_index_ts[&quot;src/sort/index.ts&quot;]
+  module_src_sort_sortByLocale_test_ts[&quot;src/sort/sortByLocale.test.ts&quot;]
+  module_src_sort_sortByLocale_ts[&quot;src/sort/sortByLocale.ts&quot;]
   module_src_sort_types_ts[&quot;src/sort/types.ts&quot;]
   module_src_string_asPresentString_ts[&quot;src/string/asPresentString.ts&quot;]
   module_src_string_createCompositeKey_test_ts[&quot;src/string/createCompositeKey.test.ts&quot;]
@@ -7113,6 +7143,7 @@
   module_src_semver_semver_test_ts --&gt; module_src_semver_satisfiesCaretSemverRange_ts
   module_src_semver_semver_test_ts --&gt; module_src_semver_semverPatterns_ts
   module_src_sort_chainComparators_ts --&gt; module_src_sort_types_ts
+  module_src_sort_sortByLocale_test_ts --&gt; module_src_sort_index_ts
   module_src_string_createCompositeKey_test_ts --&gt; module_src_string_createCompositeKey_ts
   module_src_string_formatSlugDisplayName_test_ts --&gt; module_src_string_index_ts
   module_src_string_isOptionalString_test_ts --&gt; module_src_string_index_ts
@@ -7498,6 +7529,8 @@
   module_src_semver_types_ts[&quot;src/semver/types.ts&quot;]
   module_src_sort_chainComparators_ts[&quot;src/sort/chainComparators.ts&quot;]
   module_src_sort_index_ts[&quot;src/sort/index.ts&quot;]
+  module_src_sort_sortByLocale_test_ts[&quot;src/sort/sortByLocale.test.ts&quot;]
+  module_src_sort_sortByLocale_ts[&quot;src/sort/sortByLocale.ts&quot;]
   module_src_sort_types_ts[&quot;src/sort/types.ts&quot;]
   module_src_string_asPresentString_ts[&quot;src/string/asPresentString.ts&quot;]
   module_src_string_createCompositeKey_test_ts[&quot;src/string/createCompositeKey.test.ts&quot;]
@@ -7934,6 +7967,8 @@
   module_src_semver_types_ts[&quot;src/semver/types.ts&quot;]
   module_src_sort_chainComparators_ts[&quot;src/sort/chainComparators.ts&quot;]
   module_src_sort_index_ts[&quot;src/sort/index.ts&quot;]
+  module_src_sort_sortByLocale_test_ts[&quot;src/sort/sortByLocale.test.ts&quot;]
+  module_src_sort_sortByLocale_ts[&quot;src/sort/sortByLocale.ts&quot;]
   module_src_sort_types_ts[&quot;src/sort/types.ts&quot;]
   module_src_string_asPresentString_ts[&quot;src/string/asPresentString.ts&quot;]
   module_src_string_createCompositeKey_test_ts[&quot;src/string/createCompositeKey.test.ts&quot;]
@@ -10268,6 +10303,15 @@ path of its only tarball. The npm cache is redirected to the supplied directory.
     <h3>chainComparators</h3>
     <p class="muted"><code>src/sort/chainComparators.ts:4:1</code></p>
     <p>Compose comparators in priority order and return the first non-zero comparison result.</p>
+</article>
+    </section>
+  </section><section id="view-src-sort-sortbylocale-ts" class="view" data-view="src/sort/sortByLocale.ts" hidden>
+    <section class="panel">
+      <h2>src/sort/sortByLocale.ts</h2>
+      <article class="item" data-search="sortByLocale src/sort/sortByLocale.ts Sort a copy by projected text using the given locale. Missing keys sort last in either direction; equal keys retain input order.">
+    <h3>sortByLocale</h3>
+    <p class="muted"><code>src/sort/sortByLocale.ts:2:1</code></p>
+    <p>Sort a copy by projected text using the given locale. Missing keys sort last in either direction; equal keys retain input order.</p>
 </article>
     </section>
   </section><section id="view-src-string-aspresentstring-ts" class="view" data-view="src/string/asPresentString.ts" hidden>
